@@ -1,6 +1,6 @@
 # Daily brief outline (template)
 
-Reference template for an AI assistant, shared by the user. The assistant asks the user before using it.
+Reference template for an AI assistant, shared by the user. Use it when the person asks for a daily brief.
 
 Fill this in with the person. It is the plan for a brief, not the brief itself. Nothing is sent or scheduled until the person says yes.
 

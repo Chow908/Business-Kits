@@ -5,7 +5,7 @@ description: "Draft a research brief or a competitive comparison from sources th
 
 # Research brief
 
-Reference for an AI assistant, shared by the user. The assistant asks the user before using it. Nothing here runs by itself.
+Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
 Pattern: **question, sources, brief, cite**. Department: Core office pack.
 

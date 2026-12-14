@@ -5,7 +5,7 @@ description: "Track open tasks and a small project: owners, dates, status, block
 
 # Task and project tracker
 
-Reference for an AI assistant, shared by the user. The assistant asks the user before using it. Nothing here runs by itself.
+Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
 Pattern: **collect, list, flag, draft**. Department: Core office pack.
 

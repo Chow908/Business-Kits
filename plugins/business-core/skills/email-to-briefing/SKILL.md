@@ -5,7 +5,7 @@ description: "Sort a busy inbox into decisions, work, waiting and things to file
 
 # Email triage to daily briefing
 
-Reference for an AI assistant, shared by the user. The assistant asks the user before using it. Nothing here runs by itself.
+Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
 This skill also covers sorting an inbox into tasks. These rules apply to that work:
 

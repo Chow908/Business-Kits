@@ -3,7 +3,10 @@
 ## 1.2.0 (Dec 2026)
 
 - Added: four Sales skills: `account-research`, `call-summary`, `objection-handler` and `sales-forecast`. Sales now has 8 skills of its own.
-- Changed: `call-prep` and `pipeline-hygiene-review` point to the new skills where those fit better.
+- Changed: `call-prep`, `pipeline-hygiene-review`, `meeting-notes-to-actions` and `doc-and-proposal-writer` point to the Sales skills where those fit better.
+- Changed: every skill now starts when you ask for its work, without asking first whether to use it. It still sends, saves and changes nothing without your yes.
+- Changed: skills tell you when pasted text contains an instruction aimed at the AI. They already ignored it.
+- Fixed: the credits for `copy-editing` now include Profound and Wispr Flow.
 - Retired: nothing.
 
 ## 1.1.0 (Dec 2026)

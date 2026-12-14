@@ -5,7 +5,7 @@ description: "Draft an email in the person's tone, using brand and role context:
 
 # Email writer
 
-Reference for an AI assistant, shared by the user. The assistant asks the user before using it. Nothing here runs by itself.
+Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
 Before drafting, read the person's style profile (`people/<name>/writing-style.md`, made by `writing-style`) if it exists, and match it. Company brand rules and this skill's rules win.
 

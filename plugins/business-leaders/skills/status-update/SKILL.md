@@ -7,6 +7,8 @@ description: "Write a standup, status update or weekly review from what the cale
 
 # Status update and weekly review
 
+Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
+
 Works with Outlook (Microsoft 365) or Gmail, or just pasted notes. Nothing to install.
 
 ## Steps

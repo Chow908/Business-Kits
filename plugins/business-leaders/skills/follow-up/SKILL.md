@@ -7,6 +7,8 @@ description: "For managers: find sent emails nobody has answered, and people wai
 
 # Follow-up
 
+Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
+
 Works with Outlook (Microsoft 365) or Gmail, or pasted threads. Nothing to install.
 
 ## Steps

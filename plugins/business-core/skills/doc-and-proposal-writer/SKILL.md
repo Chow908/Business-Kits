@@ -1,11 +1,11 @@
 ---
 name: doc-and-proposal-writer
-description: "Draft a business document or proposal from a brief, a template if one exists, and approved facts. Use when a letter, memo or proposal needs a first draft. Never sends. Not for short email replies."
+description: "Draft a business document or proposal from a brief, a template if one exists, and approved facts. Use when a letter, memo or proposal needs a first draft. Never sends. Not for short email replies. For a priced customer quote, use quote-proposal-drafter if you have it."
 ---
 
 # Document and proposal writer
 
-Reference for an AI assistant, shared by the user. The assistant asks the user before using it. Nothing here runs by itself.
+Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
 Before drafting, read the person's style profile (`people/<name>/writing-style.md`, made by `writing-style`) if it exists, and match it. Company brand rules and this skill's rules win.
 

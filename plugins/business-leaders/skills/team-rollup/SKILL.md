@@ -5,6 +5,8 @@ description: "For managers: combine your own team's updates into one short repor
 
 # Team rollup
 
+Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
+
 ## Before you start
 1. Read the company files if there are any (see the end of this skill). If a rule there conflicts with this skill, the stricter one wins. If a rule or document you need is missing, carry on, mark it `[NEEDS: ...]` and warn at the top. Never invent a rule.
 2. If the company keeps a list of approved skills and this one is marked not approved, say so and stop. If there is no list, carry on.
