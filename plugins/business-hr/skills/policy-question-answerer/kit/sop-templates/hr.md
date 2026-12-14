@@ -92,9 +92,7 @@ Write the rules here:
 
 ## Skills that read this pack
 
-- `candidate-screen-summarizer` reads: Fair hiring rules; Job criteria format; Personal data handling.
 
-- `employee-onboarding-checklist` reads: Onboarding sequence; Offer and contract approval path; Time-off and benefits facts; Personal data handling.
 
 - `policy-question-answerer` reads: Policy library; Time-off and benefits facts; Personal data handling.
 

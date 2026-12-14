@@ -36,4 +36,4 @@ Imported on 2026-12-02 (v1.0.4 or v1.0.5). The upstream project may have changed
 
 ## Changes for the department packs
 
-The SKILL.md header was reduced to name and description, the description was edited to say when not to use the skill, file paths were pointed at copies inside this folder, and a Company files section was added at the end.
+The SKILL.md header was reduced to name and description, the description was shortened and says when not to use the skill, references to skills that are not in these packs were removed, file paths were pointed at copies inside this folder, and a Company files section was added at the end.

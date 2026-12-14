@@ -1,10 +1,10 @@
 # SOP this skill reads
 
-Department pack: `Product and Projects`. Template: `kit/sop-templates/product.md` (in this skill's folder). Request it with `sop-intake` if any section is missing, stale, or not yet approved. Do not invent the rules.
+Department pack: `Product and Projects`. Template: `kit/sop-templates/product.md` (in this skill's folder). `sop-intake` can collect them. Do not invent the rules.
 
 | Section | Why this skill reads it |
 |---|---|
-| Meeting notes and action format | Required input. If it is not approved, stop. |
-| Who is informed | Required input. If it is not approved, stop. |
+| Meeting notes and action format | Used when available. If it is missing, mark the gap. |
+| Who is informed | Used when available. If it is missing, mark the gap. |
 
-Status values: `received`, `missing`, `approved`. Only `approved` unblocks a draft.
+Status values: `received`, `missing`, `approved`. Treat anything that isn't `approved` as a gap to mark, not a reason to stop.

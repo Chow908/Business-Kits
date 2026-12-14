@@ -11,7 +11,7 @@ Source: Community (obra/superpowers, 331.6k stars). MIT at commit 22f0b463e7a5. 
 
 Scripts: This skill has no scripts.
 
-The upstream skill text follows, unchanged.
+The upstream skill text follows. `PROVENANCE.md` lists any changes.
 
 ---
 
@@ -133,4 +133,4 @@ Skip any step = lying, not verifying
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/<your department>/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask for them; if there are none, say so and ask for what you need.
+If the company has a shared folder, read `company-context.md` and `departments/<your department>/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

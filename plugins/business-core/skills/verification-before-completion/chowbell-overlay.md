@@ -24,7 +24,7 @@ For office work, 'verification' means checking the draft against the request, th
 
 ## Learning your patterns
 
-Before a run, read the person's role context (`people/<name>/README.md`) and any approved pattern notes. After a run, if the person changed the draft or corrected a choice, offer at most one short pattern note for their personal folder, and a `skill-change` note through `skill-improver` when the skill itself was wrong. Both are proposals and nothing is saved without a yes. Approved patterns help the assistant predict the person's usual choices next time; it still shows every draft. Guide: `kit/guides/learning-loop.md` in this skill's folder.
+Before a run, read the person's role context (`people/<name>/README.md`) and any approved pattern notes. After a run, if the person changed the draft or corrected a choice, offer at most one short pattern note for their personal folder, and a short note for whoever looks after the skills when the skill itself was wrong. Both are proposals and nothing is saved without a yes. Approved patterns help the assistant predict the person's usual choices next time; it still shows every draft. Guide: `kit/guides/learning-loop.md` in this skill's folder.
 
 ## Read order
 

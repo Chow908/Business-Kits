@@ -103,11 +103,8 @@ Write the rules here:
 
 ## Skills that read this pack
 
-- `inbox-triage-to-tasks` reads: Inbox tags and response times; Confidential vs shareable; Decision log format.
 
-- `leadership-brief-builder` reads: Weekly brief template; Confidential vs shareable; Decision log format.
 
-- `calendar-and-travel-coordinator` reads: Calendar and travel policy; Spending authority; Signature and letterhead.
 
 
 After filling this in, run `sop-intake` so the status table can be marked received, then have the owner mark approved.

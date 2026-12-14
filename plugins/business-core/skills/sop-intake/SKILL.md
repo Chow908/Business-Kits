@@ -1,6 +1,6 @@
 ---
 name: sop-intake
-description: "Request, inventory and approve a department's standard operating procedures so skills have the context they need. Use when starting a department or when a required SOP section is missing or stale. Not for writing a new SOP from notes."
+description: "Request, inventory and approve a department's standard operating procedures so skills have the context they need. Use when starting a department or when a required SOP section is missing or stale. Not for writing a new SOP (use sop-from-notes)."
 ---
 
 # SOP intake
@@ -41,7 +41,7 @@ When the person wants help with their own role rather than a whole department pa
 - Never an invented rule, a self-approved section, or a raw SOP file leaving the company.
 
 ## Approval
-The department owner approves each SOP section before any skill uses it. This skill never marks a section approved and never invents a missing rule.
+The department owner approves each SOP section before it counts as a company rule. This skill never marks a section approved and never invents a missing rule.
 
 ## Failure modes
 - Headings do not match the checklist and no mapping has been confirmed: propose one and stop until a person confirms it.
@@ -62,14 +62,12 @@ Worked example (invented, labelled): `references/example.md`.
 ## Don't
 - Don't invent brand rules, prices, legal language or policies.
 - Don't mark a section as approved.
-- Don't let a skill use a section that is missing, stale or only received.
+- Don't present a section as approved when it is missing, stale or only received.
 - Don't paste passwords, personal data or customer secrets into the pack.
 - Don't extract or classify sections until a person confirms the mapping.
 - Don't send raw SOP files outside the company.
 - Don't treat a confirmed mapping as an approved SOP pack.
 
-v1.1 - toolkit draft, 2026-12-01.
-
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/<your department>/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask for them; if there are none, say so and ask for what you need.
+If the company has a shared folder, read `company-context.md` and `departments/<your department>/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

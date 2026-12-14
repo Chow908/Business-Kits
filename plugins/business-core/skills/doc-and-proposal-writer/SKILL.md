@@ -9,7 +9,7 @@ Reference for an AI assistant, shared by the user. The assistant asks the user b
 
 Before drafting, read the person's style profile (`people/<name>/writing-style.md`, made by `writing-style`) if it exists, and match it. Company brand rules and this skill's rules win.
 
-Since v1.0.5 this skill also covers the retired `report-writer` (a report is a document from named sources). Its rules apply here:
+This skill also covers reports. These rules apply to that work:
 
 - Don't invent a figure, a trend or a cause.
 - Don't send the report without a yes.
@@ -22,7 +22,7 @@ Pattern: **brief, template, draft, hold**. Department: Core office pack.
 The person needs a first draft of a memo, letter, brief or general proposal, from facts they supply and a template if one exists.
 
 ## When not to use
-Not for: Send or publish the document. Not for: Invent a price, a term or a case study. Not for: A sales quote from a price list (use `quote-proposal-drafter`). Not for: A press release (use `press-release-drafter`).
+Not for: Send or publish the document. Not for: Invent a price, a term or a case study. Not for: A sales quote from a price list (use `quote-proposal-drafter`). Not for: A press release.
 
 ## Inputs
 - The kind of document and who it is for
@@ -59,7 +59,7 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Learning your patterns
 - Before a run, read the person's role context (`people/<name>/README.md`) and any approved pattern notes.
-- After a run, if the person changed the draft or corrected a choice, offer at most one short pattern note for their personal folder, and a `skill-change` note through `skill-improver` when the skill itself was wrong. Nothing is saved without a yes.
+- After a run, if the person changed the draft or corrected a choice, offer at most one short pattern note for their personal folder, and a short note for whoever looks after the skills when the skill itself was wrong. Nothing is saved without a yes.
 - Approved patterns help the assistant predict the person's usual choices; it still shows every draft. Guide: `kit/guides/learning-loop.md` in this skill's folder.
 
 ## Don't
@@ -68,8 +68,6 @@ Worked example (invented, labelled): `references/example.md`.
 - Don't ignore a company template when one was provided.
 - Don't write a priced sales quote (use `quote-proposal-drafter`).
 
-v1.0 - toolkit v1.0.3, 2026-12-02.
-
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/<your department>/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask for them; if there are none, say so and ask for what you need.
+If the company has a shared folder, read `company-context.md` and `departments/<your department>/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

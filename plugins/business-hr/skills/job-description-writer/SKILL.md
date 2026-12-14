@@ -13,7 +13,7 @@ Pattern: **role, draft, check, hold**. Department: Core office pack.
 The person needs a job description or posting drafted from the role, must-haves, nice-to-haves and any pay range they supply.
 
 ## When not to use
-Not for: Post the job or email it to a board. Not for: Invent a salary, a benefit or a requirement. Not for: Screen candidates (use `candidate-screen-summarizer`).
+Not for: Post the job or email it to a board. Not for: Invent a salary, a benefit or a requirement. Not for: Screen candidates.
 
 ## Inputs
 - The role title, team, location or remote rule, and employment type
@@ -52,8 +52,6 @@ Worked example (invented, labelled): `references/example.md`.
 - Don't write requirements that are not job-related, or ignore a wording flag.
 - Don't give legal advice about employment law.
 
-v1.0 - toolkit v1.0.3, 2026-12-02.
-
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/hr/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask for them; if there are none, say so and ask for what you need.
+If the company has a shared folder, read `company-context.md` and `departments/hr/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

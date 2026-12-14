@@ -13,7 +13,7 @@ Pattern: **role, questions, guide, hold**. Department: Core office pack.
 The person needs a first set of job-related interview questions, and a simple score guide, from the job description or the must-haves.
 
 ## When not to use
-Not for: Decide whom to hire. Not for: Ask or draft questions about protected traits, family, health, age, religion or similar. Not for: Screen a stack of resumes (use `candidate-screen-summarizer`).
+Not for: Decide whom to hire. Not for: Ask or draft questions about protected traits, family, health, age, religion or similar. Not for: Screen a stack of resumes.
 
 ## Inputs
 - The job description or the must-haves, and the interview stage
@@ -50,8 +50,6 @@ Worked example (invented, labelled): `references/example.md`.
 - Don't send the pack to a panel or an ATS without a yes.
 - Don't present this as legal advice.
 
-v1.0 - toolkit v1.0.3, 2026-12-02.
-
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/hr/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask for them; if there are none, say so and ask for what you need.
+If the company has a shared folder, read `company-context.md` and `departments/hr/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

@@ -36,7 +36,7 @@ Steps, in plain words:
 5. Copy in the template stubs, and keep only Markdown in the library.
 
 ## 3. Check it with a real denial
-A clean permission list is not proof. Use the `permissions-check` skill, which needs no administrator rights and changes nothing:
+A clean permission list is not proof. Test it yourself, which needs no administrator rights and changes nothing:
 1. A site owner opens the read-only Manage access panel for the department site and pastes it. The assistant reports who has access and flags anything broader than the department's group (everyone links, direct individuals, guests).
 2. A colleague in another department, who is not in the group, tries to open the folder link and pastes exactly what they see. A real denial ("You need permission to access this site") is the pass.
 3. Record the result and give it to the site owner. Only the owner or an administrator changes access.

@@ -25,7 +25,7 @@ Not for: Approving or buying anything. Not for: Investment, tax or legal advice.
 1. Frame the decision, the decider and the deadline in two lines.
 2. List costs (one-off and yearly) and benefits (money, hours, risk reduced) per option. Every number names its source or is marked as an estimate.
 3. Compare options in a table with total cost, yearly benefit, payback in months, and ROI. Show the arithmetic. Use NPV only if the company gives a rate.
-4. Run a short pre-mortem on the recommended option (see `pre-mortem` if it is loaded): the top three risks and what would reduce them.
+4. Run a short pre-mortem on the recommended option: the top three risks and what would reduce them.
 5. Draft the recommendation and the ask in three sentences, then the one-page case. Check every figure against its source before calling it done.
 
 ## Outputs
@@ -52,9 +52,6 @@ Worked example (invented, labelled): `references/example.md`.
 - Don't present estimates as facts.
 - Don't give investment, tax or legal advice.
 
-
-v1.0 - toolkit v1.0.5, 2026-12-02.
-
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/finance/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask for them; if there are none, say so and ask for what you need.
+If the company has a shared folder, read `company-context.md` and `departments/finance/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

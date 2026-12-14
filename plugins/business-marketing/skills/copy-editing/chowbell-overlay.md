@@ -20,7 +20,7 @@ Verdict: Instruction-only (no scripts upstream in this skill). This skill has no
 
 ## How it fits with the Chowbell skills
 
-Primary for proofreading and tightening copy (replaces the v1.0.4 copy-editing from alirezarezvani/claude-skills, which was derived from this original). Chowbell's `proof-and-tone-editor` and `brand-voice-checker` are retired into it: never change a price, a date, a quote or a disclaimer, and check against the company voice rules. Draft translations: label them as machine drafts that need a fluent reviewer.
+Primary for proofreading and tightening copy. It also covers proofreading and brand voice checks: never change a price, a date, a quote or a disclaimer, and check against the company voice rules. Draft translations: label them as machine drafts that need a fluent reviewer.
 
 ## Your writing style
 
@@ -30,19 +30,19 @@ Before drafting, read the person's style profile at `people/<name>/writing-style
 
 The upstream skill, then this overlay, then any company, department or person patch in the shared folder.
 
-## Merged from Chowbell `brand-voice-checker`
+## Brand voice checks
 
-Since v1.0.5 this skill also covers the retired `brand-voice-checker` (a voice check is an editing sweep against the voice rules). Its rules apply here:
+This skill also covers brand voice checks. These rules apply to that work:
 
 - Don't apply changes silently.
 - Don't change facts, names or numbers.
 - Don't judge quality beyond the written rules.
 - Don't invent SOP rules that were not provided and approved.
-- Don't run a draft when a required SOP section is missing, stale or only received.
+- Don't call a draft final while it still has a `[NEEDS: ...]` gap.
 
-## Merged from Chowbell `proof-and-tone-editor`
+## Proofreading and translation
 
-Proofreading and draft translations from the retired `proof-and-tone-editor` live here; tone goes to `humanizer`. Its rules apply here:
+This skill also covers proofreading and draft translations. These rules apply to that work:
 
 - Don't send or publish the edited text without a yes.
 - Don't change the meaning, a price, a date, a quote or a disclaimer.

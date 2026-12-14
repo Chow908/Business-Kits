@@ -21,11 +21,11 @@ The ready template pack is in `templates/shared-context/`, starting at https://b
 2. **Link large files, summarize them.** For a deck, spreadsheet, PDF or image, keep the original where it lives. Add a short `.md` summary next to the context that links to it (`templates/shared-context/note-templates/large-file-summary.md`). Never copy a large file into the tree.
 3. **Work from the local synced copy.** Read and write on the synced copy and let sync run in the background. If a file is half-synced or shows a conflict, do not use it; tell the person.
 4. **One writer per file, one note per file.** Each file has one owner who edits it. Everyone else, and every AI, proposes a new file in the department's `inbox/`, named `YYYY-MM-DD-topic-author.md`. The owner merges it into the canonical note (or approves it as a new note) and retires the proposal. This avoids two people editing the same file.
-5. **Permissions per department site or library; sync only what you may see.** Give each department its own site or library with explicit groups, not access on single files. Check it with the `permissions-check` skill. Sync only the folders you are allowed to open. Do not sync the whole library to every computer.
+5. **Permissions per department site or library; sync only what you may see.** Give each department its own site or library with explicit groups, not access on single files. Check it by asking a colleague from another department to open the folder: they should be refused. Sync only the folders you are allowed to open. Do not sync the whole library to every computer.
 6. **Stale-note rules.** Every note has `review_by`. After that date the note is `stale`. AIs may use a stale note as a hint, must say it is stale, and must not treat it as a rule. Owners review stale notes weekly: renew them, change them, or set `status: retired`. Retired notes are not read.
 
 ## Permissions
-One site or library per department with explicit groups, never "Everyone". Then run `skills/permissions-check/SKILL.md`: a read-only access report, and a colleague from another department tries to open the folder and gets a real denial.
+One site or library per department with explicit groups, never "Everyone". Then test it: a colleague from another department tries to open the folder and gets a real denial.
 
 ## Data handling
 What never goes in, and what to check with your AI provider: `guides/data-handling.md`.

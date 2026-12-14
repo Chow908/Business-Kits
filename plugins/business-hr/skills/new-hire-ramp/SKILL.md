@@ -7,13 +7,13 @@ description: "Build a guided first week from approved SOPs, decision logs and ro
 
 Reference for an AI assistant, shared by the user. The assistant asks the user before using it. Nothing here runs by itself.
 
-Since v1.0.5 this skill also covers the retired `employee-onboarding-checklist` (the checklist is the first part of the new hire's ramp). Its rules apply here:
+This skill also covers the new-hire checklist. These rules apply to that work:
 
 - Don't request or grant access yourself.
 - Don't include personal data beyond name and role.
 - Don't skip the owner and due date on any item.
 - Don't invent SOP rules that were not provided and approved.
-- Don't run a draft when a required SOP section is missing, stale or only received.
+- Don't call a draft final while it still has a `[NEEDS: ...]` gap.
 
 Pattern: **collect context, plan the week, guide, approve**. Department: Shared workflow.
 
@@ -25,7 +25,7 @@ Not for: Create their email and catalogue access. Not for: Tell me how long unti
 
 ## Inputs
 - Role, start date, manager, and team
-- Approved SOP packs for the departments the role will work with
+- SOPs for the departments the role will work with, if there are any
 - The decision log and any handover packs from earlier offboarding
 - The onboarding sequence SOP and personal-data rules from HR
 - Systems and people the role must meet in week one
@@ -34,7 +34,7 @@ Not for: Create their email and catalogue access. Not for: Tell me how long unti
 1. List the SOP sections, decision-log entries and handover items that apply to this role. Leave out anything confidential the role must not see.
 2. Build a first-week plan, day by day: what to read, who to meet, what to watch, and the first small piece of real work, with owners and times.
 3. Attach the exact SOP sections and decision-log entries to each day, so the new hire is not handed a pile and wished luck.
-4. Draft a welcome message and a short 'how we work' note from the approved SOPs only.
+4. Draft a welcome message and a short 'how we work' note from the approved SOPs. Where there are none, mark the gap `[NEEDS: ...]`.
 5. List access and equipment as a request checklist for a person to raise, never as accounts to create.
 6. Output the week plan, the reading list, the welcome draft, and the access checklist. Label any 'time to productive' figures as illustrative, not measured results.
 
@@ -47,7 +47,7 @@ Not for: Create their email and catalogue access. Not for: Tell me how long unti
 The manager approves the week plan and the welcome message. A person approves every access request before it is raised. This skill never creates accounts or writes to the HR system.
 
 ## Failure modes
-- No approved SOP pack for the role's department: stop and request it via `sop-intake`. The plan cannot invent 'how we work'.
+- No SOPs for the role's department: build the plan anyway, mark each gap `[NEEDS: ...]` and warn the manager. Never invent 'how we work'.
 - No decision log or handover: say so, and build the week from SOPs only, with a gap noted for the manager.
 - Role or start date missing: ask; do not assume a Monday.
 - Approval not given: leave the plan and welcome as drafts.
@@ -66,8 +66,6 @@ Worked example (invented, labelled): `references/example.md`.
 - Don't present illustrative timings as a measured result or a promise.
 - Don't give the new hire SOP sections that were not approved for them.
 
-v1.1 - toolkit draft, 2026-12-01.
-
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/hr/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask for them; if there are none, say so and ask for what you need.
+If the company has a shared folder, read `company-context.md` and `departments/hr/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

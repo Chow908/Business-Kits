@@ -1,6 +1,6 @@
 ---
 name: triage-nda
-description: "Rapidly triage an incoming NDA and classify it as GREEN (standard approval), YELLOW (counsel review), or RED (full legal review). Use when a new NDA arrives from sales or business development, when screening for embedded non-solicits, non-competes, or missing carveouts, or when deciding whether an NDA can be signed under standard delegation. Not legal advice, and not for other kinds of contract."
+description: "Sort an incoming NDA into green (standard approval), yellow (counsel review) or red (full legal review), with the reasons. Use when a new NDA arrives and someone needs to know who must look at it. Not legal advice, and not for other kinds of contract."
 ---
 
 ## Toolkit preface (added by Chowbell Business Ops; not part of the upstream skill)
@@ -11,7 +11,7 @@ Source: Community (anthropics/knowledge-work-plugins, 37.5k stars). Apache-2.0 a
 
 Scripts: This skill has no scripts.
 
-The upstream skill text follows, unchanged.
+The upstream skill text follows. `PROVENANCE.md` lists any changes.
 
 ---
 
@@ -274,4 +274,4 @@ For YELLOW and RED classifications:
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/legal/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask for them; if there are none, say so and ask for what you need.
+If the company has a shared folder, read `company-context.md` and `departments/legal/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

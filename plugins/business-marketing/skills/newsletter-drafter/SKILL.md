@@ -9,15 +9,13 @@ Reference for an AI assistant, shared by the user. The assistant asks the user b
 
 Before drafting, read the person's style profile (`people/<name>/writing-style.md`, made by `writing-style`) if it exists, and match it. Company brand rules and this skill's rules win.
 
-For internal updates and staff newsletters, `internal-comms` (Community, anthropics/skills) is primary, with this skill's rules merged into its overlay. This skill stays primary for customer newsletters.
-
 Pattern: **stories, structure, draft, hold**. Department: Core office pack.
 
 ## When to use
 The person needs a draft of a recurring newsletter or email update, from approved stories, links and brand notes.
 
 ## When not to use
-Not for: Send the newsletter. Not for: Invent a story, a quote or a result. Not for: A one-off press announcement (use `press-release-drafter`).
+Not for: Send the newsletter. Not for: Invent a story, a quote or a result. Not for: A one-off press announcement.
 
 ## Inputs
 - The issue (date or number), audience and usual sections
@@ -55,8 +53,6 @@ Worked example (invented, labelled): `references/example.md`.
 - Don't drop in an unapproved item to fill a section.
 - Don't load a campaign into a mail tool without a yes.
 
-v1.0 - toolkit v1.0.3, 2026-12-02.
-
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/marketing/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask for them; if there are none, say so and ask for what you need.
+If the company has a shared folder, read `company-context.md` and `departments/marketing/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

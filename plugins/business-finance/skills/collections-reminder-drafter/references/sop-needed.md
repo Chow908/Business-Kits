@@ -1,11 +1,11 @@
 # SOP this skill reads
 
-Department pack: `Finance and Accounting`. Template: `kit/sop-templates/finance.md` (in this skill's folder). Request it with `sop-intake` if any section is missing, stale, or not yet approved. Do not invent the rules.
+Department pack: `Finance and Accounting`. Template: `kit/sop-templates/finance.md` (in this skill's folder). `sop-intake` can collect them. Do not invent the rules.
 
 | Section | Why this skill reads it |
 |---|---|
-| Collections policy and reminder wording | Required input. If it is not approved, stop. |
-| Invoice numbering, payment terms and layout | Required input. If it is not approved, stop. |
-| Payment and posting approval limits | Required input. If it is not approved, stop. |
+| Collections policy and reminder wording | Required. If it is missing, stop and ask for it. |
+| Invoice numbering, payment terms and layout | Required. If it is missing, stop and ask for it. |
+| Payment and posting approval limits | Required. If it is missing, stop and ask for it. |
 
-Status values: `received`, `missing`, `approved`. Only `approved` unblocks a draft.
+Status values: `received`, `missing`, `approved`. Only use a rule that is `approved`, or that the person confirms is current.

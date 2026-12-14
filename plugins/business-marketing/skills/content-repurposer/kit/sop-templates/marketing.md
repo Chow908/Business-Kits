@@ -106,7 +106,6 @@ Write the rules here:
 
 - `campaign-report-builder` reads: Use cases and channels; Color palette; Fonts; Brand voice and marketing copy rules.
 
-- `brand-voice-checker` reads: Brand voice and marketing copy rules; Use cases and channels; Email formatting.
 
 
 After filling this in, run `sop-intake` so the status table can be marked received, then have the owner mark approved.

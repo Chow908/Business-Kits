@@ -1,9 +1,21 @@
 # Chowbell Business kit packs: changes
 
+## 1.1.0 (Dec 2026)
+
+- Changed: most skills now draft without company rules in place, and mark each gap with `[NEEDS: ...]`. Six skills for invoices, payment reminders, HR letters, contract review, compliance evidence and policy sign-offs stop and ask.
+- Changed: the manager skills no longer overlap with the shared ones. Each pair has its own trigger.
+- Changed: `follow-up` shows the wording of every nudge before saving a draft.
+- Changed: shorter descriptions for `call-prep` and `triage-nda`.
+- Fixed: credits now list all seven skills that come from, or build on, other projects.
+- Fixed: removed mentions of skills that aren't in the packs, and old version labels inside skills.
+- Added: clearer company setup steps for Claude Team and Enterprise.
+- Fixed: `call-prep` no longer contains instructions to send, book or update anything. It only reads and drafts.
+- Changed: the plain text downloads are split into one file per department and one for the shared skills, so chat AIs can read them.
+- Added: Windows commands for coding agents.
+- Retired: nothing.
+
 ## 1.0.0 (Dec 2026)
 
 First release of the department packs.
 
 - Added: 13 shared skills and 40 department skills in 10 packs, 53 skills in all.
-- Changed: nothing.
-- Retired: nothing.

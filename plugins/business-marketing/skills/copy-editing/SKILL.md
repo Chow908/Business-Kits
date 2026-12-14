@@ -11,7 +11,7 @@ Source: Community (coreyhaines31/marketingskills, 64.1k stars). MIT at commit 68
 
 Scripts: This skill has no runtime scripts. Upstream test or packaging files (evals, validators) are left out.
 
-The upstream skill text follows, unchanged.
+The upstream skill text follows. `PROVENANCE.md` lists any changes.
 
 ---
 
@@ -502,4 +502,4 @@ Copy editing isn't just for new content. Existing pages decay over time — outd
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/marketing/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask for them; if there are none, say so and ask for what you need.
+If the company has a shared folder, read `company-context.md` and `departments/marketing/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

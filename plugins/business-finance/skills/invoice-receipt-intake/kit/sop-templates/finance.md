@@ -105,7 +105,6 @@ Write the rules here:
 
 - `invoice-receipt-intake` reads: Chart of accounts and coding rules; Invoice numbering, payment terms and layout; Vendor onboarding rules; Payment and posting approval limits; Tax and recognition notes.
 
-- `reconciliation-matcher` reads: Chart of accounts and coding rules; Month-end calendar and matching rules; Document retention.
 
 - `collections-reminder-drafter` reads: Collections policy and reminder wording; Invoice numbering, payment terms and layout; Payment and posting approval limits.
 

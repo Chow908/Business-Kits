@@ -28,9 +28,9 @@ A patch may only make a skill stricter or more specific (for example a tighter t
 
 ## How a patch is made
 
-Use a `skill-change` note (see `note-templates/skill-change.md`). The `skill-improver` skill can draft one after a run. It never edits skill files. The lightest approval is the owner setting `status: approved` or replying yes to that proposal. Rejected (`retired`) and stale proposals are kept, not deleted. A `suggest-upstream` status means a copy with company details stripped, if the company wants to offer the change back.
+Use a `skill-change` note (see `note-templates/skill-change.md`). The assistant can draft one after a run. It never edits skill files. The lightest approval is the owner setting `status: approved` or replying yes to that proposal. Rejected (`retired`) and stale proposals are kept, not deleted. A `suggest-upstream` status means a copy with company details stripped, if the company wants to offer the change back.
 
-The `inbox-filer` applies approved patches to the overlay path and appends one line to that skill's `CHANGELOG.md`. It never writes to the published skill.
+The owner, or an AI with their approval, applies approved patches to the overlay path and appends one line to that skill's `CHANGELOG.md`. It never writes to the published skill.
 
 ## On upgrade
 

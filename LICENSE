@@ -43,5 +43,5 @@ Attribute to Chowbell Games.
 
 ## Third-party skills
 
-Skills imported from other projects (each has a PROVENANCE.md and its own LICENSE.txt in its folder) are not covered
+Skills imported from other projects (each has its own LICENSE.txt in its folder) are not covered
 by the terms above. They keep their own licenses (Apache License 2.0 or MIT; one also carries a NOTICE file). See THIRD-PARTY-NOTICES.md.

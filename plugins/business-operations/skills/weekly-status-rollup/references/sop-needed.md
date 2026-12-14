@@ -1,10 +1,10 @@
 # SOP this skill reads
 
-Department pack: `Operations`. Template: `kit/sop-templates/ops.md` (in this skill's folder). Request it with `sop-intake` if any section is missing, stale, or not yet approved. Do not invent the rules.
+Department pack: `Operations`. Template: `kit/sop-templates/ops.md` (in this skill's folder). `sop-intake` can collect them. Do not invent the rules.
 
 | Section | Why this skill reads it |
 |---|---|
-| Status report format | Required input. If it is not approved, stop. |
-| Outage and delay escalation | Required input. If it is not approved, stop. |
+| Status report format | Used when available. If it is missing, mark the gap. |
+| Outage and delay escalation | Used when available. If it is missing, mark the gap. |
 
-Status values: `received`, `missing`, `approved`. Only `approved` unblocks a draft.
+Status values: `received`, `missing`, `approved`. Treat anything that isn't `approved` as a gap to mark, not a reason to stop.

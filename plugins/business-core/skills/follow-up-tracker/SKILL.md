@@ -1,6 +1,6 @@
 ---
 name: follow-up-tracker
-description: "Track promises and waiting items from mail, meetings and tasks, and draft follow-ups. Use when owed work slips. Drafts only, and never sends. Not for chasing unpaid invoices or open sales leads."
+description: "Keep one running list of promises and waiting items from mail, meetings and tasks, with owners and dates. Use for \"what did we promise\", \"update the follow-up list\" or when owed work slips. Not for chasing unpaid invoices or open sales leads."
 ---
 
 # Follow-up tracker
@@ -48,7 +48,7 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Learning your patterns
 - Before a run, read the person's role context (`people/<name>/README.md`) and any approved pattern notes.
-- After a run, if the person changed the draft or corrected a choice, offer at most one short pattern note for their personal folder, and a `skill-change` note through `skill-improver` when the skill itself was wrong. Nothing is saved without a yes.
+- After a run, if the person changed the draft or corrected a choice, offer at most one short pattern note for their personal folder, and a short note for whoever looks after the skills when the skill itself was wrong. Nothing is saved without a yes.
 - Approved patterns help the assistant predict the person's usual choices; it still shows every draft. Guide: `kit/guides/learning-loop.md` in this skill's folder.
 
 ## Don't
@@ -56,8 +56,6 @@ Worked example (invented, labelled): `references/example.md`.
 - Don't invent a due date.
 - Don't nag on a loop the person has marked as waiting on purpose.
 
-v1.0 - toolkit v1.0.3, 2026-12-02.
-
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/<your department>/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask for them; if there are none, say so and ask for what you need.
+If the company has a shared folder, read `company-context.md` and `departments/<your department>/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

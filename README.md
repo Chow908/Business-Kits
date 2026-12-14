@@ -1,6 +1,6 @@
 # Business Kits
 
-53 skills for everyday company work, grouped by department. Version 1.0.0. Every output is a draft for a person to approve.
+53 skills for everyday company work, grouped by department. Version 1.1.0. Every output is a draft for a person to approve.
 
 Prefer to pick from a page, or not using GitHub? Use [the website](https://businessops.chowbellgames.com/#s-dept). It has the same skills as downloads.
 
@@ -31,8 +31,12 @@ Read the skills before you roll them out, and start with one department.
 Claude syncs a company's plugins from a **private or internal** repository, so make your own copy first.
 
 1. On this page, select **Use this template**, then **Create a new repository**. Make it private, in your company's GitHub organization.
-2. In Claude, an owner goes to **Organization settings > Plugins & skills > Marketplaces**, selects **Add plugins**, then **Sync from GitHub**, and enters your copy as `owner/repo`. Claude asks you to install its GitHub app on that repository.
-3. Set `business-core` to be installed for everyone. On Enterprise, assign each department's plugin to that department's group.
+2. In Claude, an owner goes to **Organization settings > Plugins & skills**, selects **Add**, then **Sync from GitHub**, and enters your copy as `owner/repo`. Some versions put this under **Marketplaces > Add plugins**. 
+3. When Claude asks, install the **Claude GitHub App** on your private copy. Claude can't read it without that.
+4. Set `business-core` to **Installed by default** (people can turn it off) or **Required** (they can't). Only Claude Code adds it automatically with a department plugin.
+5. Set the department plugins:
+   - **Enterprise:** open each plugin's menu, select **Group access...**, and set it to **Installed by default** for that department's group.
+   - **Team:** there are no groups, so choose **Available to install**. Each person adds their own department's plugin from **Customize > Plugins**.
 
 Claude's guide: [Manage plugins for your organization](https://support.claude.com/en/articles/13837433-manage-claude-cowork-plugins-for-your-organization).
 
@@ -43,8 +47,9 @@ Microsoft's guides don't describe a way to import skills from GitHub. Use the Co
 ### ChatGPT (workspace admins)
 
 1. Go to **Admin > Plugins**, select **Add**, then **Import marketplace**.
-2. Enter `https://github.com/Chow908/Business-Kits`, or your own copy. Leave the path empty. To stay on one version, enter a tag such as `v1.0.0`.
-3. Review the results, then set who gets each plugin.
+2. Enter `https://github.com/Chow908/Business-Kits`, or your own copy. Leave the path empty. To stay on one version, enter a tag such as `v1.1.0`.
+3. Select **Import marketplace**, and authorize GitHub when asked. The GitHub account must be able to read the repository.
+4. Review the results, then set who gets each plugin.
 
 OpenAI's guide: [Plugin management](https://learn.chatgpt.com/codex/enterprise/plugin-management).
 
@@ -75,9 +80,17 @@ mkdir -p ~/.agents/skills
 cp -R Business-Kits/plugins/business-core/skills/. Business-Kits/plugins/business-sales/skills/. ~/.agents/skills/
 ```
 
+On Windows, in PowerShell:
+
+```
+git clone --depth 1 https://github.com/Chow908/Business-Kits.git
+New-Item -ItemType Directory -Force "$HOME\.agents\skills" | Out-Null
+Copy-Item -Recurse -Force Business-Kits\plugins\business-core\skills\*, Business-Kits\plugins\business-sales\skills\* "$HOME\.agents\skills"
+```
+
 ## Keep your company's facts separate
 
-Skills read `company-context.md` and `departments/<department>/context.md` from your own shared folder. Put company rules and facts there, not in the skills, so an update never overwrites them. Never put company facts in a public repository.
+Skills read `company-context.md` and `departments/<department>/context.md` from your own shared folder. You don't need them to start: most skills draft anyway and mark what's missing with `[NEEDS: ...]`. Six stop and ask for the missing rule instead: the ones for invoices, payment reminders, HR letters, contract review, compliance evidence and policy sign-offs. Put company rules and facts there, not in the skills, so an update never overwrites them. Never put company facts in a public repository.
 
 ## Updates
 
@@ -85,4 +98,4 @@ Each release has a version tag, and [CHANGELOG.md](CHANGELOG.md) says what chang
 
 ## License
 
-Skills and guides are under CC BY 4.0, and code and templates are under MIT. Four skills come from other projects and keep their own licenses. See [LICENSE](LICENSE) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Skills and guides are under CC BY 4.0, and code and templates are under MIT. Seven skills come from, or build on, other projects and keep their own licenses. See [LICENSE](LICENSE) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

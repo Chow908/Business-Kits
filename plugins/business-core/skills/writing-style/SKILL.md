@@ -24,9 +24,9 @@ Not for: Reading a whole mailbox to guess a style. Not for: Writing as someone e
 1. Ask for the OK and for the samples. Say what will be kept: a short profile of patterns, not copies of the messages.
 2. Remove names, client details and figures from anything quoted. Keep at most three short example phrases.
 3. Draft the profile in the template's fields: tone, typical length, greetings and sign-offs, words and phrases they use and avoid, formatting (bullets, bold, paragraphs), how they say no or ask for something, and a short do/don't list. Keep it under 40 lines.
-4. Show the draft profile. On a yes, propose it as an inbox note with destination `people/<name>/writing-style.md`; `inbox-filer` files it. Nothing is saved without the yes.
-5. Updates: when the person edits a draft from any writing skill, offer one short change to the profile (for example "signs off 'Thanks, D' to colleagues"). Bigger changes to a skill go through `skill-improver`. Bump `updated:` on each approved change.
-6. The writing skills (`email-writer`, `doc-and-proposal-writer`, `humanizer`, `copy-editing` and the others listed as writers in the toolkit tiers file in this skill's folder) read the profile before drafting. Company brand rules and each skill's rules win over the profile.
+4. Show the draft profile. On a yes, propose it as an inbox note with destination `people/<name>/writing-style.md`; the folder's owner files it. Nothing is saved without the yes.
+5. Updates: when the person edits a draft from any writing skill, offer one short change to the profile (for example "signs off 'Thanks, D' to colleagues"). Bigger changes to a skill go to whoever looks after the skills. Bump `updated:` on each approved change.
+6. The writing skills (`email-writer`, `doc-and-proposal-writer`, `copy-editing`, `newsletter-drafter` and others) read the profile before drafting. Company brand rules and each skill's rules win over the profile.
 
 ## Outputs
 - A drafted style profile, and later small proposed updates to it.
@@ -52,9 +52,6 @@ Worked example (invented, labelled): `references/example.md`.
 - Don't store whole messages, client data or passwords in the profile.
 - Don't use the profile to send anything; it only shapes drafts.
 
-
-v1.0 - toolkit v1.0.5, 2026-12-02.
-
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/<your department>/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask for them; if there are none, say so and ask for what you need.
+If the company has a shared folder, read `company-context.md` and `departments/<your department>/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

@@ -1,12 +1,12 @@
 # SOP this skill reads
 
-Department pack: `Marketing`. Template: `kit/sop-templates/marketing.md` (in this skill's folder). Request it with `sop-intake` if any section is missing, stale, or not yet approved. Do not invent the rules.
+Department pack: `Marketing`. Template: `kit/sop-templates/marketing.md` (in this skill's folder). `sop-intake` can collect them. Do not invent the rules.
 
 | Section | Why this skill reads it |
 |---|---|
-| Use cases and channels | Required input. If it is not approved, stop. |
-| Color palette | Required input. If it is not approved, stop. |
-| Fonts | Required input. If it is not approved, stop. |
-| Brand voice and marketing copy rules | Required input. If it is not approved, stop. |
+| Use cases and channels | Used when available. If it is missing, mark the gap. |
+| Color palette | Used when available. If it is missing, mark the gap. |
+| Fonts | Used when available. If it is missing, mark the gap. |
+| Brand voice and marketing copy rules | Used when available. If it is missing, mark the gap. |
 
-Status values: `received`, `missing`, `approved`. Only `approved` unblocks a draft.
+Status values: `received`, `missing`, `approved`. Treat anything that isn't `approved` as a gap to mark, not a reason to stop.
