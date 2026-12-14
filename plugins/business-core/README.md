@@ -10,6 +10,7 @@ In Claude Code:
 
 | Skill | What it does |
 |---|---|
+| [`skill-finder`](skills/skill-finder/SKILL.md) | Find the three to five skills in this kit that fit someone's real work. With their OK it looks at two weeks of sent mail and calendar first; without a connection it asks four short questions. Use for "which skills should I use", "find skills for me", "where do I start with this kit" or "what could you take off my plate". Not for doing one clear task (use that skill) or sorting today's inbox (use email-to-briefing). |
 | [`email-to-briefing`](skills/email-to-briefing/SKILL.md) | Sort a busy inbox into decisions, work, waiting and things to file, checked against today's calendar and tasks. Use for "sort my inbox" or "triage my email". Not for writing the replies themselves (use email-writer). |
 | [`meeting-notes-to-actions`](skills/meeting-notes-to-actions/SKILL.md) | Turn meeting notes or a transcript you paste or attach into a short recap, decisions, action items with owners and dates, and follow-up drafts. Use for "turn these notes into actions" or when action items get lost. Not for a status report that no meeting produced. For a sales call or meeting with a customer, use call-summary if you have it. |
 | [`sop-intake`](skills/sop-intake/SKILL.md) | Request, inventory and approve a department's standard operating procedures so skills have the context they need. Use when starting a department or when a required SOP section is missing or stale. Not for writing a new SOP (use sop-from-notes). |

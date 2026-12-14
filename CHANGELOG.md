@@ -1,5 +1,10 @@
 # Chowbell Business kit packs: changes
 
+## 1.3.0 (Dec 2026)
+
+- Added: `skill-finder`, a shared skill that suggests three to five skills for your work. With your OK it looks at two weeks of your sent mail and calendar first. Without a connection it asks four short questions. It saves nothing about you.
+- Retired: nothing.
+
 ## 1.2.0 (Dec 2026)
 
 - Added: four Sales skills: `account-research`, `call-summary`, `objection-handler` and `sales-forecast`. Sales now has 8 skills of its own.
