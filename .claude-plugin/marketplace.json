@@ -1,0 +1,76 @@
+{
+  "name": "business-kits",
+  "owner": {
+    "name": "Chowbell",
+    "url": "https://businessops.chowbellgames.com"
+  },
+  "description": "Department skills for everyday company work. Every output is a draft for a person to approve.",
+  "plugins": [
+    {
+      "name": "business-core",
+      "source": "./plugins/business-core",
+      "description": "Shared skills for every department: email, meetings, SOPs, summaries and follow-ups.",
+      "category": "productivity"
+    },
+    {
+      "name": "business-leaders",
+      "source": "./plugins/business-leaders",
+      "description": "Leaders and managers skills. Briefings, decisions, one-to-ones and the team report.",
+      "category": "productivity"
+    },
+    {
+      "name": "business-operations",
+      "source": "./plugins/business-operations",
+      "description": "Operations skills. Renewals, weekly reporting and handovers.",
+      "category": "productivity"
+    },
+    {
+      "name": "business-sales",
+      "source": "./plugins/business-sales",
+      "description": "Sales skills. Call preparation, follow-ups, pipeline and quotes.",
+      "category": "productivity"
+    },
+    {
+      "name": "business-marketing",
+      "source": "./plugins/business-marketing",
+      "description": "Marketing skills. Reports, newsletters, editing and reuse of content.",
+      "category": "productivity"
+    },
+    {
+      "name": "business-support",
+      "source": "./plugins/business-support",
+      "description": "Customer support skills. Ticket sorting, reply drafts and help articles.",
+      "category": "productivity"
+    },
+    {
+      "name": "business-finance",
+      "source": "./plugins/business-finance",
+      "description": "Finance and accounting skills. Invoices, reminders, variance notes and business cases.",
+      "category": "productivity"
+    },
+    {
+      "name": "business-hr",
+      "source": "./plugins/business-hr",
+      "description": "HR and people skills. Job descriptions, interviews, letters, policy answers and first weeks.",
+      "category": "productivity"
+    },
+    {
+      "name": "business-it",
+      "source": "./plugins/business-it",
+      "description": "IT skills. Access requests, helpdesk answers and licences.",
+      "category": "productivity"
+    },
+    {
+      "name": "business-legal",
+      "source": "./plugins/business-legal",
+      "description": "Legal and compliance skills. Contract and NDA first passes, evidence and sign-offs.",
+      "category": "productivity"
+    },
+    {
+      "name": "business-product",
+      "source": "./plugins/business-product",
+      "description": "Product and projects skills. Decisions, feedback themes and the risk log.",
+      "category": "productivity"
+    }
+  ]
+}

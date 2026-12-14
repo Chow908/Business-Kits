@@ -1,0 +1,21 @@
+{
+  "name": "business-hr",
+  "displayName": "Business kit: HR and people",
+  "version": "1.0.0",
+  "description": "HR and people skills. Job descriptions, interviews, letters, policy answers and first weeks.",
+  "author": {
+    "name": "Chowbell",
+    "url": "https://businessops.chowbellgames.com"
+  },
+  "homepage": "https://businessops.chowbellgames.com/#s-dept/hr",
+  "repository": "https://github.com/Chow908/Business-Kits",
+  "license": "CC-BY-4.0 AND MIT",
+  "keywords": [
+    "business",
+    "hr",
+    "skills"
+  ],
+  "dependencies": [
+    "business-core"
+  ]
+}

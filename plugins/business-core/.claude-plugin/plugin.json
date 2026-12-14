@@ -1,0 +1,18 @@
+{
+  "name": "business-core",
+  "displayName": "Business kit: Shared skills",
+  "version": "1.0.0",
+  "description": "Shared skills for every department: email, meetings, SOPs, summaries and follow-ups.",
+  "author": {
+    "name": "Chowbell",
+    "url": "https://businessops.chowbellgames.com"
+  },
+  "homepage": "https://businessops.chowbellgames.com/#s-dept",
+  "repository": "https://github.com/Chow908/Business-Kits",
+  "license": "CC-BY-4.0 AND MIT",
+  "keywords": [
+    "business",
+    "shared",
+    "skills"
+  ]
+}

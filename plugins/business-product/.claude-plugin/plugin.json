@@ -1,0 +1,21 @@
+{
+  "name": "business-product",
+  "displayName": "Business kit: Product and projects",
+  "version": "1.0.0",
+  "description": "Product and projects skills. Decisions, feedback themes and the risk log.",
+  "author": {
+    "name": "Chowbell",
+    "url": "https://businessops.chowbellgames.com"
+  },
+  "homepage": "https://businessops.chowbellgames.com/#s-dept/product",
+  "repository": "https://github.com/Chow908/Business-Kits",
+  "license": "CC-BY-4.0 AND MIT",
+  "keywords": [
+    "business",
+    "product",
+    "skills"
+  ],
+  "dependencies": [
+    "business-core"
+  ]
+}

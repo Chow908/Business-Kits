@@ -1,0 +1,21 @@
+{
+  "name": "business-operations",
+  "displayName": "Business kit: Operations",
+  "version": "1.0.0",
+  "description": "Operations skills. Renewals, weekly reporting and handovers.",
+  "author": {
+    "name": "Chowbell",
+    "url": "https://businessops.chowbellgames.com"
+  },
+  "homepage": "https://businessops.chowbellgames.com/#s-dept/operations",
+  "repository": "https://github.com/Chow908/Business-Kits",
+  "license": "CC-BY-4.0 AND MIT",
+  "keywords": [
+    "business",
+    "operations",
+    "skills"
+  ],
+  "dependencies": [
+    "business-core"
+  ]
+}

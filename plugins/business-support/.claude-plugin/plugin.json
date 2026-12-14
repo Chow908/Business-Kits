@@ -1,0 +1,21 @@
+{
+  "name": "business-support",
+  "displayName": "Business kit: Customer support",
+  "version": "1.0.0",
+  "description": "Customer support skills. Ticket sorting, reply drafts and help articles.",
+  "author": {
+    "name": "Chowbell",
+    "url": "https://businessops.chowbellgames.com"
+  },
+  "homepage": "https://businessops.chowbellgames.com/#s-dept/support",
+  "repository": "https://github.com/Chow908/Business-Kits",
+  "license": "CC-BY-4.0 AND MIT",
+  "keywords": [
+    "business",
+    "support",
+    "skills"
+  ],
+  "dependencies": [
+    "business-core"
+  ]
+}

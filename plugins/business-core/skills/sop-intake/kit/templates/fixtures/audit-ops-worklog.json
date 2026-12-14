@@ -1,0 +1,41 @@
+{
+  "label": "Invented export from an internal work-log tool. Not a real system or a real company.",
+  "exported": "2026-11-02",
+  "items": [
+    {
+      "orgUnit": "Finance",
+      "workItem": "Retype supplier invoices into the books",
+      "cadence": "weekly",
+      "avgDurationMin": 90,
+      "apps": [
+        "email",
+        "spreadsheet"
+      ],
+      "friction": "Typos and duplicates",
+      "accountable": "Bookkeeper (invented)"
+    },
+    {
+      "orgUnit": "Finance",
+      "workItem": "Match bank lines to the ledger at month end",
+      "cadence": "monthly",
+      "avgDurationMin": 240,
+      "apps": [
+        "bank export",
+        "spreadsheet"
+      ],
+      "friction": "Slow and tedious",
+      "accountable": "Bookkeeper (invented)"
+    },
+    {
+      "orgUnit": "Support",
+      "workItem": "Answer the same billing questions",
+      "cadence": "daily",
+      "avgDurationMin": 20,
+      "apps": [
+        "helpdesk"
+      ],
+      "friction": "Same five answers",
+      "accountable": "Support lead (invented)"
+    }
+  ]
+}

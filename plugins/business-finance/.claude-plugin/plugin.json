@@ -1,0 +1,21 @@
+{
+  "name": "business-finance",
+  "displayName": "Business kit: Finance and accounting",
+  "version": "1.0.0",
+  "description": "Finance and accounting skills. Invoices, reminders, variance notes and business cases.",
+  "author": {
+    "name": "Chowbell",
+    "url": "https://businessops.chowbellgames.com"
+  },
+  "homepage": "https://businessops.chowbellgames.com/#s-dept/finance",
+  "repository": "https://github.com/Chow908/Business-Kits",
+  "license": "CC-BY-4.0 AND MIT",
+  "keywords": [
+    "business",
+    "finance",
+    "skills"
+  ],
+  "dependencies": [
+    "business-core"
+  ]
+}

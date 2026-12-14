@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Field or section mapping (proposed or confirmed)",
+  "type": "object",
+  "required": [
+    "kind",
+    "version",
+    "fields"
+  ],
+  "properties": {
+    "kind": {
+      "type": "string",
+      "enum": [
+        "audit-export",
+        "sop-pack"
+      ]
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "source_format": {
+      "type": "string",
+      "enum": [
+        "csv",
+        "xlsx",
+        "json",
+        "pasted-table",
+        "document"
+      ]
+    },
+    "source_name": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    },
+    "confirmed": {
+      "type": "boolean"
+    },
+    "confirmed_by": {
+      "type": "string"
+    },
+    "confirmed_on": {
+      "type": "string"
+    },
+    "privacy": {
+      "type": "object",
+      "properties": {
+        "processed_in": {
+          "type": "string"
+        },
+        "redacted_before_draft": {
+          "type": "boolean"
+        },
+        "raw_export_leaves_company": {
+          "type": "boolean"
+        }
+      }
+    },
+    "fields": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "status",
+          "confidence"
+        ],
+        "properties": {
+          "source": {
+            "type": [
+              "string",
+              "array",
+              "null"
+            ]
+          },
+          "confidence": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "proposed",
+              "confirmed",
+              "missing",
+              "unclear"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "department": {
+      "type": "string"
+    }
+  }
+}

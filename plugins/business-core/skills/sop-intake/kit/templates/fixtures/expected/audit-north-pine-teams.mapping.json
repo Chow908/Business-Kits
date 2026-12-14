@@ -1,0 +1,57 @@
+{
+  "kind": "audit-export",
+  "version": 1,
+  "source_format": "csv",
+  "source_name": "audit-north-pine-teams.csv",
+  "label": "Invented North Pine Outfitters team spreadsheet. Not a real export.",
+  "confirmed": true,
+  "confirmed_by": "Engineer (invented)",
+  "confirmed_on": "2026-11-20",
+  "privacy": {
+    "processed_in": "the company's own environment",
+    "redacted_before_draft": true,
+    "raw_export_leaves_company": false
+  },
+  "fields": {
+    "department": {
+      "source": "Team",
+      "confidence": 0.96,
+      "status": "confirmed"
+    },
+    "task": {
+      "source": "Recurring work",
+      "confidence": 0.95,
+      "status": "confirmed"
+    },
+    "frequency": {
+      "source": "How often",
+      "confidence": 0.93,
+      "status": "confirmed"
+    },
+    "time_per_run_min": {
+      "source": "Minutes per run",
+      "confidence": 0.97,
+      "status": "confirmed"
+    },
+    "people_involved": {
+      "source": "People",
+      "confidence": 0.9,
+      "status": "confirmed"
+    },
+    "tools_used": {
+      "source": "Systems used",
+      "confidence": 0.92,
+      "status": "confirmed"
+    },
+    "pain_notes": {
+      "source": "What's painful",
+      "confidence": 0.88,
+      "status": "confirmed"
+    },
+    "owner": {
+      "source": "Process lead",
+      "confidence": 0.86,
+      "status": "confirmed"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "business-it",
+  "displayName": "Business kit: IT",
+  "version": "1.0.0",
+  "description": "IT skills. Access requests, helpdesk answers and licences.",
+  "author": {
+    "name": "Chowbell",
+    "url": "https://businessops.chowbellgames.com"
+  },
+  "homepage": "https://businessops.chowbellgames.com/#s-dept/it",
+  "repository": "https://github.com/Chow908/Business-Kits",
+  "license": "CC-BY-4.0 AND MIT",
+  "keywords": [
+    "business",
+    "it",
+    "skills"
+  ],
+  "dependencies": [
+    "business-core"
+  ]
+}

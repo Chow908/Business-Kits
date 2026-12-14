@@ -1,0 +1,61 @@
+{
+  "kind": "audit-export",
+  "version": 1,
+  "source_format": "pasted-table",
+  "source_name": "audit-pasted-table.md",
+  "label": "Invented pasted table with abbreviated headers.",
+  "confirmed": true,
+  "confirmed_by": "Engineer (invented)",
+  "confirmed_on": "2026-11-08",
+  "privacy": {
+    "processed_in": "the company's own environment",
+    "redacted_before_draft": true,
+    "raw_export_leaves_company": false
+  },
+  "fields": {
+    "department": {
+      "source": "Dept",
+      "confidence": 0.97,
+      "status": "confirmed"
+    },
+    "task": {
+      "source": "Job",
+      "confidence": 0.8,
+      "status": "confirmed",
+      "notes": "Short header; confirmed against the row text."
+    },
+    "frequency": {
+      "source": "Freq",
+      "confidence": 0.92,
+      "status": "confirmed"
+    },
+    "time_per_run_min": {
+      "source": "Mins",
+      "confidence": 0.94,
+      "status": "confirmed"
+    },
+    "people_involved": {
+      "source": null,
+      "confidence": 0.0,
+      "status": "missing",
+      "notes": "Not in the table. Default 1, confirmed."
+    },
+    "tools_used": {
+      "source": "Tools",
+      "confidence": 0.95,
+      "status": "confirmed"
+    },
+    "pain_notes": {
+      "source": "Notes",
+      "confidence": 0.62,
+      "status": "confirmed",
+      "notes": "Could have been a free-text catch-all; confirmed as pain notes."
+    },
+    "owner": {
+      "source": null,
+      "confidence": 0.0,
+      "status": "missing",
+      "notes": "Not in the table."
+    }
+  }
+}

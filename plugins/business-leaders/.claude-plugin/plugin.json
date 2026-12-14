@@ -1,0 +1,21 @@
+{
+  "name": "business-leaders",
+  "displayName": "Business kit: Leaders and managers",
+  "version": "1.0.0",
+  "description": "Leaders and managers skills. Briefings, decisions, one-to-ones and the team report.",
+  "author": {
+    "name": "Chowbell",
+    "url": "https://businessops.chowbellgames.com"
+  },
+  "homepage": "https://businessops.chowbellgames.com/#s-dept/leaders",
+  "repository": "https://github.com/Chow908/Business-Kits",
+  "license": "CC-BY-4.0 AND MIT",
+  "keywords": [
+    "business",
+    "leaders",
+    "skills"
+  ],
+  "dependencies": [
+    "business-core"
+  ]
+}

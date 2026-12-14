@@ -1,0 +1,58 @@
+{
+  "kind": "audit-export",
+  "version": 1,
+  "source_format": "json",
+  "source_name": "audit-ops-worklog.json",
+  "label": "Invented work-log JSON. people_involved is not in the file.",
+  "confirmed": true,
+  "confirmed_by": "Engineer (invented)",
+  "confirmed_on": "2026-11-03",
+  "privacy": {
+    "processed_in": "the company's own environment",
+    "redacted_before_draft": true,
+    "raw_export_leaves_company": false
+  },
+  "fields": {
+    "department": {
+      "source": "items[].orgUnit",
+      "confidence": 0.94,
+      "status": "confirmed"
+    },
+    "task": {
+      "source": "items[].workItem",
+      "confidence": 0.95,
+      "status": "confirmed"
+    },
+    "frequency": {
+      "source": "items[].cadence",
+      "confidence": 0.9,
+      "status": "confirmed"
+    },
+    "time_per_run_min": {
+      "source": "items[].avgDurationMin",
+      "confidence": 0.96,
+      "status": "confirmed"
+    },
+    "people_involved": {
+      "source": null,
+      "confidence": 0.0,
+      "status": "missing",
+      "notes": "Not in the export. Use 1 after a person confirms the default."
+    },
+    "tools_used": {
+      "source": "items[].apps",
+      "confidence": 0.93,
+      "status": "confirmed"
+    },
+    "pain_notes": {
+      "source": "items[].friction",
+      "confidence": 0.87,
+      "status": "confirmed"
+    },
+    "owner": {
+      "source": "items[].accountable",
+      "confidence": 0.84,
+      "status": "confirmed"
+    }
+  }
+}

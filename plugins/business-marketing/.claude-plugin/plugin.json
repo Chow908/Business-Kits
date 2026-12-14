@@ -1,0 +1,21 @@
+{
+  "name": "business-marketing",
+  "displayName": "Business kit: Marketing",
+  "version": "1.0.0",
+  "description": "Marketing skills. Reports, newsletters, editing and reuse of content.",
+  "author": {
+    "name": "Chowbell",
+    "url": "https://businessops.chowbellgames.com"
+  },
+  "homepage": "https://businessops.chowbellgames.com/#s-dept/marketing",
+  "repository": "https://github.com/Chow908/Business-Kits",
+  "license": "CC-BY-4.0 AND MIT",
+  "keywords": [
+    "business",
+    "marketing",
+    "skills"
+  ],
+  "dependencies": [
+    "business-core"
+  ]
+}

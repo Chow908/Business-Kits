@@ -1,0 +1,59 @@
+{
+  "kind": "sop-pack",
+  "version": 1,
+  "source_format": "document",
+  "source_name": "sop-finance-playbook.md",
+  "label": "Invented finance playbook. Only four of eight checklist sections are present.",
+  "confirmed": true,
+  "confirmed_by": "Finance lead (invented)",
+  "confirmed_on": "2026-11-15",
+  "privacy": {
+    "processed_in": "the company's own environment",
+    "redacted_before_draft": true,
+    "raw_export_leaves_company": false
+  },
+  "fields": {
+    "accounts": {
+      "source": "The list of accounts",
+      "confidence": 0.94,
+      "status": "confirmed"
+    },
+    "invoices": {
+      "source": "How invoices are numbered",
+      "confidence": 0.9,
+      "status": "confirmed"
+    },
+    "limits": {
+      "source": "Who may approve a payment",
+      "confidence": 0.93,
+      "status": "confirmed"
+    },
+    "vendors": {
+      "source": null,
+      "confidence": 0.0,
+      "status": "missing",
+      "notes": "No vendor onboarding section in this file."
+    },
+    "collections": {
+      "source": "Chasing late invoices",
+      "confidence": 0.95,
+      "status": "confirmed"
+    },
+    "close": {
+      "source": null,
+      "confidence": 0.0,
+      "status": "missing"
+    },
+    "retention": {
+      "source": null,
+      "confidence": 0.0,
+      "status": "missing"
+    },
+    "tax": {
+      "source": null,
+      "confidence": 0.0,
+      "status": "missing"
+    }
+  },
+  "department": "finance"
+}

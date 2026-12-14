@@ -1,0 +1,48 @@
+{
+  "kind": "sop-pack",
+  "version": 1,
+  "source_format": "document",
+  "source_name": "sop-marketing-brand-guide.md",
+  "label": "Invented marketing brand guide with informal headings.",
+  "confirmed": true,
+  "confirmed_by": "Marketing lead (invented)",
+  "confirmed_on": "2026-11-20",
+  "privacy": {
+    "processed_in": "the company's own environment",
+    "redacted_before_draft": true,
+    "raw_export_leaves_company": false
+  },
+  "fields": {
+    "voice": {
+      "source": "How we sound",
+      "confidence": 0.93,
+      "status": "confirmed"
+    },
+    "colors": {
+      "source": "Palette",
+      "confidence": 0.95,
+      "status": "confirmed"
+    },
+    "fonts": {
+      "source": "Type",
+      "confidence": 0.9,
+      "status": "confirmed"
+    },
+    "logos": {
+      "source": "The mark",
+      "confidence": 0.92,
+      "status": "confirmed"
+    },
+    "channels": {
+      "source": "Where it appears",
+      "confidence": 0.88,
+      "status": "confirmed"
+    },
+    "email": {
+      "source": "Emails",
+      "confidence": 0.94,
+      "status": "confirmed"
+    }
+  },
+  "department": "marketing"
+}
