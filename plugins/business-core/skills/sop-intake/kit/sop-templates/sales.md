@@ -87,5 +87,13 @@ Write the rules here:
 
 - `pipeline-hygiene-review` reads: CRM stage definitions and hygiene rules.
 
+- `account-research` reads: Claims and promises that may be made.
+
+- `call-summary` reads: CRM stage definitions and hygiene rules; Claims and promises that may be made.
+
+- `objection-handler` reads: Claims and promises that may be made; Price list rules and discount approval limits.
+
+- `sales-forecast` reads: CRM stage definitions and hygiene rules.
+
 
 After filling this in, run `sop-intake` so the status table can be marked received, then have the owner mark approved.

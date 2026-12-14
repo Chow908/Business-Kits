@@ -27,7 +27,7 @@
     {
       "name": "business-sales",
       "source": "./plugins/business-sales",
-      "description": "Sales skills. Call preparation, follow-ups, pipeline and quotes.",
+      "description": "Sales skills. Account research, calls, follow-ups, pipeline, forecasts and quotes.",
       "category": "productivity"
     },
     {

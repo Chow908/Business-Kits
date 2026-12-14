@@ -1,6 +1,6 @@
 # Business Kits
 
-53 skills for everyday company work, grouped by department. Version 1.1.0. Every output is a draft for a person to approve.
+57 skills for everyday company work, grouped by department. Version 1.2.0. Every output is a draft for a person to approve.
 
 Prefer to pick from a page, or not using GitHub? Use [the website](https://businessops.chowbellgames.com/#s-dept). It has the same skills as downloads.
 
@@ -13,7 +13,7 @@ Give everyone `business-core`. Then give each department its own plugin.
 | [`business-core`](plugins/business-core) | Shared skills for every department: email, meetings, SOPs, summaries and follow-ups. | 13 |
 | [`business-leaders`](plugins/business-leaders) | Leaders and managers skills. Briefings, decisions, one-to-ones and the team report. | 7 |
 | [`business-operations`](plugins/business-operations) | Operations skills. Renewals, weekly reporting and handovers. | 3 |
-| [`business-sales`](plugins/business-sales) | Sales skills. Call preparation, follow-ups, pipeline and quotes. | 4 |
+| [`business-sales`](plugins/business-sales) | Sales skills. Account research, calls, follow-ups, pipeline, forecasts and quotes. | 8 |
 | [`business-marketing`](plugins/business-marketing) | Marketing skills. Reports, newsletters, editing and reuse of content. | 4 |
 | [`business-support`](plugins/business-support) | Customer support skills. Ticket sorting, reply drafts and help articles. | 3 |
 | [`business-finance`](plugins/business-finance) | Finance and accounting skills. Invoices, reminders, variance notes and business cases. | 4 |
@@ -47,7 +47,7 @@ Microsoft's guides don't describe a way to import skills from GitHub. Use the Co
 ### ChatGPT (workspace admins)
 
 1. Go to **Admin > Plugins**, select **Add**, then **Import marketplace**.
-2. Enter `https://github.com/Chow908/Business-Kits`, or your own copy. Leave the path empty. To stay on one version, enter a tag such as `v1.1.0`.
+2. Enter `https://github.com/Chow908/Business-Kits`, or your own copy. Leave the path empty. To stay on one version, enter a tag such as `v1.2.0`.
 3. Select **Import marketplace**, and authorize GitHub when asked. The GitHub account must be able to read the repository.
 4. Review the results, then set who gets each plugin.
 

@@ -1,5 +1,11 @@
 # Chowbell Business kit packs: changes
 
+## 1.2.0 (Dec 2026)
+
+- Added: four Sales skills: `account-research`, `call-summary`, `objection-handler` and `sales-forecast`. Sales now has 8 skills of its own.
+- Changed: `call-prep` and `pipeline-hygiene-review` point to the new skills where those fit better.
+- Retired: nothing.
+
 ## 1.1.0 (Dec 2026)
 
 - Changed: most skills now draft without company rules in place, and mark each gap with `[NEEDS: ...]`. Six skills for invoices, payment reminders, HR letters, contract review, compliance evidence and policy sign-offs stop and ask.

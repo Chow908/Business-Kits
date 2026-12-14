@@ -1,6 +1,6 @@
 ---
 name: call-prep
-description: "One-page brief for an upcoming customer call: who is in the room, account history, open deals and questions to ask. Use for \"prep me for [company]\" or \"get me ready for [meeting]\". Not for writing up a call that already happened; use meeting notes for that."
+description: "One-page brief for an upcoming customer call: who is in the room, account history, open deals and questions to ask. Use for \"prep me for [company]\" or \"get me ready for [meeting]\". Not for writing up a call that already happened (use call-summary)."
 ---
 
 ## Toolkit preface (added by Chowbell Business Ops; not part of the upstream skill)

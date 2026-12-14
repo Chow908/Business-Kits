@@ -1,6 +1,6 @@
 ---
 name: pipeline-hygiene-review
-description: "Find stale, duplicate or incomplete deals in a CRM export and propose fixes. Use before a forecast or pipeline review when the data is untrusted. Not for forecasting revenue."
+description: "Find stale, duplicate or incomplete deals in a CRM export and propose fixes. Use before a forecast or pipeline review when the data is untrusted. Not for forecasting revenue (use sales-forecast)."
 ---
 
 # Pipeline hygiene review
