@@ -4,7 +4,7 @@ This file is the context every Customer Support skill reads. The prompts in [bra
 
 How to complete: replace the prompts. Do not paste customer secrets, passwords, or private personal data. The department owner (Support lead) approves each section before a skill may use it.
 
-Ask in plain words: Give us the SOP for how you talk to customers: tone, what you may promise, refunds and credits, how tickets are prioritised, when to escalate, and how personal data is handled.
+Ask in plain words: Give us the SOP for how you talk to customers: tone, what you may promise, refunds and credits, how tickets are prioritized, when to escalate, and how personal data is handled.
 
 ## Status
 

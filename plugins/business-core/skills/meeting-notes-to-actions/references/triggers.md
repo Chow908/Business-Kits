@@ -9,5 +9,5 @@ Re-check after every edit to the description.
 
 ## Should not trigger
 - Schedule the next meeting.
-- Summarise the whole project.
+- Summarize the whole project.
 - Email the client.

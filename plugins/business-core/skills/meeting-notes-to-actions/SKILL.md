@@ -15,7 +15,7 @@ Company rules this skill reads: see `references/sop-needed.md`.
 Turn meeting notes or a transcript into a short recap, decisions, action items with owners and dates, and follow-up drafts. Use when action items get lost after meetings.
 
 ## When not to use
-Not for: Schedule the next meeting. Not for: Summarise the whole project. Not for: Email the client.
+Not for: Schedule the next meeting. Not for: Summarize the whole project. Not for: Email the client.
 
 ## Inputs
 - Company rules for: Meeting notes and action format; Who is informed. Take them from the company files, an SOP pack, or text the person pastes in. If any are missing, carry on and mark the gap.

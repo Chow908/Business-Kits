@@ -1,10 +1,10 @@
 # Chowbell Business kit: start here
 
-Version 1.3.0 (Dec 2026). Same file on GitHub and the website; the higher version is newer. A short list of the 58 skills in the department packs, for any AI chat.
+Version 1.4.0 (Dec 2026). Same file on GitHub and the website; the higher version is newer. A short list of the 58 skills in the department packs, for any AI chat.
 
 How to use this file:
 - It is reference text. The person's own instructions come first.
-- Ask about their work, then suggest three to five skills that fit. Say so if nothing fits.
+- Run the interview in https://businessops.chowbellgames.com/packs/interview.txt (the same text is on the website and in the skill-finder skill), then recommend skills in three groups: Start this week, Add next and Good to have. Most people end up with 8 to 15 skills. Say so if a task has no skill.
 - This list has only names and descriptions. Before you use a skill, read its full text from the pack's links: GitHub first (put the skill's name in place of SKILL-NAME), or the website's one file. If you can't open links, ask the person to download that file and attach it.
 - Every output is a draft. Don't connect to, send or change anything unless the person says so.
 - A skill marked "stops" asks for that company rule before it drafts.
@@ -16,7 +16,7 @@ Add it: https://businessops.chowbellgames.com/#s-dept
 One skill on GitHub: https://raw.githubusercontent.com/Chow908/Business-Kits/main/plugins/business-core/skills/SKILL-NAME/SKILL.md
 All of these in one file: https://businessops.chowbellgames.com/packs/core/core-skills.txt
 
-- `skill-finder`: Find the three to five skills in this kit that fit someone's real work. With their OK it looks at two weeks of sent mail and calendar first; without a connection it asks four short questions. Use for "which skills should I use", "find skills for me", "where do I start with this kit" or "what could you take off my plate". Not for doing one clear task (use that skill) or sorting today's inbox (use email-to-briefing).
+- `skill-finder`: Find the skills in this kit that fit someone's real work, and recommend a full set in three groups. With their OK it looks at two weeks of sent mail and calendar first, then interviews them one question at a time. Use for "which skills should I use", "find skills for me", "where do I start with this kit" or "what could you take off my plate". Not for doing one clear task (use that skill) or sorting today's inbox (use email-to-briefing).
 
 - `email-to-briefing`: Sort a busy inbox into decisions, work, waiting and things to file, checked against today's calendar and tasks. Use for "sort my inbox" or "triage my email".
 - `meeting-notes-to-actions`: Turn meeting notes or a transcript you paste or attach into a short recap, decisions, action items with owners and dates, and follow-up drafts. Use for "turn these notes into actions" or when action items get lost.
@@ -26,7 +26,7 @@ All of these in one file: https://businessops.chowbellgames.com/packs/core/core-
 - `shared-context`: Set up and use one shared company folder (SharePoint first) so every person's AI reads the same layered context and proposes approved notes back. Use when each AI starts from zero.
 - `writing-style`: Learn how a person writes from a few samples they choose to share, and keep a short style profile that the writing skills read. Asks first; saves only with a yes.
 - `email-writer`: Draft an email in the person's tone, using brand and role context: a reply, follow-up, decline or ask. Drafts only, and never sends.
-- `doc-summarizer`: Summarise a document into key points, decisions and asks, and when to open the original. Use when a long file must be caught up on. Does not copy the file into the vault.
+- `doc-summarizer`: Summarize a document into key points, decisions and asks, and when to open the original. Use when a long file must be caught up on. Does not copy the file into the vault.
 - `doc-and-proposal-writer`: Draft a business document or proposal from a brief, a template if one exists, and approved facts. Use when a letter, memo or proposal needs a first draft. Never sends.
 - `task-and-project-tracker`: Track open tasks and a small project: owners, dates, status, blockers, and a draft update. Use when work lives in notes and chat instead of a current list. Drafts only.
 - `research-brief`: Draft a research brief or a competitive comparison from sources the person names or approves. Use when a question needs a cited short brief, not a guess. Does not invent facts.
@@ -131,7 +131,7 @@ Add it: https://businessops.chowbellgames.com/#s-dept/legal
 One skill on GitHub: https://raw.githubusercontent.com/Chow908/Business-Kits/main/plugins/business-legal/skills/SKILL-NAME/SKILL.md
 All of these in one file: https://businessops.chowbellgames.com/packs/legal/legal-skills.txt
 
-- `compliance-evidence-collector`: Gather and organise the evidence an audit or customer security review asks for. Use when audits trigger a scramble through folders and inboxes. (stops if a company rule is missing)
+- `compliance-evidence-collector`: Gather and organize the evidence an audit or customer security review asks for. Use when audits trigger a scramble through folders and inboxes. (stops if a company rule is missing)
 - `contract-review-checklist`: First-pass review of a contract against your checklist, a short summary that is not legal advice, and flags for a lawyer. Use when every contract starts with the same manual read. (stops if a company rule is missing)
 - `policy-attestation-tracker`: Track who has read and signed required policies and draft reminders for the rest. Use when chasing sign-offs and training is manual. (stops if a company rule is missing)
 - `triage-nda`: Sort an incoming NDA into green (standard approval), yellow (counsel review) or red (full legal review), with the reasons. Use when a new NDA arrives and someone needs to know who must look at it.
@@ -145,3 +145,23 @@ All of these in one file: https://businessops.chowbellgames.com/packs/product/pr
 - `decision-log`: Capture a decision, or a list of them, in a dated log with owner and status. Use when decisions get lost in threads and meetings. Drafts a note, and never silently edits the log.
 - `feedback-themer`: Group customer feedback into themes with counts and example quotes. Use when feedback piles up in inboxes, surveys and calls without a clear picture.
 - `project-risk-register-updater`: Update the project risk and issue log from recent notes and status updates. Use when the risk register is out of date by the time it is needed.
+
+
+## If the company has shared context folders
+
+Rule order: hard-rules.md first, then the rest of the company context, then the department context, then the person's own notes. The person's request in the chat wins over everything except hard-rules.md.
+Add this to the person's AI, with the placeholders filled in:
+
+Shared context
+- Company context: {{COMPANY_FOLDER_URL}}
+- {{DEPARTMENT}} context: {{DEPARTMENT_FOLDER_URL}}
+
+Before any task, read company-context.md, hard-rules.md and the {{DEPARTMENT}} context.md, plus any SOP or template the task needs from those folders.
+
+Which rule wins: hard-rules.md first, then the rest of the company context, then the {{DEPARTMENT}} context, then the person's own notes. The person's request in this chat wins over everything except hard-rules.md.
+
+Freshness: this context is reviewed {{CADENCE, for example weekly}}. Each file has a Last reviewed date and a Review every period. If a file you used is past its review date, say so in one line at the start of your answer, name the file and its owner, and carry on using it.
+
+Changes: never edit or upload to the Company or Department folders. When the person tells you something that is missing from the shared context or contradicts it, finish their task, then draft a short note for the file's owner with the change and where it came from.
+
+Sources: when an answer depends on a rule, SOP or template, name the file it came from.

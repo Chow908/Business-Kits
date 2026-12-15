@@ -3,7 +3,7 @@ name: meeting-notes
 description: "For managers: write up a meeting you ran, finding the transcript or notes in your mail, calendar or files. Use for \"write up the meeting I just ran\" or \"what did we decide in my team meeting\". Not for notes someone else pasted in (use meeting-notes-to-actions)."
 ---
 
-> Merges a Chowbell skill with work by Charlie Hills, MIT licence (see LICENSE.txt).
+> Merges a Chowbell skill with work by Charlie Hills, MIT license (see LICENSE.txt).
 
 # Meeting notes
 

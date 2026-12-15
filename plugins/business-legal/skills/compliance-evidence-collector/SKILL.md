@@ -1,6 +1,6 @@
 ---
 name: compliance-evidence-collector
-description: "Gather and organise the evidence an audit or customer security review asks for. Use when audits trigger a scramble through folders and inboxes. Not for deciding whether the company is compliant."
+description: "Gather and organize the evidence an audit or customer security review asks for. Use when audits trigger a scramble through folders and inboxes. Not for deciding whether the company is compliant."
 ---
 
 # Compliance evidence collector
@@ -12,7 +12,7 @@ Pattern: **control, evidence, gap, package**. Department: Legal and Compliance.
 Company rules this skill reads: see `references/sop-needed.md`.
 
 ## When to use
-Gather and organise the evidence an audit or customer security review asks for. Use when audits trigger a scramble through folders and inboxes.
+Gather and organize the evidence an audit or customer security review asks for. Use when audits trigger a scramble through folders and inboxes.
 
 ## When not to use
 Not for: Certify us as compliant. Not for: Send the answers to the customer. Not for: Create evidence that doesn't exist.

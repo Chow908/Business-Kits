@@ -3,7 +3,7 @@ name: status-update
 description: "Write a standup, status update or weekly review from what the calendar, mail and tasks actually show, and plan the week ahead. Use for \"write my standup\", \"what did I get done\", \"weekly review\" or \"plan my week\". Not for combining a whole team's updates."
 ---
 
-> Merges a Chowbell skill with work by Charlie Hills, MIT licence (see LICENSE.txt).
+> Merges a Chowbell skill with work by Charlie Hills, MIT license (see LICENSE.txt).
 
 # Status update and weekly review
 

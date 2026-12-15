@@ -1,6 +1,6 @@
 # Every skill in the kit
 
-Generated with the packs, version 1.3.0. Use the exact names. A skill marked "stops" asks for that company rule before it drafts.
+Generated with the packs, version 1.4.0. Use the exact names. A skill marked "stops" asks for that company rule before it drafts.
 
 ## Shared skills, in every pack
 
@@ -14,7 +14,7 @@ Add it: https://businessops.chowbellgames.com/#s-dept
 - `shared-context`: Set up and use one shared company folder (SharePoint first) so every person's AI reads the same layered context and proposes approved notes back. Use when each AI starts from zero.
 - `writing-style`: Learn how a person writes from a few samples they choose to share, and keep a short style profile that the writing skills read. Asks first; saves only with a yes.
 - `email-writer`: Draft an email in the person's tone, using brand and role context: a reply, follow-up, decline or ask. Drafts only, and never sends.
-- `doc-summarizer`: Summarise a document into key points, decisions and asks, and when to open the original. Use when a long file must be caught up on. Does not copy the file into the vault.
+- `doc-summarizer`: Summarize a document into key points, decisions and asks, and when to open the original. Use when a long file must be caught up on. Does not copy the file into the vault.
 - `doc-and-proposal-writer`: Draft a business document or proposal from a brief, a template if one exists, and approved facts. Use when a letter, memo or proposal needs a first draft. Never sends.
 - `task-and-project-tracker`: Track open tasks and a small project: owners, dates, status, blockers, and a draft update. Use when work lives in notes and chat instead of a current list. Drafts only.
 - `research-brief`: Draft a research brief or a competitive comparison from sources the person names or approves. Use when a question needs a cited short brief, not a guess. Does not invent facts.
@@ -101,7 +101,7 @@ Add it: https://businessops.chowbellgames.com/#s-dept/it
 
 Add it: https://businessops.chowbellgames.com/#s-dept/legal
 
-- `compliance-evidence-collector`: Gather and organise the evidence an audit or customer security review asks for. Use when audits trigger a scramble through folders and inboxes. (stops if a company rule is missing)
+- `compliance-evidence-collector`: Gather and organize the evidence an audit or customer security review asks for. Use when audits trigger a scramble through folders and inboxes. (stops if a company rule is missing)
 - `contract-review-checklist`: First-pass review of a contract against your checklist, a short summary that is not legal advice, and flags for a lawyer. Use when every contract starts with the same manual read. (stops if a company rule is missing)
 - `policy-attestation-tracker`: Track who has read and signed required policies and draft reminders for the rest. Use when chasing sign-offs and training is manual. (stops if a company rule is missing)
 - `triage-nda`: Sort an incoming NDA into green (standard approval), yellow (counsel review) or red (full legal review), with the reasons. Use when a new NDA arrives and someone needs to know who must look at it.

@@ -23,7 +23,7 @@ This skill is also the core office pack's daily briefing and email triage. It so
 Build a daily briefing from recent mail, today's calendar and open tasks: decisions needed, work to do, waiting, and file. Use when email, not priorities, decides the day. Also use when the person only wants the mail sorted into buckets.
 
 ## When not to use
-Not for: Send a reply to the supplier. Not for: Move, label, delete or save drafts in the mailbox. Not for: Summarise a single thread (use `doc-summarizer`).
+Not for: Send a reply to the supplier. Not for: Move, label, delete or save drafts in the mailbox. Not for: Summarize a single thread (use `doc-summarizer`).
 
 ## Inputs
 - A live mailbox, read-only, if the person has said yes; or a pasted inbox summary (sender, subject, one line each, names removed)

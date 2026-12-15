@@ -27,7 +27,7 @@ Not for: Revoke their accounts now. Not for: Delete their mailbox. Not for: Anno
 2. Split the inventory into shareable context, confidential items for the manager only, and personal items that must not enter the pack.
 3. Draft a handover pack: current work, open decisions, where the files live, who to ask, and the SOP sections they relied on.
 4. Propose updates to the shared knowledge base and the decision log, as a change list, not as an overwrite.
-5. Draft an access-change and transfer checklist for a person to carry out on the last day (accounts, owners, meeting organisers).
+5. Draft an access-change and transfer checklist for a person to carry out on the last day (accounts, owners, meeting organizers).
 6. Output the pack, the knowledge-base change list, the confidential manager annex, and the checklist. Nothing is moved, deleted or revoked yet.
 
 ## Outputs

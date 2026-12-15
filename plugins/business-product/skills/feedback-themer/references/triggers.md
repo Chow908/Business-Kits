@@ -5,7 +5,7 @@ Re-check after every edit to the description.
 ## Should trigger
 - What are customers asking for most?
 - Group this feedback into themes.
-- Summarise survey comments.
+- Summarize survey comments.
 
 ## Should not trigger
 - Decide the roadmap.

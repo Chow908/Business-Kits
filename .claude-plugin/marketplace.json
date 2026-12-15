@@ -57,7 +57,7 @@
     {
       "name": "business-it",
       "source": "./plugins/business-it",
-      "description": "IT skills. Access requests, helpdesk answers and licences.",
+      "description": "IT skills. Access requests, helpdesk answers and licenses.",
       "category": "productivity"
     },
     {

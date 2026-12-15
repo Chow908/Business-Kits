@@ -1,5 +1,12 @@
 # Chowbell Business kit packs: changes
 
+## 1.4.0 (Dec 2026)
+
+- Changed: one interview everywhere. The home page prompt, the department packs page, "Build your own kit", the skills list (start.txt) and the skill-finder skill now use the same eight questions. It looks before it asks (with your OK), asks one question at a time, maps every repeated task to a skill, and recommends in three groups: Start this week, Add next and Good to have. Most people end up with 8 to 15 skills. The cap of three to five and the warning past eight are gone.
+- Changed: skill-finder now follows that interview, one question at a time. It still asks before it reads anything, reads only two weeks, and opens at most ten messages.
+- Added: `interview.txt` next to `start.txt`, on GitHub and the website.
+- Added: the shared context rule order and the agent instruction text in `start.txt`.
+
 ## 1.3.0 (Dec 2026)
 
 - Added: `skill-finder`, a shared skill that suggests three to five skills for your work. With your OK it looks at two weeks of your sent mail and calendar first. Without a connection it asks four short questions. It saves nothing about you.

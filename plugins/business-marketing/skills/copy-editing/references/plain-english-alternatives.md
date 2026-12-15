@@ -56,7 +56,7 @@ Source: Plain English Campaign A-Z of Alternative Words (2001), Australian Gover
 | assistance | help |
 | at the present time | now |
 | attempt | try |
-| authorise | allow, let |
+| authorize | allow, let |
 
 ---
 

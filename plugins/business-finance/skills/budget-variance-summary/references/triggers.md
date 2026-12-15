@@ -3,7 +3,7 @@
 Re-check after every edit to the description.
 
 ## Should trigger
-- Summarise March actuals versus the plan, and flag anything over 10 percent.
+- Summarize March actuals versus the plan, and flag anything over 10 percent.
 - Write a plain-language variance note for the owner from this budget export.
 - What moved versus last quarter, from this table only?
 

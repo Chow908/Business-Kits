@@ -1,6 +1,6 @@
 # Business Kits
 
-58 skills for everyday company work, grouped by department. Version 1.3.0. Every output is a draft for a person to approve.
+58 skills for everyday company work, grouped by department. Version 1.4.0. Every output is a draft for a person to approve.
 
 Prefer to pick from a page, or not using GitHub? Use [the website](https://businessops.chowbellgames.com/#s-dept). It has the same skills as downloads.
 
@@ -18,7 +18,7 @@ Give everyone `business-core`. Then give each department its own plugin.
 | [`business-support`](plugins/business-support) | Customer support skills. Ticket sorting, reply drafts and help articles. | 3 |
 | [`business-finance`](plugins/business-finance) | Finance and accounting skills. Invoices, reminders, variance notes and business cases. | 4 |
 | [`business-hr`](plugins/business-hr) | HR and people skills. Job descriptions, interviews, letters, policy answers and first weeks. | 5 |
-| [`business-it`](plugins/business-it) | IT skills. Access requests, helpdesk answers and licences. | 3 |
+| [`business-it`](plugins/business-it) | IT skills. Access requests, helpdesk answers and licenses. | 3 |
 | [`business-legal`](plugins/business-legal) | Legal and compliance skills. Contract and NDA first passes, evidence and sign-offs. | 4 |
 | [`business-product`](plugins/business-product) | Product and projects skills. Decisions, feedback themes and the risk log. | 3 |
 
@@ -47,7 +47,7 @@ Microsoft's guides don't describe a way to import skills from GitHub. Use the Co
 ### ChatGPT (workspace admins)
 
 1. Go to **Admin > Plugins**, select **Add**, then **Import marketplace**.
-2. Enter `https://github.com/Chow908/Business-Kits`, or your own copy. Leave the path empty. To stay on one version, enter a tag such as `v1.3.0`.
+2. Enter `https://github.com/Chow908/Business-Kits`, or your own copy. Leave the path empty. To stay on one version, enter a tag such as `v1.4.0`.
 3. Select **Import marketplace**, and authorize GitHub when asked. The GitHub account must be able to read the repository.
 4. Review the results, then set who gets each plugin.
 

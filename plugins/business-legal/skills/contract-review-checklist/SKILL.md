@@ -37,7 +37,7 @@ Not for: Is it safe to sign this?. Not for: Negotiate the terms. Not for: Sign t
 - Never a send, payment, deletion, access change or live connection.
 
 ## Approval
-A qualified person (lawyer or authorised signer) reviews and decides. This is a checklist aid, not legal advice, and nothing is signed or sent by this skill.
+A qualified person (lawyer or authorized signer) reviews and decides. This is a checklist aid, not legal advice, and nothing is signed or sent by this skill.
 
 ## Failure modes
 - A required company rule is missing or out of date: name it and ask for it. Until then, give only the plain summary and the questions for a lawyer, and stop before comparing clauses.

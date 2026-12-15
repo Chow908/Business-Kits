@@ -3,7 +3,7 @@
 Re-check after every edit to the description.
 
 ## Should trigger
-- Summarise this deck for me in half a page.
+- Summarize this deck for me in half a page.
 - What are the asks in this PDF?
 - Give me key points from this report and tell me when I need the original.
 

@@ -3,7 +3,7 @@ name: follow-up
 description: "For managers: find sent emails nobody has answered, and people waiting on your reply, then draft a polite nudge for each. Use for \"who owes me a reply\", \"what have I not answered\" or \"chase that up\". Not for a running list of promises (use follow-up-tracker) or unpaid invoices."
 ---
 
-> Merges a Chowbell skill with work by Charlie Hills, MIT licence (see LICENSE.txt).
+> Merges a Chowbell skill with work by Charlie Hills, MIT license (see LICENSE.txt).
 
 # Follow-up
 

@@ -1,6 +1,6 @@
 ---
 name: license-asset-reconciler
-description: "Compare people, devices and licenses to find unused, missing and duplicate items. Use when nobody knows what is paid for or who has what. Not for cancelling or buying licences."
+description: "Compare people, devices and licenses to find unused, missing and duplicate items. Use when nobody knows what is paid for or who has what. Not for cancelling or buying licenses."
 ---
 
 # License and asset reconciler

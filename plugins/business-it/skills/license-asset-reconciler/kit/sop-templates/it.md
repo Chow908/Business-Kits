@@ -55,7 +55,7 @@ Write the rules here:
 
 Id: `assets`. Status: missing.
 
-What to provide: How devices and licences are named, assigned and retired.
+What to provide: How devices and licenses are named, assigned and retired.
 
 Write the rules here:
 

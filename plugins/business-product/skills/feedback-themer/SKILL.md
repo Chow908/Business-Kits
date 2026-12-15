@@ -7,7 +7,7 @@ description: "Group customer feedback into themes with counts and example quotes
 
 Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
-Pattern: **collect, cluster, count, summarise**. Department: Product and Projects.
+Pattern: **collect, cluster, count, summarize**. Department: Product and Projects.
 
 Company rules this skill reads: see `references/sop-needed.md`.
 

@@ -15,7 +15,7 @@ This skill also covers leadership briefs. These rules apply to that work:
 - Don't invent SOP rules that were not provided and approved.
 - Don't call a draft final while it still has a `[NEEDS: ...]` gap.
 
-Pattern: **collect, merge, summarise, approve**. Department: Operations.
+Pattern: **collect, merge, summarize, approve**. Department: Operations.
 
 Company rules this skill reads: see `references/sop-needed.md`.
 

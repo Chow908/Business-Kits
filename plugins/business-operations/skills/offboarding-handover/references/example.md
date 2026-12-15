@@ -12,7 +12,7 @@ Everything below is invented to show the shape of a run. No real company, person
 ### Out
 - Handover pack: notebook location, winter window decision ('cabin scene'), vendor Oak & Co, two open drafts with status.
 - Knowledge-base change list: add the vendor and the window decision to the merch SOP pack. Confidential annex: one salary note, manager only.
-- Access checklist for IT: remove Sam from the vendor portal on Friday, transfer the notebook organiser to Priya. Status: awaiting Priya. Nothing revoked.
+- Access checklist for IT: remove Sam from the vendor portal on Friday, transfer the notebook organizer to Priya. Status: awaiting Priya. Nothing revoked.
 
 ### Approval point
 The manager approves the handover pack and every knowledge-base change. A person (usually IT and the manager) carries out access changes. This skill never revokes access, deletes files, or sends a goodbye.

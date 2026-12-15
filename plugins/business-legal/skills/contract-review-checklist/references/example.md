@@ -13,4 +13,4 @@ Everything below is invented to show the shape of a run. No real company, person
 - Status: awaiting legal review.
 
 ### Approval point
-A qualified person (lawyer or authorised signer) reviews and decides. This is a checklist aid, not legal advice, and nothing is signed or sent by this skill.
+A qualified person (lawyer or authorized signer) reviews and decides. This is a checklist aid, not legal advice, and nothing is signed or sent by this skill.

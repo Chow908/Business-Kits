@@ -10,4 +10,4 @@ Re-check after any change to the description.
 ## Should not trigger
 - Sign the NDA.
 - Give me legal advice on this lawsuit.
-- Summarise this vendor master agreement.
+- Summarize this vendor master agreement.

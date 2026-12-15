@@ -27,7 +27,7 @@ Not for: Cancel this subscription. Not for: Negotiate with the vendor. Not for: 
 1. Look for the company rules listed under Inputs. If any are missing, draft anyway: write `[NEEDS: the missing rule]` where it matters, and list the missing rules at the top as a warning. Never invent a rule. `kit/sop-templates/ops.md` lists the questions to ask.
 2. Compute each notice deadline from renewal date and notice period.
 3. List renewals due in the next 90 days, soonest first.
-4. For each, summarise cost, usage, and alternatives the owner named.
+4. For each, summarize cost, usage, and alternatives the owner named.
 5. Flag vendors with no owner, no usage or a price increase.
 6. Draft a decision note per vendor: renew, renegotiate, cancel.
 

@@ -98,7 +98,7 @@ Write the rules here:
 - Header: [logo variant, width]
 - Footer: [address, unsubscribe, legal line]
 - Signature: [name, role, one line]
-- CTA style: [button or text link, colour, wording we use, wording we avoid]
+- CTA style: [button or text link, color, wording we use, wording we avoid]
 
 ## Skills that read this pack
 
