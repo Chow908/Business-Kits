@@ -11,7 +11,7 @@ Everything below is invented to show the shape of a run. No real company, person
 
 ### Out
 - Week plan: Mon read SOP pack and last three decisions; Tue sit in the merch meeting with meeting-continuity; Wed walk the floor with Priya; Thu draft one product card for review; Fri a short recap.
-- Access checklist: product catalogue (read), merch notebook (read). Welcome drafted.
+- Access checklist: product catalog (read), merch notebook (read). Welcome drafted.
 - Illustrative timing (not a measured result): without this, a new merchandiser often spends 4 to 6 weeks asking where things live; with the SOP pack and decision log on day one, the first piece of real work is scheduled in week one.
 - Status: awaiting Priya. No accounts created.
 

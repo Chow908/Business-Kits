@@ -15,7 +15,7 @@ Company rules this skill reads: see `references/sop-needed.md`.
 Research one company you don't know well yet, before first contact: what they do, who matters, recent news and how we might help, with a source for every fact. Use for "research [company]" or "who should I talk to at [company]".
 
 ## When not to use
-Not for: Getting ready for a call or meeting, or a review with a customer you already know (use `call-prep`). Not for: A market or competitor comparison (use `research-brief`). Not for: Building a list of people to contact.
+Not for: getting ready for a call or meeting, or a review with a customer you already know (use `call-prep`). Not for: a market or competitor comparison (use `research-brief`). Not for: building a list of people to contact.
 
 ## Inputs
 - Company rules for: Claims and promises that may be made. Take them from the company files, an SOP pack, or text the person pastes in. If any are missing, carry on and mark the gap.
@@ -53,12 +53,12 @@ The person checks the facts and decides what goes into the CRM or a message. Thi
 
 ## Checks
 - Every fact has a source and a date.
-- Guesses are labelled as guesses and kept apart from facts.
+- Guesses are labeled as guesses and kept apart from facts.
 - People are described by their work role only.
 - Gaps are listed, not filled.
 - Every missing company rule is marked `[NEEDS: ...]` and listed at the top.
 
-Worked example (invented, labelled): `references/example.md`.
+Worked example (invented, labeled): `references/example.md`.
 
 ## Don't
 - Don't contact anyone, connect on social media or sign in to a site.
@@ -70,4 +70,9 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/sales/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

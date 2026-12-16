@@ -7,13 +7,13 @@ description: "Request, inventory and approve a department's standard operating p
 
 Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
-Pattern: **request, inventory, approve, pack**. Department: Toolkit.
+Pattern: **request, inventory, approve, pack**. Department: Shared by every department.
 
 ## When to use
 Request, inventory and approve a department's standard operating procedures so skills have the context they need. Use when starting a department or when a required SOP section is missing or stale.
 
 ## When not to use
-Not for: Invent a brand voice because they have not sent one. Not for: Mark the colors as approved without the marketing lead. Not for: Publish the new logo to the website. Not for: Upload this brand guide to a public service to extract the palette.
+Not for: inventing a brand voice because they have not sent one. Not for: marking the colors as approved without the marketing lead. Not for: publishing the new logo to the website. Not for: uploading this brand guide to a public service to extract the palette.
 
 ## Inputs
 - The department name
@@ -34,7 +34,7 @@ Not for: Invent a brand voice because they have not sent one. Not for: Mark the 
 9. Write SOP status (received, missing, approved) into the deployment plan. Skills may use a section only after it is approved.
 
 ## Role context capture
-When the person wants help with their own role rather than a whole department pack, ask for the role's rules in small groups of five, using the toolkit's role-context guide (references/role-context.md in this skill's folder) and the checklist in `kit/sop-templates/`. Collect the answers into one reusable context note with front-matter (owner, updated, status, applies-to). Mark each item received, missing or approved. If the company keeps a shared folder, propose the note to the department inbox. Never invent a rule.
+When the person wants help with their own role rather than a whole department pack, ask for the role's rules in small groups of five, using the toolkit's role-context guide (references/role-context.md in this skill's folder) and the checklist in `kit/sop-templates/`. Collect the answers into one reusable context note with front-matter (owner, updated, status, applies-to). Mark each item received, missing or approved. If the company has shared context folders, give the note to the department's context owner. Never save it to the Company or Department folders. Never invent a rule.
 
 ## Outputs
 - A proposed or confirmed section mapping, a structured pack of extracted rules, a request list for missing sections, and SOP status for the plan.
@@ -57,9 +57,10 @@ The department owner approves each SOP section before it counts as a company rul
 - A section mapping exists and has been confirmed before rules were extracted.
 - The raw SOP files are not attached to anything that would leave the company.
 
-Worked example (invented, labelled): `references/example.md`.
+Worked example (invented, labeled): `references/example.md`.
 
 ## Don't
+- Never save to the Company or Department folders. Draft the SOP and give it to the person, or to the department's context owner.
 - Don't invent brand rules, prices, legal language or policies.
 - Don't mark a section as approved.
 - Don't present a section as approved when it is missing, stale or only received.
@@ -70,4 +71,9 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/<your department>/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

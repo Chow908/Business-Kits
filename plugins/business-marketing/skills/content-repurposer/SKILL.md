@@ -7,14 +7,8 @@ description: "Turn one approved piece of content into drafts for each channel. U
 
 Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
-Before drafting, read the person's style profile (`people/<name>/writing-style.md`, made by `writing-style`) if it exists, and match it. Company brand rules and this skill's rules win.
+Before drafting, read the person's style profile (in their own notes, made by `writing-style`) if it exists, and match it. Company brand rules and this skill's rules win.
 
-This skill also covers social posts. These rules apply to that work:
-
-- Don't post, schedule or upload to a social tool without a yes.
-- Don't invent a claim, result, discount or quote.
-- Don't invent a hashtag campaign or a partnership mention.
-- Don't ignore words-to-avoid in the brand notes.
 
 Pattern: **extract, adapt, draft, approve**. Department: Marketing.
 
@@ -24,7 +18,7 @@ Company rules this skill reads: see `references/sop-needed.md`.
 Turn one approved piece of content into drafts for each channel. Use when one article or call becomes hours of rewriting for posts, emails and summaries.
 
 ## When not to use
-Not for: Write a brand new campaign. Not for: Post this to our account. Not for: Find trending topics.
+Not for: writing a brand new campaign. Not for: posting this to our account. Not for: Find trending topics.
 
 ## Inputs
 - Company rules for: Brand voice and marketing copy rules; Color palette; Fonts; Logos; Use cases and channels; Email formatting. Take them from the company files, an SOP pack, or text the person pastes in. If any are missing, carry on and mark the gap.
@@ -41,7 +35,7 @@ Not for: Write a brand new campaign. Not for: Post this to our account. Not for:
 6. Return a table: channel, draft, source line.
 
 ## Outputs
-- The draft, table, plan or pack described in the steps.
+- Turn one approved piece of content into drafts for each channel, as a draft for the person to check.
 - A list of the company rules used, and any that were missing.
 - Never a send, payment, deletion, access change or live connection.
 
@@ -61,7 +55,7 @@ A person approves every draft before publishing or scheduling.
 - Every missing company rule is marked `[NEEDS: ...]` and listed at the top.
 - Every draft names the company rule it followed, where there was one.
 
-Worked example (invented, labelled): `references/example.md`.
+Worked example (invented, labeled): `references/example.md`.
 
 ## Don't
 - Don't publish or schedule.
@@ -72,4 +66,9 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/marketing/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

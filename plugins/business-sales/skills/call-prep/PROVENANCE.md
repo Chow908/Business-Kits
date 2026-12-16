@@ -26,7 +26,7 @@ This skill has no scripts.
 ## Changes made by Chowbell Business Ops
 
 - Added a toolkit preface after the frontmatter in `SKILL.md` (marked as added by Chowbell Business Ops). The upstream text below it and the frontmatter are unchanged.
-- Added `chowbell-overlay.md` (toolkit rules, security verdict, how the skill fits with Chowbell skills).
+- Added `kit-overlay.md` (toolkit rules, security verdict, how the skill fits with Chowbell skills).
 - Added `references/triggers.md` (trigger check).
 - Added this `PROVENANCE.md`.
 - Added `LICENSE.txt`, a copy of the repository's license, because the skill folder had none.

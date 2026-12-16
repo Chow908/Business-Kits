@@ -15,7 +15,7 @@ Company rules this skill reads: see `references/sop-needed.md`.
 Turn a finished sales call into a short summary, CRM notes to paste in and the next steps each side agreed, with a recap email draft if asked. Use for "write up my call with [company]", "CRM notes from this call" or "recap email after my sales call".
 
 ## When not to use
-Not for: Preparing for a call (use `call-prep`). Not for: Internal meetings (use `meeting-notes-to-actions`). Not for: Writing the follow-up email to a quiet lead (use `lead-followup-drafter`).
+Not for: preparing for a call (use `call-prep`). Not for: Internal meetings (use `meeting-notes-to-actions`). Not for: writing the follow-up email to a quiet lead (use `lead-followup-drafter`).
 
 ## Inputs
 - Company rules for: CRM stage definitions and hygiene rules; Claims and promises that may be made. Take them from the company files, an SOP pack, or text the person pastes in. If any are missing, carry on and mark the gap.
@@ -58,7 +58,7 @@ The person checks the notes against their memory of the call, then updates the C
 - Each next step has an owner and a date, or a marked gap.
 - Every missing company rule is marked `[NEEDS: ...]` and listed at the top.
 
-Worked example (invented, labelled): `references/example.md`.
+Worked example (invented, labeled): `references/example.md`.
 
 ## Don't
 - Don't update the CRM, send the recap or book the next call.
@@ -69,4 +69,9 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/sales/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

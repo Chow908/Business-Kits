@@ -7,21 +7,14 @@ description: "Build a guided first week from approved SOPs, decision logs and ro
 
 Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
-This skill also covers the new-hire checklist. These rules apply to that work:
 
-- Don't request or grant access yourself.
-- Don't include personal data beyond name and role.
-- Don't skip the owner and due date on any item.
-- Don't invent SOP rules that were not provided and approved.
-- Don't call a draft final while it still has a `[NEEDS: ...]` gap.
-
-Pattern: **collect context, plan the week, guide, approve**. Department: Shared workflow.
+Pattern: **collect context, plan the week, guide, approve**. Department: HR and people.
 
 ## When to use
 Build a guided first week from approved SOPs, decision logs and role context so a new hire reaches useful work faster. Use when starting takes too long to get caught up.
 
 ## When not to use
-Not for: Create their email and catalogue access. Not for: Tell me how long until they are fully productive as a guarantee. Not for: Send the welcome email to them.
+Not for: creating their email and catalog access. Not for: telling me how long until they are fully productive as a guarantee. Not for: sending the welcome email to them.
 
 ## Inputs
 - Role, start date, manager, and team
@@ -40,7 +33,7 @@ Not for: Create their email and catalogue access. Not for: Tell me how long unti
 
 ## Outputs
 - A guided first-week plan, a role reading list, a welcome draft, and an access request checklist.
-- An illustrative before-and-after of time to useful work, clearly labelled as a planning assumption.
+- An illustrative before-and-after of time to useful work, clearly labeled as a planning assumption.
 - Never a created account, a sent welcome, or a change to the HR system.
 
 ## Approval
@@ -56,9 +49,9 @@ The manager approves the week plan and the welcome message. A person approves ev
 - Every day of the first week has something to read, someone to meet, or a piece of work, with an owner.
 - Every reading item points at an approved SOP section or a decision-log entry.
 - Access is a checklist, not a completed change.
-- Any before-and-after timing is labelled illustrative.
+- Any before-and-after timing is labeled illustrative.
 
-Worked example (invented, labelled): `references/example.md`.
+Worked example (invented, labeled): `references/example.md`.
 
 ## Don't
 - Don't create accounts, grant access, or send the welcome message.
@@ -68,4 +61,9 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/hr/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

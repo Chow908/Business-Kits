@@ -5,9 +5,9 @@ description: "Sort an incoming NDA into green (standard approval), yellow (couns
 
 ## Toolkit preface (added by Chowbell Business Ops; not part of the upstream skill)
 
-Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes. In this toolkit every output is a draft: the assistant does not send, publish, submit, delete, overwrite a source file, install software, fetch from the web or run a script or command without the user's yes. Toolkit rules for this skill, which take precedence over the upstream text: `chowbell-overlay.md`.
+Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes. In this toolkit every output is a draft: the assistant does not send, publish, submit, delete, overwrite a source file, install software, fetch from the web or run a script or command without the user's yes. Toolkit rules for this skill, which take precedence over the upstream text: `kit-overlay.md`.
 
-Source: Community (anthropics/knowledge-work-plugins, 37.5k stars). Apache-2.0 at commit 7c79abd1e3d6. Provenance and the list of changes: `PROVENANCE.md`. License: `LICENSE.txt`. Department: Community skills.
+Source: Community (anthropics/knowledge-work-plugins, 37.5k stars). Apache-2.0 at commit 7c79abd1e3d6. Provenance and the list of changes: `PROVENANCE.md`. License: `LICENSE.txt`. Department: Legal and compliance.
 
 Scripts: This skill has no scripts.
 
@@ -15,21 +15,11 @@ The upstream skill text follows. `PROVENANCE.md` lists any changes.
 
 ---
 
-# /triage-nda -- NDA Pre-Screening
-
-> If you see unfamiliar placeholders or need to check which tools are connected.
-
-Triage the NDA: @$1
+# NDA pre-screening
 
 Rapidly triage incoming NDAs against standard screening criteria. Classify the NDA for routing: standard approval, counsel review, or full legal review.
 
 **Important**: You assist with legal workflows but do not provide legal advice. All analysis should be reviewed by qualified legal professionals before being relied upon.
-
-## Invocation
-
-```
-/triage-nda
-```
 
 ## Workflow
 
@@ -44,7 +34,7 @@ If no NDA is provided, prompt the user to supply one.
 
 ### Step 2: Load NDA Playbook
 
-Look for NDA screening criteria in local settings (e.g., `legal.local.md`).
+Look for the company's NDA playbook in the company files, or in text the person pastes in. If there is no playbook, stop and say so.
 
 The NDA playbook should define:
 - Mutual vs. unilateral requirements
@@ -53,16 +43,7 @@ The NDA playbook should define:
 - Prohibited provisions
 - Organization-specific requirements
 
-**If no NDA playbook is configured:**
-- Proceed with reasonable market-standard defaults
-- Note clearly that defaults are being used
-- Defaults applied:
-  - Mutual obligations required (unless the organization is only disclosing)
-  - Term: 2-3 years standard, up to 5 years for trade secrets
-  - Standard carveouts required: independently developed, publicly available, rightfully received from third party, required by law
-  - No non-solicitation or non-compete provisions
-  - No residuals clause (or narrowly scoped if present)
-  - Governing law in a reasonable commercial jurisdiction
+**If there is no NDA playbook, stop.** Say that none was found and ask the person to paste the company's NDA rules or to ask the legal owner. Do not screen against defaults.
 
 ### Step 3: Quick Screen
 
@@ -133,7 +114,7 @@ All of the following carveouts should be present:
 
 Based on the screening results, assign a classification:
 
-#### GREEN -- Standard Approval
+#### GREEN -- Likely standard
 
 **All** of the following must be true:
 - NDA is mutual (or unilateral in the appropriate direction)
@@ -147,7 +128,7 @@ Based on the screening results, assign a classification:
 - Return/destruction provisions include retention exception for legal/compliance
 - Definition of confidential information is reasonably scoped
 
-**Routing**: Approve via standard delegation of authority. No counsel review required.
+**Routing**: Likely standard. Route to the person with signing authority.
 - **Action**: Proceed to signature with standard delegation of authority
 
 #### YELLOW -- Counsel Review Needed
@@ -234,7 +215,7 @@ Based on the classification, recommend the appropriate next step:
 
 | Classification | Recommended Action | Typical Timeline |
 |---|---|---|
-| GREEN | Approve and route for signature per delegation of authority | Same day |
+| GREEN | Likely standard. Route to the person with signing authority | Same day |
 | YELLOW | Send to designated reviewer with specific issues flagged | 1-2 business days |
 | RED | Engage counsel for full review; prepare counterproposal or standard form | 3-5 business days |
 
@@ -274,4 +255,9 @@ For YELLOW and RED classifications:
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/legal/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

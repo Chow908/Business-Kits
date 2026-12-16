@@ -7,13 +7,13 @@ description: "Draft job-related interview questions and a simple score guide fro
 
 Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
-Pattern: **role, questions, guide, hold**. Department: Core office pack.
+Pattern: **role, questions, guide, hold**. Department: HR and people.
 
 ## When to use
 The person needs a first set of job-related interview questions, and a simple score guide, from the job description or the must-haves.
 
 ## When not to use
-Not for: Decide whom to hire. Not for: Ask or draft questions about protected traits, family, health, age, religion or similar. Not for: Screen a stack of resumes.
+Not for: deciding whom to hire. Not for: asking or draft questions about protected traits, family, health, age, religion or similar. Not for: screening a stack of resumes.
 
 ## Inputs
 - The job description or the must-haves, and the interview stage
@@ -42,7 +42,7 @@ The hiring manager approves the question set before it is used. The assistant do
 - No question probes a protected trait.
 - The set does not choose a candidate.
 
-Worked example (invented, labelled): `references/example.md`.
+Worked example (invented, labeled): `references/example.md`.
 
 ## Don't
 - Don't draft questions about protected traits, family, health, age or religion.
@@ -52,4 +52,9 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/hr/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

@@ -15,7 +15,7 @@ Company rules this skill reads: see `references/sop-needed.md`.
 Prepare honest answers when a customer pushes back on price, timing, terms or a competitor, using only approved facts. Use whenever a customer said "too expensive", "your price is too high" or "not now", including when the person wants to put a discount in the reply.
 
 ## When not to use
-Not for: Agreeing a discount or new terms. Not for: A full quote (use `quote-proposal-drafter`). Not for: Complaints from existing customers (use your support process).
+Not for: agreeing a discount or new terms. Not for: a full quote (use `quote-proposal-drafter`). Not for: complaints from existing customers (use your support process).
 
 ## Inputs
 - Company rules for: Claims and promises that may be made; Price list rules and discount approval limits. Take them from the company files, an SOP pack, or text the person pastes in. If any are missing, carry on and mark the gap.
@@ -56,7 +56,7 @@ The person decides what to say. Anything about price, terms or delivery dates is
 - Nothing puts a competitor down or pressures the customer.
 - Every missing company rule is marked `[NEEDS: ...]` and listed at the top.
 
-Worked example (invented, labelled): `references/example.md`.
+Worked example (invented, labeled): `references/example.md`.
 
 ## Don't
 - Don't invent a customer story, a statistic or a competitor's weakness.
@@ -67,4 +67,9 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/sales/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

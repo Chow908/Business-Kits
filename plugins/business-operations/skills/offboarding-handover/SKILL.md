@@ -7,13 +7,13 @@ description: "When someone leaves, collect their work, decisions and context int
 
 Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
-Pattern: **inventory, collect, pack, transfer, approve**. Department: Shared workflow.
+Pattern: **inventory, collect, pack, transfer, approve**. Department: Operations.
 
 ## When to use
 When someone leaves, collect their work, decisions and context into a handover pack and the shared knowledge base so the company keeps it. Use whenever a departure would take context with them.
 
 ## When not to use
-Not for: Revoke their accounts now. Not for: Delete their mailbox. Not for: Announce their departure to the company.
+Not for: Revoke their accounts now. Not for: deleting their mailbox. Not for: Announce their departure to the company.
 
 ## Inputs
 - The person's role, team, last day, and manager
@@ -26,7 +26,7 @@ Not for: Revoke their accounts now. Not for: Delete their mailbox. Not for: Anno
 1. Inventory what they own: work in progress, decisions they made, recurring meetings, notebooks, and relationships. Quote the source of each item.
 2. Split the inventory into shareable context, confidential items for the manager only, and personal items that must not enter the pack.
 3. Draft a handover pack: current work, open decisions, where the files live, who to ask, and the SOP sections they relied on.
-4. Propose updates to the shared knowledge base and the decision log, as a change list, not as an overwrite.
+4. Draft the updates to the shared folders and the decision log as a change list and give it to the file's owner. Never save to the Company or Department folders.
 5. Draft an access-change and transfer checklist for a person to carry out on the last day (accounts, owners, meeting organizers).
 6. Output the pack, the knowledge-base change list, the confidential manager annex, and the checklist. Nothing is moved, deleted or revoked yet.
 
@@ -50,7 +50,7 @@ The manager approves the handover pack and every knowledge-base change. A person
 - Proposed knowledge-base edits are a change list, not an overwrite.
 - Access changes are a checklist, not a completed action.
 
-Worked example (invented, labelled): `references/example.md`.
+Worked example (invented, labeled): `references/example.md`.
 
 ## Don't
 - Don't revoke access, delete files, or transfer ownership yourself.
@@ -60,4 +60,9 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/operations/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

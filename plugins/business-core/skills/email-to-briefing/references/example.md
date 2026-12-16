@@ -1,4 +1,4 @@
-# Example (invented, labelled)
+# Example (invented, labeled)
 
 Everything below is invented to show the shape of a run. No real company, person or number.
 
@@ -14,7 +14,7 @@ Everything below is invented to show the shape of a run. No real company, person
 - Do: one remaining customer question. The already-answered customer question was dropped after the sent-mail check.
 - Waiting: the calendar hold. Filed: 9 newsletters. Private: the lease note, owner only.
 - Today's meetings and the two open tasks merged in, so they were not duplicated as new Do items.
-- Status: briefing awaiting the owner. Nothing sent, moved, labelled, deleted or saved in the mailbox.
+- Status: briefing awaiting the owner. Nothing sent, moved, labeled, deleted or saved in the mailbox.
 
 ### Approval point
 The person approves the briefing and any tasks before they are created, and reads every confidential item themselves.

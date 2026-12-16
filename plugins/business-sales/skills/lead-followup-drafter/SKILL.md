@@ -7,7 +7,7 @@ description: "Draft a timely, specific follow-up for each open lead, and short C
 
 Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
-Before drafting, read the person's style profile (`people/<name>/writing-style.md`, made by `writing-style`) if it exists, and match it. Company brand rules and this skill's rules win.
+Before drafting, read the person's style profile (in their own notes, made by `writing-style`) if it exists, and match it. Company brand rules and this skill's rules win.
 
 Pattern: **read, rank, draft, approve**. Department: Sales.
 
@@ -17,7 +17,7 @@ Company rules this skill reads: see `references/sop-needed.md`.
 Draft a timely, specific follow-up for each open lead, and short CRM notes, from the CRM record and the thread. Use when leads go quiet because follow-up is slow or uneven.
 
 ## When not to use
-Not for: Build a new sales strategy. Not for: Send this email to the lead. Not for: Forecast next quarter.
+Not for: building a new sales strategy. Not for: sending this email to the lead. Not for: Forecast next quarter.
 
 ## Inputs
 - Company rules for: Follow-up voice and signature; Follow-up cadence and do-not-contact rules; Claims and promises that may be made. Take them from the company files, an SOP pack, or text the person pastes in. If any are missing, carry on and mark the gap.
@@ -34,7 +34,7 @@ Not for: Build a new sales strategy. Not for: Send this email to the lead. Not f
 6. Put drafts in a table: lead, why now, draft. Mark any lead with thin notes as 'needs a call, not an email'.
 
 ## Outputs
-- The draft, table, plan or pack described in the steps.
+- Draft a timely, specific follow-up for each open lead, and short CRM notes, from the CRM record and the thread, as a draft for the person to check.
 - A list of the company rules used, and any that were missing.
 - Never a send, payment, deletion, access change or live connection.
 
@@ -54,7 +54,7 @@ A person approves each message text before anything is sent. Drafts are never se
 - Every missing company rule is marked `[NEEDS: ...]` and listed at the top.
 - Every draft names the company rule it followed, where there was one.
 
-Worked example (invented, labelled): `references/example.md`.
+Worked example (invented, labeled): `references/example.md`.
 
 ## Don't
 - Don't send anything. Hand the drafts to the rep.
@@ -65,4 +65,9 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/sales/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

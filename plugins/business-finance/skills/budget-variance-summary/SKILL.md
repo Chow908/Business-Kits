@@ -7,13 +7,13 @@ description: "Draft a budget variance summary from the figures the person suppli
 
 Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
-Pattern: **compare, explain only from figures, hold**. Department: Core office pack.
+Pattern: **compare, explain only from figures, hold**. Department: Finance and accounting.
 
 ## When to use
 The person needs a plain-language summary of actuals versus plan (or versus last period), with the largest variances called out, from figures they supply.
 
 ## When not to use
-Not for: Change the budget file or post a journal. Not for: Invent a variance, a forecast or a cause. Not for: Approve spending.
+Not for: changing the budget file or post a journal. Not for: inventing a variance, a forecast or a cause. Not for: approving spending.
 
 ## Inputs
 - The period, the plan (or prior period), and the actuals, as a table or file
@@ -43,7 +43,7 @@ The person (and any finance owner they name) approves the summary before it is s
 - No cause or forecast was invented.
 - The budget file was not changed.
 
-Worked example (invented, labelled): `references/example.md`.
+Worked example (invented, labeled): `references/example.md`.
 
 ## Don't
 - Don't change, overwrite or reforecast the budget file without a yes.
@@ -53,4 +53,9 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/finance/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

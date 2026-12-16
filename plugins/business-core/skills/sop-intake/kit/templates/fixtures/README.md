@@ -1,6 +1,6 @@
 # Invented intake fixtures
 
-These files are labelled invented examples, not real company data. They exist so a mapping can be tested before a real export arrives.
+These files are labeled invented examples, not real company data. They exist so a mapping can be tested before a real export arrives.
 
 | File | Shape | What to notice |
 |---|---|---|

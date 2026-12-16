@@ -1,6 +1,6 @@
 # Business Kits
 
-58 skills for everyday company work, grouped by department. Version 1.4.0. Every output is a draft for a person to approve.
+58 skills for everyday company work, grouped by department. Version 1.5.0. Every output is a draft for a person to approve.
 
 Prefer to pick from a page, or not using GitHub? Use [the website](https://businessops.chowbellgames.com/#s-dept). It has the same skills as downloads.
 
@@ -47,7 +47,7 @@ Microsoft's guides don't describe a way to import skills from GitHub. Use the Co
 ### ChatGPT (workspace admins)
 
 1. Go to **Admin > Plugins**, select **Add**, then **Import marketplace**.
-2. Enter `https://github.com/Chow908/Business-Kits`, or your own copy. Leave the path empty. To stay on one version, enter a tag such as `v1.4.0`.
+2. Enter `https://github.com/Chow908/Business-Kits`, or your own copy. Leave the path empty. To stay on one version, enter a tag such as `v1.5.0`.
 3. Select **Import marketplace**, and authorize GitHub when asked. The GitHub account must be able to read the repository.
 4. Review the results, then set who gets each plugin.
 
@@ -90,7 +90,9 @@ Copy-Item -Recurse -Force Business-Kits\plugins\business-core\skills\*, Business
 
 ## Keep your company's facts separate
 
-Skills read `company-context.md` and `departments/<department>/context.md` from your own shared folder. You don't need them to start: most skills draft anyway and mark what's missing with `[NEEDS: ...]`. Six stop and ask for the missing rule instead: the ones for invoices, payment reminders, HR letters, contract review, compliance evidence and policy sign-offs. Put company rules and facts there, not in the skills, so an update never overwrites them. Never put company facts in a public repository.
+Skills read `Company/company-context.md` and `Company/hard-rules.md` from your company folder, and `Departments/<Department>/context.md` from your department's folder, in your own SharePoint. You don't need them to start: most skills draft anyway and mark what's missing with `[NEEDS: ...]`. Six stop and ask for the missing rule instead: the ones for invoices, payment reminders, HR letters, contract review, compliance evidence and policy sign-offs. Put company rules and facts there, not in the skills, so an update never overwrites them. Never put company facts in a public repository.
+
+The `setup/` folder has the SharePoint setup script (an untested PowerShell outline: run it with `-WhatIf` in a test tenant first), `departments.csv`, the agent instruction text and a starter `me.md`. Setup guide: https://businessops.chowbellgames.com/context.html
 
 ## Updates
 

@@ -1,6 +1,6 @@
-# Example (invented, labelled)
+# Example (invented, labeled)
 
-This run is invented and labelled. It is not a real company, and the names are not real people.
+This run is invented and labeled. It is not a real company, and the names are not real people.
 
 **Scene.** Sam, who runs a small studio, asks for a decline of a Friday podcast invite, in their usual short tone.
 

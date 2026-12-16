@@ -1,6 +1,6 @@
 # Every skill in the kit
 
-Generated with the packs, version 1.4.0. Use the exact names. A skill marked "stops" asks for that company rule before it drafts.
+Generated with the packs, version 1.5.0. Use the exact names. A skill marked "stops" asks for that company rule before it drafts.
 
 ## Shared skills, in every pack
 
@@ -11,10 +11,10 @@ Add it: https://businessops.chowbellgames.com/#s-dept
 - `sop-intake`: Request, inventory and approve a department's standard operating procedures so skills have the context they need. Use when starting a department or when a required SOP section is missing or stale.
 - `sop-from-notes`: Turn rough notes, a recording transcript or screenshots into a clear SOP. Use when a process lives in one person's head.
 - `follow-up-tracker`: Keep one running list of promises and waiting items from mail, meetings and tasks, with owners and dates. Use for "what did we promise", "update the follow-up list" or when owed work slips.
-- `shared-context`: Set up and use one shared company folder (SharePoint first) so every person's AI reads the same layered context and proposes approved notes back. Use when each AI starts from zero.
+- `shared-context`: Help a person use the company's shared context folders: find the right file, check it is current, and draft a note for its owner when something is missing or wrong. Use for "what is our rule for this", "is this current" or "tell the owner this is out of date".
 - `writing-style`: Learn how a person writes from a few samples they choose to share, and keep a short style profile that the writing skills read. Asks first; saves only with a yes.
 - `email-writer`: Draft an email in the person's tone, using brand and role context: a reply, follow-up, decline or ask. Drafts only, and never sends.
-- `doc-summarizer`: Summarize a document into key points, decisions and asks, and when to open the original. Use when a long file must be caught up on. Does not copy the file into the vault.
+- `doc-summarizer`: Summarize a document into key points, decisions and asks, and when to open the original. Use when a long file must be caught up on. Does not copy the file into the shared folders.
 - `doc-and-proposal-writer`: Draft a business document or proposal from a brief, a template if one exists, and approved facts. Use when a letter, memo or proposal needs a first draft. Never sends.
 - `task-and-project-tracker`: Track open tasks and a small project: owners, dates, status, blockers, and a draft update. Use when work lives in notes and chat instead of a current list. Drafts only.
 - `research-brief`: Draft a research brief or a competitive comparison from sources the person names or approves. Use when a question needs a cited short brief, not a guess. Does not invent facts.
@@ -28,7 +28,7 @@ Add it: https://businessops.chowbellgames.com/#s-dept/leaders
 - `decision-brief`: Turn a question that needs a decision into one page: options, costs, risks, a recommendation and what happens if nothing is done. Use before asking for approval.
 - `follow-up`: For managers: find sent emails nobody has answered, and people waiting on your reply, then draft a polite nudge for each. Use for "who owes me a reply", "what have I not answered" or "chase that up".
 - `meeting-notes`: For managers: write up a meeting you ran, finding the transcript or notes in your mail, calendar or files. Use for "write up the meeting I just ran" or "what did we decide in my team meeting".
-- `one-on-one-prep`: Prepare for a one-to-one: what was agreed last time, what has moved and a few good questions. Use before meeting someone on the team.
+- `one-on-one-prep`: Prepare for a one-on-one: what was agreed last time, what has moved and a few good questions. Use before meeting someone on the team.
 - `status-update`: Write a standup, status update or weekly review from what the calendar, mail and tasks actually show, and plan the week ahead. Use for "write my standup", "what did I get done", "weekly review" or "plan my week".
 - `team-rollup`: For managers: combine your own team's updates into one short report for leadership, with blockers and decisions first. Use for "roll up my team's updates".
 
@@ -36,7 +36,7 @@ Add it: https://businessops.chowbellgames.com/#s-dept/leaders
 
 Add it: https://businessops.chowbellgames.com/#s-dept/operations
 
-- `offboarding-handover`: When someone leaves, collect their work, decisions and context into a handover pack and the shared knowledge base so the company keeps it. Use whenever a departure would take context with them.
+- `offboarding-handover`: When someone leaves, collect their work, decisions and context into a handover pack and the shared knowledge base so the company keeps it. Use whenever a departure would take context with them. (stops and hands over to a person)
 - `vendor-renewal-tracker`: Track contract and subscription renewals and prepare a review before each deadline. Use when renewals auto-renew unnoticed.
 - `weekly-status-rollup`: Compile the weekly operations status across projects or departments from sources people already write. Use when someone chases updates every Friday.
 
@@ -51,7 +51,7 @@ Add it: https://businessops.chowbellgames.com/#s-dept/sales
 - `objection-handler`: Prepare honest answers when a customer pushes back on price, timing, terms or a competitor, using only approved facts. Use whenever a customer said "too expensive", "your price is too high" or "not now", including when the person wants to put a discount in the reply.
 - `pipeline-hygiene-review`: Find stale, duplicate or incomplete deals in a CRM export and propose fixes. Use before a forecast or pipeline review when the data is untrusted.
 - `quote-proposal-drafter`: Assemble a quote or proposal from your template, price list and the client brief. Use when proposals take hours of copy and paste.
-- `sales-forecast`: Build a sales forecast for a month or quarter from deals that are pasted in or exported, with the maths shown and the risky deals named. Use whenever someone asks to forecast a period, wants one number for the boss, or asks "will we hit target", even if the sums look simple.
+- `sales-forecast`: Build a sales forecast for a month or quarter from deals that are pasted in or exported, with the math shown and the risky deals named. Use whenever someone asks to forecast a period, wants one number for the boss, or asks "will we hit target", even if the sums look simple.
 
 ## Marketing pack
 
@@ -104,7 +104,7 @@ Add it: https://businessops.chowbellgames.com/#s-dept/legal
 - `compliance-evidence-collector`: Gather and organize the evidence an audit or customer security review asks for. Use when audits trigger a scramble through folders and inboxes. (stops if a company rule is missing)
 - `contract-review-checklist`: First-pass review of a contract against your checklist, a short summary that is not legal advice, and flags for a lawyer. Use when every contract starts with the same manual read. (stops if a company rule is missing)
 - `policy-attestation-tracker`: Track who has read and signed required policies and draft reminders for the rest. Use when chasing sign-offs and training is manual. (stops if a company rule is missing)
-- `triage-nda`: Sort an incoming NDA into green (standard approval), yellow (counsel review) or red (full legal review), with the reasons. Use when a new NDA arrives and someone needs to know who must look at it.
+- `triage-nda`: Sort an incoming NDA into green (standard approval), yellow (counsel review) or red (full legal review), with the reasons. Use when a new NDA arrives and someone needs to know who must look at it. (stops and hands over to a person)
 
 ## Product and projects pack
 

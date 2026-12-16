@@ -1,6 +1,6 @@
 ---
 name: sales-forecast
-description: "Build a sales forecast for a month or quarter from deals that are pasted in or exported, with the maths shown and the risky deals named. Use whenever someone asks to forecast a period, wants one number for the boss, or asks \"will we hit target\", even if the sums look simple. Not for cleaning up the pipeline (use pipeline-hygiene-review) or company budgets."
+description: "Build a sales forecast for a month or quarter from deals that are pasted in or exported, with the math shown and the risky deals named. Use whenever someone asks to forecast a period, wants one number for the boss, or asks \"will we hit target\", even if the sums look simple. Not for cleaning up the pipeline (use pipeline-hygiene-review) or company budgets."
 ---
 
 # Sales forecast
@@ -12,10 +12,10 @@ Pattern: **check, sort, add up, explain**. Department: Sales.
 Company rules this skill reads: see `references/sop-needed.md`.
 
 ## When to use
-Build a sales forecast for a month or quarter from deals that are pasted in or exported, with the maths shown and the risky deals named. Use whenever someone asks to forecast a period, wants one number for the boss, or asks "will we hit target", even if the sums look simple.
+Build a sales forecast for a month or quarter from deals that are pasted in or exported, with the math shown and the risky deals named. Use whenever someone asks to forecast a period, wants one number for the boss, or asks "will we hit target", even if the sums look simple.
 
 ## When not to use
-Not for: Cleaning up the pipeline itself (use `pipeline-hygiene-review` first). Not for: A company budget or cash-flow plan. Not for: Setting targets or judging a rep.
+Not for: cleaning up the pipeline itself (use `pipeline-hygiene-review` first). Not for: a company budget or cash-flow plan. Not for: setting targets or judging a rep.
 
 ## Inputs
 - Company rules for: CRM stage definitions and hygiene rules. Take them from the company files, an SOP pack, or text the person pastes in. If any are missing, carry on and mark the gap.
@@ -63,7 +63,7 @@ The sales lead reviews the groups and the assumptions before anyone uses the num
 - No win rate or stage chance appears that the company did not provide.
 - Every missing company rule is marked `[NEEDS: ...]` and listed at the top.
 
-Worked example (invented, labelled): `references/example.md`.
+Worked example (invented, labeled): `references/example.md`.
 
 ## Don't
 - Don't invent a win rate, an amount or a close date.
@@ -74,4 +74,9 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/sales/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

@@ -1,19 +1,9 @@
-# Example (invented)
+# Example
 
-Everything here is made up: the company, the people and the folder.
+**Person:** What's our rule on discounts for new clients?
 
-## Harbor & Pine Supply (invented): a marketing coordinator asks where the brand rules should live
+**AI:** From `Departments/Sales/context.md` (owner: the Sales context owners, last reviewed 2026-12-14): up to 10 percent without approval; above that, the sales director approves. `hard-rules.md` has nothing on discounts, so this applies.
 
-### In
-- Priya (marketing coordinator) wrote a brand note last week. Her teammate Sam, in the same department, wants his AI to use it too.
-- The company has a SharePoint site with `00-company/`, `departments/marketing/` and `departments/finance/`. Marketing staff can open marketing. Finance staff can open finance. Everyone can open `00-company/`.
+**Person:** We now allow 15 percent for annual contracts.
 
-### Out
-- The AI confirmed it connects as the signed-in person, read-only first.
-- It read `_ai/AGENTS.md`, then `00-company/brand.md`, then `departments/marketing/_ai/README.md`, then Priya's note, and cited each file with its owner and date.
-- It searched for a duplicate brand note, found none, and drafted a proposed note with owner, updated, status (`proposed`) and applies-to in the front-matter.
-- It saved nothing. It asked Priya to drop the draft into `departments/marketing/inbox/`.
-- Sam's AI, signed in as Sam, can read the approved version once Priya approves it. Sam's AI cannot open `departments/finance/`, because Sam cannot.
-
-### Approval point
-Priya approves her own note. The AI changed no permissions and wrote nothing outside what the person could already write.
+**AI:** Noted for this task. That differs from the Sales context file, so here is a note for its owner: "Annual contracts: 15 percent without approval, per the sales director, December 16. Update the discount rule in context.md." I haven't changed any file.

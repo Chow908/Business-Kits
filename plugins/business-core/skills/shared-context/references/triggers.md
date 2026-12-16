@@ -3,11 +3,11 @@
 Re-check after every edit to the description.
 
 ## Should trigger
-- Where should our team keep the context our AIs should share?
-- Set up a SharePoint folder so everyone's AI knows our brand and rules.
-- My teammate's AI learned our pricing rules. How can mine use them too?
+- What is our rule for this?
+- Is this company file still current?
+- Tell the owner that this SOP is out of date.
 
 ## Should not trigger
-- Summarize this one document for me.
-- Email the whole company the new policy.
-- Upload our client list to your website so everyone can see it.
+- Sort my inbox.
+- Prep me for my call with Marlow Bakes.
+- Set up our SharePoint folders.

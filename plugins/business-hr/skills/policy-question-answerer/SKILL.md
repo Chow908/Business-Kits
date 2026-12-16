@@ -7,7 +7,7 @@ description: "Answer staff questions about leave, benefits and policy from the w
 
 Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
-Pattern: **find, quote, answer, escalate**. Department: HR and People.
+Pattern: **find, quote, answer, escalate**. Department: HR and people.
 
 Company rules this skill reads: see `references/sop-needed.md`.
 
@@ -15,7 +15,7 @@ Company rules this skill reads: see `references/sop-needed.md`.
 Answer staff questions about leave, benefits and policy from the written policies, with citations. Use when HR repeats the same answers by chat and email.
 
 ## When not to use
-Not for: Decide whether to approve this leave. Not for: Write a new policy. Not for: Handle this complaint.
+Not for: deciding whether to approve this leave. Not for: writing a new policy. Not for: handling this complaint.
 
 ## Inputs
 - Company rules for: Policy library; Time-off and benefits facts; Personal data handling. Take them from the company files, an SOP pack, or text the person pastes in. If any are missing, carry on and mark the gap.
@@ -32,7 +32,7 @@ Not for: Decide whether to approve this leave. Not for: Write a new policy. Not 
 6. Log the question so repeats can become an FAQ.
 
 ## Outputs
-- The draft, table, plan or pack described in the steps.
+- Answer staff questions about leave, benefits and policy from the written policies, with citations, as a draft for the person to check.
 - A list of the company rules used, and any that were missing.
 - Never a send, payment, deletion, access change or live connection.
 
@@ -52,7 +52,7 @@ Anything about pay, discipline, medical, legal or an exception goes to a person;
 - Every missing company rule is marked `[NEEDS: ...]` and listed at the top.
 - Every draft names the company rule it followed, where there was one.
 
-Worked example (invented, labelled): `references/example.md`.
+Worked example (invented, labeled): `references/example.md`.
 
 ## Don't
 - Don't answer from memory or invent policy.
@@ -63,4 +63,9 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/hr/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
