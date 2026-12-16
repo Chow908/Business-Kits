@@ -37,6 +37,8 @@ This skill has no runtime scripts. Upstream test or packaging files (evals, vali
 
 Imported on 2026-12-02 (v1.0.4 or v1.0.5). The upstream project may have changed since this commit; the exact source link above shows the imported version.
 
+Adapted for the company kit with a condensed workflow, personal preferences and additional checks. The longer version is in references/.
+
 ## Changes for the department packs
 
 The SKILL.md header was reduced to name and description, the description was shortened and says when not to use the skill, references to skills that are not in these packs were removed, file paths were pointed at copies inside this folder, and a Company files section was added at the end.

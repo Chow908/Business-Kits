@@ -92,7 +92,7 @@ Write the rules here:
 
 ## Skills that read this pack
 
-- `support-reply-drafter` reads: Customer tone of voice; Refund, credit and make-good policy; Approved macros and signatures; Personal data in tickets; Known issues and prohibited commitments.
+- `ask-the-company` reads: Customer tone of voice; Refund, credit and make-good policy; Approved macros and signatures; Personal data in tickets; Known issues and prohibited commitments.
 
 - `support-ticket-router` reads: Escalation rules; Priority and response targets; Known issues and prohibited commitments.
 

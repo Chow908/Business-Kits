@@ -18,15 +18,15 @@ Everything below is invented to show the shape of a run. No real company, person
 One question at a time, each with likely answers. For example: "Which tasks take the most time? Likely: answering late-delivery questions, chasing the warehouse, or the weekly numbers email. Or something else."
 
 ### The map
-- Late delivery answers: `support-reply-drafter`.
-- Chasing the warehouse: `follow-up-tracker`.
+- Late delivery answers: `ask-the-company`.
+- Chasing the warehouse: `follow-ups`.
 - The same question keeps coming back: `knowledge-gap-finder`.
 - Weekly numbers email from a spreadsheet: no skill. A gap.
 
 ### Recommendation
-- Start this week: `support-reply-drafter`, `follow-up-tracker`, `email-writer`.
-- Add next: `knowledge-gap-finder`, `meeting-notes-to-actions`, `support-ticket-router`.
-- Good to have: `verification-before-completion`, for checking a figure against its source.
+- Start this week: `ask-the-company`, `follow-ups`, `email-writer`.
+- Add next: `knowledge-gap-finder`, `meeting-notes`, `support-ticket-router`.
+- Good to have: `final source check`, for checking a figure against its source.
 
 ### Approval point
 The person said yes before anything was read, and picks which skill to try first.

@@ -1,5 +1,12 @@
 # Business kit packs: changes
 
+## 1.6.0 (Dec 16, 2026)
+
+- Daily briefing and email triage become morning-brief. Use follow-ups for promises, meeting-notes for decisions and status-update for individual, team and operations reports.
+- Ask-the-company combines policy, helpdesk and support answers. My-ai-settings manages personal learning. Skill-feedback prepares sanitized corrections for review.
+- Writing preferences move into me.md. Source verification is part of every skill. Review new skill grants separately and disable duplicate old schedules with permission.
+- Reinstall the shared pack and your department pack. Remove superseded local skills after confirming the replacement. The older personal library remains separate.
+
 ## 1.5.1 (Dec 2026)
 
 - Aligned policy precedence, approval and interview instructions across all packs.

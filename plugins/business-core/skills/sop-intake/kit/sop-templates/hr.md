@@ -94,7 +94,7 @@ Write the rules here:
 
 
 
-- `policy-question-answerer` reads: Policy library; Time-off and benefits facts; Personal data handling.
+- `ask-the-company` reads: Policy library; Time-off and benefits facts; Personal data handling.
 
 
 After filling this in, run `sop-intake` so the status table can be marked received, then have the owner mark approved.

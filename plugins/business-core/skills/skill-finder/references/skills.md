@@ -1,36 +1,33 @@
 # Every skill in the kit
 
-Generated with the packs, version 1.5.1. Use the exact names. A skill marked "stops" asks for that company rule before it drafts.
+Generated with the packs, version 1.6.0. Use the exact names. A skill marked "stops" asks for that company rule before it drafts.
 
 ## Shared skills, in every pack
 
 Add it: https://businessops.chowbellgames.com/#s-dept
 
-- `email-to-briefing`: Sort a busy inbox into decisions, work, waiting and things to file, checked against today's calendar and tasks. Use for "sort my inbox" or "triage my email".
-- `meeting-notes-to-actions`: Turn meeting notes or a transcript you paste or attach into a short recap, decisions, action items with owners and dates, and follow-up drafts. Use for "turn these notes into actions" or when action items get lost.
+- `morning-brief`: Brief me on decisions, meetings, tasks and blockers since my last brief. Set up once and tune weekly.
+- `meeting-notes`: Find the latest meeting or use supplied notes. Extract decisions, actions, owners and due dates.
 - `sop-intake`: Request, inventory and approve a department's standard operating procedures so skills have the context they need. Use when starting a department or when a required SOP section is missing or stale.
 - `sop-from-notes`: Turn rough notes, a recording transcript or screenshots into a clear SOP. Use when a process lives in one person's head.
-- `follow-up-tracker`: Keep one running list of promises and waiting items from mail, meetings and tasks, with owners and dates. Use for "what did we promise", "update the follow-up list" or when owed work slips.
+- `follow-ups`: Track promises I owe and replies I am waiting for. Draft nudges with sources and dates.
 - `shared-context`: Help a person use the company's shared context folders: find the right file, check it is current, and draft a note for its owner when something is missing or wrong. Use for "what is our rule for this", "is this current" or "tell the owner this is out of date".
-- `writing-style`: Learn how a person writes from a few samples they choose to share, and keep a short style profile that the writing skills read. Asks first; saves only with a yes.
 - `email-writer`: Draft an email in the person's tone, using brand and role context: a reply, follow-up, decline or ask. Each send requires explicit approval.
 - `doc-summarizer`: Summarize a document into key points, decisions and asks, and when to open the original. Use when a long file must be caught up on. Does not copy the file into the shared folders.
 - `doc-and-proposal-writer`: Draft a business document or proposal from a brief, a template if one exists, and approved facts. Use when a letter, memo or proposal needs a first draft. Each send requires explicit approval.
 - `task-and-project-tracker`: Track open tasks and a small project: owners, dates, status, blockers, and a draft update. Use when work lives in notes and chat instead of a current list. Drafts only.
 - `research-brief`: Draft a research brief or a competitive comparison from sources the person names or approves. Use when a question needs a cited short brief, not a guess. Does not invent facts.
-- `verification-before-completion`: Check a draft against its source before anyone calls it done. Use before a report, summary, reply or figure is sent, filed or shared.
+- `status-update`: Draft a standup or weekly update for me, my team or operations, with progress and blockers.
+- `ask-the-company`: Answer a policy, support or helpdesk question from approved sources. Cite the file or route an unanswered question.
+- `my-ai-settings`: Show, change, undo or forget learned preferences across skills and control how suggestions work.
+- `skill-feedback`: Share an approved one-line correction without message content or prepare an owner’s monthly summary.
 
 ## Leaders and managers pack
 
 Add it: https://businessops.chowbellgames.com/#s-dept/leaders
 
-- `daily-briefing`: For managers: a one-screen start to the day with what to decide, what each meeting needs from you and who is waiting. Use for "brief me for today".
 - `decision-brief`: Turn a question that needs a decision into one page: options, costs, risks, a recommendation and what happens if nothing is done. Use before asking for approval.
-- `follow-up`: For managers: find sent emails nobody has answered, and people waiting on your reply, then draft a polite nudge for each. Use for "who owes me a reply", "what have I not answered" or "chase that up".
-- `meeting-notes`: For managers: write up a meeting you ran, finding the transcript or notes in your mail, calendar or files. Use for "write up the meeting I just ran" or "what did we decide in my team meeting".
 - `one-on-one-prep`: Prepare for a one-on-one: what was agreed last time, what has moved and a few good questions. Use before meeting someone on the team.
-- `status-update`: Write a standup, status update or weekly review from what the calendar, mail and tasks actually show, and plan the week ahead. Use for "write my standup", "what did I get done", "weekly review" or "plan my week".
-- `team-rollup`: For managers: combine your own team's updates into one short report for leadership, with blockers and decisions first. Use for "roll up my team's updates".
 
 ## Operations pack
 
@@ -38,7 +35,6 @@ Add it: https://businessops.chowbellgames.com/#s-dept/operations
 
 - `offboarding-handover`: When someone leaves, collect their work, decisions and context into a handover pack and the shared knowledge base so the company keeps it. Use whenever a departure would take context with them. (stops if a company rule is missing)
 - `vendor-renewal-tracker`: Track contract and subscription renewals and prepare a review before each deadline. Use when renewals auto-renew unnoticed.
-- `weekly-status-rollup`: Compile the weekly operations status across projects or departments from sources people already write. Use when someone chases updates every Friday.
 
 ## Sales pack
 
@@ -67,7 +63,6 @@ Add it: https://businessops.chowbellgames.com/#s-dept/marketing
 Add it: https://businessops.chowbellgames.com/#s-dept/support
 
 - `knowledge-gap-finder`: Find questions customers keep asking that your help center does not answer, and draft the missing articles. Use when the same question returns weekly.
-- `support-reply-drafter`: Draft replies to common customer questions from your approved answers, and reusable support macros. Use when agents retype the same answers all day.
 - `support-ticket-router`: Sort incoming tickets by type, urgency and owner and propose routing. Use when tickets wait because someone must read each one first.
 
 ## Finance and accounting pack
@@ -87,14 +82,12 @@ Add it: https://businessops.chowbellgames.com/#s-dept/hr
 - `interview-question-writer`: Draft job-related interview questions and a simple score guide from the job description. Use when a hiring manager needs a first question set. Avoids unlawful questions.
 - `job-description-writer`: Draft a job description from the role, must-haves and pay range the person supplies. Use when a new or updated posting is written from scratch. Does not post the job.
 - `new-hire-ramp`: Build a guided first week from approved SOPs, decision logs and role context so a new hire reaches useful work faster. Use when starting takes too long to get caught up.
-- `policy-question-answerer`: Answer staff questions about leave, benefits and policy from the written policies, with citations. Use when HR repeats the same answers by chat and email.
 
 ## IT pack
 
 Add it: https://businessops.chowbellgames.com/#s-dept/it
 
 - `access-request-handler`: Check access requests against the role file and prepare the exact changes for approval. Use when joiner, mover and leaver requests are handled ad hoc.
-- `helpdesk-howto-deflector`: Answer routine how-to and password-help questions with the right guide and escalate the rest. Use when the helpdesk handles the same how-to tickets daily.
 - `license-asset-reconciler`: Compare people, devices and licenses to find unused, missing and duplicate items. Use when nobody knows what is paid for or who has what.
 
 ## Legal and compliance pack

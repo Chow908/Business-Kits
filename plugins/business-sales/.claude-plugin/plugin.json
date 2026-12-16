@@ -1,7 +1,7 @@
 {
   "name": "business-sales",
   "displayName": "Business kit: Sales",
-  "version": "1.5.1",
+  "version": "1.6.0",
   "description": "Sales skills. Account research, calls, follow-ups, pipeline, forecasts and quotes.",
   "author": {
     "name": "Chowbell",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://businessops.chowbellgames.com/#s-dept/sales",
   "repository": "https://github.com/Chow908/Business-Kits",
-  "license": "CC-BY-4.0 AND MIT",
+  "license": "CC-BY-4.0 AND MIT AND Apache-2.0",
   "keywords": [
     "business",
     "sales",

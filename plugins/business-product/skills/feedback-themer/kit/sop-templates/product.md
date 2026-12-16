@@ -92,7 +92,7 @@ Write the rules here:
 
 ## Skills that read this pack
 
-- `meeting-notes-to-actions` reads: Meeting notes and action format; Who is informed.
+- `meeting-notes` reads: Meeting notes and action format; Who is informed.
 
 - `project-risk-register-updater` reads: Risk scoring rules; Who is informed; Definition of done.
 
