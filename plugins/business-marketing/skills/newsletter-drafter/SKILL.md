@@ -1,6 +1,6 @@
 ---
 name: newsletter-drafter
-description: "Draft a newsletter from approved stories, links and brand notes. Use when a recurring email update is assembled by hand. Never sends. Not for one-on-one email."
+description: "Draft a newsletter from approved stories, links and brand notes. Use when a recurring email update is assembled by hand. Each send requires explicit approval. Not for one-on-one email."
 ---
 
 # Newsletter drafter
@@ -33,7 +33,7 @@ Not for: sending the newsletter. Not for: inventing a story, a quote or a result
 - Never a send or a live campaign unless the person has said yes.
 
 ## Approval
-The person approves the issue before it is loaded into a mail tool or sent. The assistant never sends.
+The person approves the issue before it is loaded into a mail tool or sent. The AI drafts. It sends, posts or changes nothing unless you say so for that item.
 
 ## Failure modes
 - A story is not clearly approved: leave it out and ask.
@@ -56,7 +56,7 @@ Worked example (invented, labeled): `references/example.md`.
 ## Company files
 
 Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
-Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, a company policy or an approval step; if it conflicts, say so and ask.
 If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
 Name the file behind any rule, SOP or template you use.
 Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.

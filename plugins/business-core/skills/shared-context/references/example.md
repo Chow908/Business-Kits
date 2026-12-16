@@ -1,4 +1,4 @@
-# Example
+# Example (invented)
 
 **Person:** What's our rule on discounts for new clients?
 
@@ -6,4 +6,4 @@
 
 **Person:** We now allow 15 percent for annual contracts.
 
-**AI:** Noted for this task. That differs from the Sales context file, so here is a note for its owner: "Annual contracts: 15 percent without approval, per the sales director, December 16. Update the discount rule in context.md." I haven't changed any file.
+**AI:** I can't use 15 percent yet. The Sales context file says anything over 10 percent needs the sales director's approval, and a request in chat can't change an approval step. I'll draft this at 10 percent and draft a note asking the file's owner to confirm the new limit. I haven't changed any file.

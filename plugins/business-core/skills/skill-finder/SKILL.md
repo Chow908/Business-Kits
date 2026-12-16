@@ -31,7 +31,7 @@ Follow `references/interview.md` step by step. The rules below come first where 
 5. **Map their work.** List every repeated task you heard, with the skill from `references/skills.md` that helps. Mark a task with no skill as a gap. Show the map before you recommend anything.
 6. **Recommend in three groups**, as the interview says: Start this week, Add next, Good to have. Don't cap the list at three to five, and don't leave a skill out only to keep it short; leave it out only if it doesn't match their work. For each skill give the exact name, the task of theirs it helps with, one example of what it would draft, its pack, and the company rule it needs first if the list says it stops without one. Note whether you can already see the skill in this chat. If their AI struggles with many skills, they install the first group first.
 7. **Name the gaps.** If a task has no skill, say so plainly. Offer a two-line note about the missing skill that they can pass on, with no names or company details in it.
-8. **Draft their context note and give the first step.** Draft the short note about them for them to check. If they have shared context folders, give them the agent instruction text for their department from `_setup/instructions/` and tell them where to paste it in this AI tool. Tell them which skill to try first, and give the exact words to start it. If the skill is available in this chat, offer to start it now. If not, give the pack's link from the list.
+8. **Draft personal notes and explain setup.** Follow Steps 5 and 6 of the interview exactly. Draft my me.md (role, work, tools, who approves my work, what is off limits) for me to check and save in my own OneDrive at AI Context/me.md. Only I can read it. If there are no company or department context folders yet, also draft a starter company note and department note, and tell me who should own them. If my company has shared context folders, open agent-instructions.txt in my department's folder, or ask me to attach it. Tell me exactly where to paste it in this AI tool. If there's no such file, tell me to ask IT or my department's context owner for it, and carry on without it. Give the first skill to try and the words to start it.
 
 ## Outputs
 - What was read, and the patterns found, if anything was read.
@@ -72,7 +72,7 @@ Worked example (invented, labeled): `references/example.md`.
 ## Company files
 
 Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
-Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, a company policy or an approval step; if it conflicts, say so and ask.
 If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
 Name the file behind any rule, SOP or template you use.
 Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.

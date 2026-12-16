@@ -483,7 +483,7 @@ Copy editing isn't just for new content. Existing pages decay over time — outd
 ## Company files
 
 Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
-Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, a company policy or an approval step; if it conflicts, say so and ask.
 If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
 Name the file behind any rule, SOP or template you use.
 Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.

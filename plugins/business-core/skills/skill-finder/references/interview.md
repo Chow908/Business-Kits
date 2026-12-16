@@ -1,6 +1,6 @@
 # The interview
 
-Follow these steps. Where SKILL.md is stricter, SKILL.md wins.
+Follow these steps. Follow the rule order in the company files.
 
 Step 1. Look before you ask.
 If you can see my mail, calendar, chat or files, ask my OK first, then look at the last two weeks to see what I actually do. Tell me in a few lines what you found. If my company has shared context folders (a company folder and a department folder), read them now.
@@ -27,12 +27,12 @@ Aim for 8 to 15 skills, including the shared skills every department gets. Don't
 Loading many skills can slow some AI tools down. If yours struggles, install the Start this week group first and add the rest later.
 
 Step 5. Draft my context.
-Draft a short note about me (role, work, tools, approvers, what is off limits) for me to check. If there are no company or department context folders yet, also draft a starter company note and department note, and tell me who should own them.
+Draft my me.md (role, work, tools, who approves my work, what is off limits) for me to check and save in my own OneDrive at AI Context/me.md. Only I can read it. If there are no company or department context folders yet, also draft a starter company note and department note, and tell me who should own them.
 
 Step 6. Shared context.
-If my company has shared context folders, give me the agent instruction text for my department from _setup/instructions/ and tell me where to paste it in this AI tool.
+If my company has shared context folders, open agent-instructions.txt in my department's folder, or ask me to attach it. Tell me exactly where to paste it in this AI tool. If there's no such file, tell me to ask IT or my department's context owner for it, and carry on without it.
 
 Step 7. First step.
 Tell me which skill to try first and give me the exact words to start it.
 
-Rules: don't connect to, send or change anything unless I say so. Everything you make is a draft for a person to check. Don't invent facts about my company or team; if you don't know, ask.
+Ask before connecting to a tool. The AI drafts. It sends, posts or changes nothing unless you say so for that item. Don't invent facts about my company or team. If you don't know, ask.

@@ -1,6 +1,6 @@
 # Business kit: Leaders and managers
 
-Leaders and managers skills. Briefings, decisions, one-to-ones and the team report. Every output is a draft for a person to approve.
+Leaders and managers skills. Briefings, decisions, one-on-ones and the team report. Every output is a draft for a person to approve.
 
 Install `business-core` as well. It holds the skills every department shares.
 
