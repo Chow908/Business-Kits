@@ -1,6 +1,6 @@
 # Business Kits
 
-51 skills for everyday company work, grouped by department. Version 1.6.0. Every output is a draft for a person to approve.
+56 skills for everyday company work, grouped by department. Version 1.7.0. Every output is a draft for a person to approve.
 
 Prefer to pick from a page, or not using GitHub? Use [the website](https://businessops.chowbellgames.com/#s-dept). It has the same skills as downloads.
 
@@ -16,17 +16,17 @@ Give everyone `business-core`. Then give each department its own plugin.
 
 | Plugin | What it covers | Skills |
 |---|---|---|
-| [`business-core`](plugins/business-core) | Shared skills for every department: email, meetings, SOPs, summaries and follow-ups. | 16 |
-| [`business-leaders`](plugins/business-leaders) | Leaders and managers skills. Briefings, decisions, one-on-ones and the team report. | 2 |
-| [`business-operations`](plugins/business-operations) | Operations skills. Renewals, weekly reporting and handovers. | 2 |
-| [`business-sales`](plugins/business-sales) | Sales skills. Account research, calls, follow-ups, pipeline, forecasts and quotes. | 8 |
-| [`business-marketing`](plugins/business-marketing) | Marketing skills. Reports, newsletters, editing and reuse of content. | 4 |
-| [`business-support`](plugins/business-support) | Customer support skills. Ticket sorting, reply drafts and help articles. | 2 |
-| [`business-finance`](plugins/business-finance) | Finance and accounting skills. Invoices, reminders, variance notes and business cases. | 4 |
-| [`business-hr`](plugins/business-hr) | HR and people skills. Job descriptions, interviews, letters, policy answers and first weeks. | 4 |
-| [`business-it`](plugins/business-it) | IT skills. Access requests, helpdesk answers and licenses. | 2 |
-| [`business-legal`](plugins/business-legal) | Legal and compliance skills. Contract and NDA first passes, evidence and sign-offs. | 4 |
-| [`business-product`](plugins/business-product) | Product and projects skills. Decisions, feedback themes and the risk log. | 3 |
+| [`business-core`](plugins/business-core) | Shared skills for every department: email, meetings, SOPs, summaries and follow-ups. | 17 |
+| [`business-leaders`](plugins/business-leaders) | Leaders and managers skills. Decision briefs and one-on-one prep. Use shared Morning Brief and Status Update in team mode. | 2 |
+| [`business-operations`](plugins/business-operations) | Operations skills. Vendor renewals and offboarding handovers. | 2 |
+| [`business-sales`](plugins/business-sales) | Sales skills. Account research, call prep, objections, follow-ups, forecasts, pipeline reviews and quotes. | 8 |
+| [`business-marketing`](plugins/business-marketing) | Marketing skills. Campaign reports, newsletters, editing and content reuse. | 4 |
+| [`business-support`](plugins/business-support) | Customer support skills. Ticket routing, knowledge gaps and escalation summaries. | 3 |
+| [`business-finance`](plugins/business-finance) | Finance and accounting skills. Invoices, collections, variances, business cases, renewals and month-end close. | 6 |
+| [`business-hr`](plugins/business-hr) | HR and people skills. Job descriptions, interview questions, onboarding, HR letters and policy drafts. | 5 |
+| [`business-it`](plugins/business-it) | IT skills. Access requests, licenses, renewals and change requests. | 4 |
+| [`business-legal`](plugins/business-legal) | Legal and compliance skills. Evidence, contract checks, key terms, attestations and NDA triage. | 5 |
+| [`business-product`](plugins/business-product) | Product and projects skills. Feedback themes and project risk registers. Find Decision Log in the shared pack. | 2 |
 
 ## Set it up for your company
 
@@ -53,7 +53,7 @@ Microsoft's guides don't describe a way to import skills from GitHub. Use the Co
 ### ChatGPT (workspace admins)
 
 1. Go to **Admin > Plugins**, select **Add**, then **Import marketplace**.
-2. Enter `https://github.com/Chow908/Business-Kits`, or your own copy. Leave the path empty. To stay on one version, enter a tag such as `v1.6.0`.
+2. Enter `https://github.com/Chow908/Business-Kits`, or your own copy. Leave the path empty. To stay on one version, enter a tag such as `v1.7.0`.
 3. Select **Import marketplace**, and authorize GitHub when asked. The GitHub account must be able to read the repository.
 4. Review the results, then set who gets each plugin.
 
@@ -106,4 +106,4 @@ Each release has a version tag, and [CHANGELOG.md](CHANGELOG.md) says what chang
 
 ## License
 
-Skills and guides are under CC BY 4.0, and code and templates are under MIT. Three skills come from, or build on, other projects and keep their own licenses. See [LICENSE](LICENSE) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Skills and guides are under CC BY 4.0, and code and templates are under MIT. Four skills come from, or build on, other projects and keep their own licenses. See [LICENSE](LICENSE) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

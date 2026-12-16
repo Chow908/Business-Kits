@@ -1,8 +1,8 @@
 {
   "name": "business-support",
   "displayName": "Business kit: Customer support",
-  "version": "1.6.0",
-  "description": "Customer support skills. Ticket sorting, reply drafts and help articles.",
+  "version": "1.7.0",
+  "description": "Customer support skills. Ticket routing, knowledge gaps and escalation summaries.",
   "author": {
     "name": "Chowbell",
     "url": "https://businessops.chowbellgames.com"

@@ -1,5 +1,11 @@
 # Business kit packs: changes
 
+## 1.7.0 (Dec 16, 2026)
+
+- Added escalation summaries, month-end close, HR policy drafting, IT change requests and a contract key terms register.
+- Shared Decision Log across teams. Finance and IT also include Vendor Renewal Tracker. Count each skill once.
+- Simplified consent and learning, narrowed sources per skill and added a fictional company and pilot tracker.
+
 ## 1.6.0 (Dec 16, 2026)
 
 - Daily briefing and email triage become morning-brief. Use follow-ups for promises, meeting-notes for decisions and status-update for individual, team and operations reports.

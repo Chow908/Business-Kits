@@ -1,8 +1,8 @@
 {
   "name": "business-finance",
   "displayName": "Business kit: Finance and accounting",
-  "version": "1.6.0",
-  "description": "Finance and accounting skills. Invoices, reminders, variance notes and business cases.",
+  "version": "1.7.0",
+  "description": "Finance and accounting skills. Invoices, collections, variances, business cases, renewals and month-end close.",
   "author": {
     "name": "Chowbell",
     "url": "https://businessops.chowbellgames.com"

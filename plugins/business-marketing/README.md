@@ -1,6 +1,6 @@
 # Business kit: Marketing
 
-Marketing skills. Reports, newsletters, editing and reuse of content. Every output is a draft for a person to approve.
+Marketing skills. Campaign reports, newsletters, editing and content reuse. Every output is a draft for a person to approve.
 
 Install `business-core` as well. It holds the skills every department shares.
 

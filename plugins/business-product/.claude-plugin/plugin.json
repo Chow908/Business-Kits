@@ -1,8 +1,8 @@
 {
   "name": "business-product",
   "displayName": "Business kit: Product and projects",
-  "version": "1.6.0",
-  "description": "Product and projects skills. Decisions, feedback themes and the risk log.",
+  "version": "1.7.0",
+  "description": "Product and projects skills. Feedback themes and project risk registers. Find Decision Log in the shared pack.",
   "author": {
     "name": "Chowbell",
     "url": "https://businessops.chowbellgames.com"

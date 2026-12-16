@@ -1,0 +1,12 @@
+Week,Participant,Drafts reviewed,Corrections,Category,Owner action
+1,A,,,,
+1,B,,,,
+2,A,,,,
+2,B,,,,
+3,A,,,,
+3,B,,,,
+Week,Draft total,Correction total,Corrections per 10 drafts
+1,"=IF(COUNT(C2:C3)=2,SUM(C2:C3),"""")","=IF(COUNT(D2:D3)=2,SUM(D2:D3),"""")","=IF(OR(COUNT(B9:C9)<2,B9=0),"""",10*C9/B9)"
+2,"=IF(COUNT(C4:C5)=2,SUM(C4:C5),"""")","=IF(COUNT(D4:D5)=2,SUM(D4:D5),"""")","=IF(OR(COUNT(B10:C10)<2,B10=0),"""",10*C10/B10)"
+3,"=IF(COUNT(C6:C7)=2,SUM(C6:C7),"""")","=IF(COUNT(D6:D7)=2,SUM(D6:D7),"""")","=IF(OR(COUNT(B11:C11)<2,B11=0),"""",10*C11/B11)"
+

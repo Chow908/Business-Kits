@@ -24,7 +24,7 @@ Step 4. Recommend in three groups.
 - Start this week: the three skills that save me the most time soonest.
 - Add next: three to six more that cover the rest of my repeated work.
 - Good to have: any other skill that matches something I said.
-Aim for 8 to 15 active skills when that many fit. Choose from the shared pack and department packs based on your work. Don't leave a skill out only to keep the list short; leave it out only if it doesn't match my work. For each skill, one line on which of my tasks it helps with.
+Choose 8 to 15 skills from your department and the shared pack that fit your work. Don't leave a skill out only to keep the list short; leave it out only if it doesn't match my work. For each skill, one line on which of my tasks it helps with.
 Loading many skills can slow some AI tools down. If yours struggles, install the Start this week group first and add the rest later.
 
 Step 5. Draft my context.

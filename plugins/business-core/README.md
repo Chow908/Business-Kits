@@ -26,3 +26,4 @@ In Claude Code:
 | [`ask-the-company`](skills/ask-the-company/SKILL.md) | Answer a policy, support or helpdesk question from approved sources. Cite the file or route an unanswered question. Not for granting exceptions. |
 | [`my-ai-settings`](skills/my-ai-settings/SKILL.md) | Show, change, undo or forget learned preferences across skills and control how suggestions work. Not for editing company policy. |
 | [`skill-feedback`](skills/skill-feedback/SKILL.md) | Share an approved one-line correction without message content or prepare an owner’s monthly summary. Not for editing skills automatically. |
+| [`decision-log`](skills/decision-log/SKILL.md) | Capture a decision, or a list of them, in a dated log with owner and status. Use when decisions get lost in threads and meetings. Drafts a note, and never silently edits the log. Not for weighing options before a decision is made. |
