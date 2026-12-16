@@ -1,78 +1,57 @@
 ---
 name: shared-context
-description: "Set up and use one shared company folder (SharePoint first) so every person's AI reads the same layered context and proposes approved notes back. Use when each AI starts from zero. Not for storing secrets, personal data or client data."
+description: "Help a person use the company's shared context folders: find the right file, check it is current, and draft a note for its owner when something is missing or wrong. Use for \"what is our rule for this\", \"is this current\" or \"tell the owner this is out of date\". Not for storing secrets, personal data or client data."
 ---
 
-# Shared context
+# Company context
 
 Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
-Pattern: **read in layers, answer with sources, propose a note, approve**. Department: Shared context.
-
-The company keeps one shared knowledge folder in its own environment. Each person connects their own AI to it with their own sign-in, so the folder's permissions decide what each AI can see. The public toolkit site never stores company data: it only supplies the templates and the instructions.
+The company keeps its written context in its own SharePoint: a Company folder everyone can read, and one Department folder per team. Each person's AI is pointed at the Company folder and their own Department folder. The person's own notes stay in their OneDrive (AI Context/me.md).
 
 ## When to use
-- Several people want their AI to know the same brand, rules, roles, decisions and vocabulary, and the context should grow as people use it.
-- Someone asks "where should our team's context live?" or "can my AI and my teammate's AI share what they learn?"
-- A role-context note (see `references/example.md`) is ready and needs a home.
+The person asks which rule, SOP or template applies, whether a context file is still current, or how to get a missing or wrong fact corrected.
 
 ## When not to use
-- One person only wants a one-off answer. Use the matching skill and leave this alone.
-- The company has no approved shared location yet. Draft the setup plan and stop.
-- The request is to copy company data into this public site. Refuse and explain.
+Not for editing or uploading to the shared folders, storing secrets, personal data or client data, or setting up SharePoint (IT runs the setup script).
 
 ## Inputs
-- Where the shared folder lives (SharePoint site or folder first; otherwise another approved location) and who owns it.
-- The person's department and role, so the right layer is read.
-- The AI's connection to the folder, made by the person with their own sign-in (read-only first).
-- The setup guide `kit/guides/sharepoint-setup.md` and the templates in `kit/templates/shared-context/`.
+- The Company folder and the person's Department folder, as named in their setup.
+- The person's own notes (me.md), if present.
 
 ## Steps
-1. Confirm the location and the owner. Confirm that the AI will connect as the signed-in person, never with a shared or admin account.
-2. Work from the local synced copy where there is one. Read in this order and stop when you have enough: `_ai/AGENTS.md` at the root, `00-company/`, the person's department folder and its `_ai/README.md`, the person's own folder if one exists, then the task. The more specific layer wins a conflict. Say which layer you used.
-3. Answer with a citation for every fact: the file name, owner and updated date. Treat `stale` notes as hints and say so. If no file covers it, say so.
-4. If the work produced something worth keeping, check for a duplicate first (search by title and topic). Keep only Markdown in the tree: for a large file, write a short summary note that links to it. Then draft a proposed note using the right template in `kit/templates/shared-context/note-templates/`, with owner, updated, status and applies-to in the front-matter (plus source and review_by).
-5. Put the proposal in the department's `inbox/` folder as its own file, named `YYYY-MM-DD-topic-author.md`, only if the person says yes and the connection allows writing. If it cannot write, hand the note to the person to save.
-6. The note's owner reviews it, edits it, and marks it approved. Only approved notes count as context.
-7. Report which files you read, which note you proposed, and which approvals are pending.
+1. Read `company-context.md` and `hard-rules.md` from the Company folder, `context.md` from the Department folder, and any SOP or template the question needs.
+2. Answer from those files. Name the file behind each rule, SOP or template you use.
+3. Check each file's header. If it is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+4. If the person tells you something that is missing from the files or contradicts them, finish their task, then draft a short note for the file's owner: the change, and where it came from. Give the note to the person.
+5. If a rule is missing and the task needs it, say which one and ask. Never invent a rule.
 
-## Outputs
-- An answer with cited files and the layer used.
-- Zero or more proposed notes (front-matter filled in) waiting for an owner.
-- Never an approved note, a changed permission, or a deleted file.
+## Which wins
+`hard-rules.md`, then the rest of the company context, then the department context, then the person's own notes. The person's request wins over their own notes and over department preferences. It never overrides `hard-rules.md`, company policies or approval steps; if it conflicts, say so and ask.
 
 ## Approval
-The note's owner approves every note before it becomes shared context. The AI never changes permissions, never moves a note out of `inbox/`, and never writes outside the person's own access.
+The file's owner approves every change. The AI never edits the shared folders, never changes permissions and never writes outside the person's own access.
 
 ## Failure modes
-- The AI can see a folder the person should not: stop, say so, and tell the owner. Do not use the content.
-- The AI cannot find a department folder: ask the person to check their access. Do not look in other departments.
-- Two layers disagree: use the more specific one and note the conflict for the owner.
-- A note would hold a secret, personal data or client data: do not write it. See the never-list in `kit/guides/shared-context-setup.md`.
-- The connection is read-only: hand the proposed note to the person.
+- The folder can't be opened: say so, ask the person to paste the part they need, and mark what you couldn't check.
+- Two files disagree: say which two, follow the order above and ask the owner of the lower one to fix it.
+- A file has no header: treat it as unreviewed and say so.
 
 ## Checks
-- Every claim cites a file, an owner and a date.
-- The read order was company, department, person, task.
-- A duplicate search was done before any proposed note.
-- No note holds a password, a key, personal data or client data.
-- Nothing was written without a yes.
-
-Worked example (invented, labelled): `references/example.md`.
-
-## Learning your patterns
-- Before a run, read the person's role context (`people/<name>/README.md`) and any approved pattern notes.
-- After a run, if the person changed the draft or corrected a choice, offer at most one short pattern note for their personal folder, and a short note for whoever looks after the skills when the skill itself was wrong. Nothing is saved without a yes.
-- Approved patterns help the assistant predict the person's usual choices; it still shows every draft. Guide: `kit/guides/learning-loop.md` in this skill's folder.
+- Every rule you quote names its file.
+- Every note for an owner says what changes and where it came from.
+- Nothing was saved to the Company or Department folders.
 
 ## Don't
-- Don't connect with an admin or shared account. Use the person's own sign-in.
-- Don't read other departments' folders, or guess what is in one you cannot open.
-- Don't mark a note approved, and don't edit an approved note in place; propose a change.
-- Don't copy large files into the tree; link and summarize them.
-- Don't put passwords, keys, personal data, client data or anything under legal hold into shared context.
-- Don't send company data to the public toolkit site. It stores none.
+- Don't put passwords, keys, personal data, client data, HR cases or anything under legal hold into a note.
+- Don't read other departments' folders, or guess what is in one you can't open.
+- Don't send company data anywhere outside the company's own tools.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/<your department>/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

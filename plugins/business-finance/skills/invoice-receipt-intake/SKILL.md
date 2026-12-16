@@ -7,7 +7,7 @@ description: "Read invoices and receipts into a clean table ready for entry. Use
 
 Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
-Pattern: **read, extract, check, approve**. Department: Finance and Accounting.
+Pattern: **read, extract, check, approve**. Department: Finance and accounting.
 
 Company rules this skill reads: see `references/sop-needed.md`.
 
@@ -15,7 +15,7 @@ Company rules this skill reads: see `references/sop-needed.md`.
 Read invoices and receipts into a clean table ready for entry. Use when someone retypes paperwork into the accounting system.
 
 ## When not to use
-Not for: Pay these invoices. Not for: Do our taxes. Not for: Approve this expense.
+Not for: paying these invoices. Not for: doing our taxes. Not for: approving this expense.
 
 ## Inputs
 - Approved company rules for: Chart of accounts and coding rules; Invoice numbering, payment terms and layout; Vendor onboarding rules; Payment and posting approval limits; Tax and recognition notes. Take them from the company files, an SOP pack, or text the person pastes in and confirms is current.
@@ -32,7 +32,7 @@ Not for: Pay these invoices. Not for: Do our taxes. Not for: Approve this expens
 6. Output a table plus an exceptions list.
 
 ## Outputs
-- The draft, table, plan or pack described in the steps.
+- Read invoices and receipts into a clean table ready for entry, as a draft for the person to check.
 - A list of the company rules used, and any that were missing.
 - Never a send, payment, deletion, access change or live connection.
 
@@ -52,7 +52,7 @@ A person approves every entry and every payment. This skill never posts or pays.
 - Every required company rule is confirmed as current, or the run stopped and asked for it.
 - Every draft names the company rule it followed, where there was one.
 
-Worked example (invented, labelled): `references/example.md`.
+Worked example (invented, labeled): `references/example.md`.
 
 ## Don't
 - Don't post entries or pay anything.
@@ -63,4 +63,9 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/finance/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If a rule this skill requires is still missing, stop and say which one.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If a rule this skill requires is still missing, stop and say which one.

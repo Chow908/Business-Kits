@@ -54,7 +54,7 @@ Write the rules here:
 
 Id: `feedback`. Status: missing.
 
-What to provide: Tags you already use, and how customer quotes are anonymised.
+What to provide: Tags you already use, and how customer quotes are anonymized.
 
 Write the rules here:
 

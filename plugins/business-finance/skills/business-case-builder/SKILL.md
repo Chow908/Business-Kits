@@ -7,13 +7,13 @@ description: "Draft a business case for a spend or project: the decision, costs 
 
 Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
-Pattern: **frame, quantify, compare, recommend, hold**. Department: Finance and Accounting.
+Pattern: **frame, quantify, compare, recommend, hold**. Department: Finance and accounting.
 
 ## When to use
 Someone needs to justify a purchase, hire, tool or project to a manager or owner, and wants a one-to-three page case.
 
 ## When not to use
-Not for: Approving or buying anything. Not for: Investment, tax or legal advice. Not for: A full financial model (use `xlsx` on a copy of the company's model).
+Not for: approving or buying anything. Not for: Investment, tax or legal advice. Not for: a full financial model (use `xlsx` on a copy of the company's model).
 
 ## Inputs
 - The decision in one sentence, and who decides
@@ -44,7 +44,7 @@ The person reviews every figure and assumption; the decider approves the case ou
 - "Do nothing" is one of the options.
 - The ask is clear: who decides what, by when.
 
-Worked example (invented, labelled): `references/example.md`.
+Worked example (invented, labeled): `references/example.md`.
 
 ## Don't
 - Don't invent prices, savings or hours.
@@ -54,4 +54,9 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/finance/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

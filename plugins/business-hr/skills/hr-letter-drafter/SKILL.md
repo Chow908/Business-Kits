@@ -7,15 +7,15 @@ description: "Draft offer letters and other HR letters from approved facts and a
 
 Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
-Before drafting, read the person's style profile (`people/<name>/writing-style.md`, made by `writing-style`) if it exists, and match it. Company brand rules and this skill's rules win.
+Before drafting, read the person's style profile (in their own notes, made by `writing-style`) if it exists, and match it. Company brand rules and this skill's rules win.
 
-Pattern: **template, approved terms, draft, hold**. Department: Core office pack.
+Pattern: **template, approved terms, draft, hold**. Department: HR and people.
 
 ## When to use
 The person needs a draft offer letter or another standard HR letter (for example a confirmation, a welcome, or a routine employment letter) from approved facts and a template.
 
 ## When not to use
-Not for: Send the letter. Not for: Invent pay, a title, a start date, equity or a benefit. Not for: Legal advice, a termination decision, or a negotiation on the assistant's own authority.
+Not for: sending the letter. Not for: inventing pay, a title, a start date, equity or a benefit. Not for: legal advice, a termination decision, or a negotiation on the assistant's own authority.
 
 ## Inputs
 - The letter type and the recipient's role (not unnecessary personal data)
@@ -46,7 +46,7 @@ The person, and any reviewer they name, approves the letter before it is sent. T
 - Review flags are listed.
 - Nothing was sent.
 
-Worked example (invented, labelled): `references/example.md`.
+Worked example (invented, labeled): `references/example.md`.
 
 ## Don't
 - Don't send the letter or write it into an HR system without a yes.
@@ -56,4 +56,9 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/hr/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If a rule this skill requires is still missing, stop and say which one.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If a rule this skill requires is still missing, stop and say which one.

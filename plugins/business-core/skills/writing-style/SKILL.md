@@ -7,13 +7,13 @@ description: "Learn how a person writes from a few samples they choose to share,
 
 Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
-Pattern: **ask, sample, profile, hold**. Department: Shared context.
+Pattern: **ask, sample, profile, hold**. Department: Shared by every department.
 
 ## When to use
 The person wants drafts that sound like them, or a writing skill keeps getting their tone, length or sign-off wrong.
 
 ## When not to use
-Not for: Reading a whole mailbox to guess a style. Not for: Writing as someone else without their OK. Not for: Company brand voice (that lives in `00-company/brand.md`).
+Not for: reading a whole mailbox to guess a style. Not for: writing as someone else without their OK. Not for: company brand voice (that lives in the Company folder, brand).
 
 ## Inputs
 - The person's OK to learn their style, in this conversation
@@ -24,7 +24,7 @@ Not for: Reading a whole mailbox to guess a style. Not for: Writing as someone e
 1. Ask for the OK and for the samples. Say what will be kept: a short profile of patterns, not copies of the messages.
 2. Remove names, client details and figures from anything quoted. Keep at most three short example phrases.
 3. Draft the profile in the template's fields: tone, typical length, greetings and sign-offs, words and phrases they use and avoid, formatting (bullets, bold, paragraphs), how they say no or ask for something, and a short do/don't list. Keep it under 40 lines.
-4. Show the draft profile. On a yes, propose it as an inbox note with destination `people/<name>/writing-style.md`; the folder's owner files it. Nothing is saved without the yes.
+4. Show the draft profile. On a yes, offer to save it to their own notes (me.md). The person saves it. Nothing is saved without the yes.
 5. Updates: when the person edits a draft from any writing skill, offer one short change to the profile (for example "signs off 'Thanks, D' to colleagues"). Bigger changes to a skill go to whoever looks after the skills. Bump `updated:` on each approved change.
 6. The writing skills (`email-writer`, `doc-and-proposal-writer`, `copy-editing`, `newsletter-drafter` and others) read the profile before drafting. Company brand rules and each skill's rules win over the profile.
 
@@ -41,10 +41,10 @@ The person approves the profile and every update. They can ask to see, change or
 
 ## Checks
 - The profile is short, in the template's fields, and has no client data or long quotes.
-- It lives only in the person's own folder (`people/<name>/`), visible to them and whoever they choose.
+- It lives only in the person's own notes, visible to them and whoever they choose.
 - Company rules still win.
 
-Worked example (invented, labelled): `references/example.md`.
+Worked example (invented, labeled): `references/example.md`.
 
 ## Don't
 - Don't read mail or documents the person did not offer for this.
@@ -54,4 +54,9 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/<your department>/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

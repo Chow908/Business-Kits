@@ -1,6 +1,6 @@
-# Example (invented, labelled)
+# Example (invented, labeled)
 
-This run is invented and labelled. It is not a real company, and the names are not real people.
+This run is invented and labeled. It is not a real company, and the names are not real people.
 
 **Scene.** The operations lead asks for a March variance note versus plan, with a 10 percent threshold (invented figures).
 

@@ -7,22 +7,16 @@ description: "Draft a business document or proposal from a brief, a template if 
 
 Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
-Before drafting, read the person's style profile (`people/<name>/writing-style.md`, made by `writing-style`) if it exists, and match it. Company brand rules and this skill's rules win.
+Before drafting, read the person's style profile (in their own notes, made by `writing-style`) if it exists, and match it. Company brand rules and this skill's rules win.
 
-This skill also covers reports. These rules apply to that work:
 
-- Don't invent a figure, a trend or a cause.
-- Don't send the report without a yes.
-- Don't replace a team's usual weekly status skill when that is what they asked for.
-- Don't overwrite last month's file without a yes.
-
-Pattern: **brief, template, draft, hold**. Department: Core office pack.
+Pattern: **brief, template, draft, hold**. Department: Shared by every department.
 
 ## When to use
 The person needs a first draft of a memo, letter, brief or general proposal, from facts they supply and a template if one exists.
 
 ## When not to use
-Not for: Send or publish the document. Not for: Invent a price, a term or a case study. Not for: A sales quote from a price list (use `quote-proposal-drafter`). Not for: A press release.
+Not for: sending or publish the document. Not for: inventing a price, a term or a case study. Not for: a sales quote from a price list (use `quote-proposal-drafter`). Not for: a press release.
 
 ## Inputs
 - The kind of document and who it is for
@@ -55,12 +49,12 @@ The person approves the draft before it is sent, shared, or saved over an existi
 - No price, term, result or client was invented.
 - Nothing was sent.
 
-Worked example (invented, labelled): `references/example.md`.
+Worked example (invented, labeled): `references/example.md`.
 
 ## Learning your patterns
-- Before a run, read the person's role context (`people/<name>/README.md`) and any approved pattern notes.
-- After a run, if the person changed the draft or corrected a choice, offer at most one short pattern note for their personal folder, and a short note for whoever looks after the skills when the skill itself was wrong. Nothing is saved without a yes.
-- Approved patterns help the assistant predict the person's usual choices; it still shows every draft. Guide: `kit/guides/learning-loop.md` in this skill's folder.
+- If the person changed the draft or corrected a choice, draft one short note for them. If a company or department file was wrong, draft the note for that file's owner instead.
+- Never save to the Company or Department folders. The person decides what happens to the note.
+- The person still checks every draft.
 
 ## Don't
 - Don't send, publish or overwrite a live file without a yes.
@@ -70,4 +64,9 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/<your department>/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

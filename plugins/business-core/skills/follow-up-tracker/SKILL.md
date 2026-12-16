@@ -7,13 +7,13 @@ description: "Keep one running list of promises and waiting items from mail, mee
 
 Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
-Pattern: **collect, date, draft, hold**. Department: Core office pack.
+Pattern: **collect, date, draft, hold**. Department: Shared by every department.
 
 ## When to use
 The person needs a list of what they owe and what they are waiting on, with draft follow-ups for anything due or overdue.
 
 ## When not to use
-Not for: Send the follow-ups. Not for: A single new follow-up email with no list (use `email-writer`). Not for: Sales-lead follow-up in a CRM (use `lead-followup-drafter`).
+Not for: sending the follow-ups. Not for: a single new follow-up email with no list (use `email-writer`). Not for: Sales-lead follow-up in a CRM (use `lead-followup-drafter`).
 
 ## Inputs
 - Mail, meeting notes, or a task list the person has agreed to share (read-only or a paste)
@@ -44,12 +44,12 @@ The person approves each follow-up before it is sent or scheduled. The assistant
 - Drafts are held, not sent.
 - No date was invented.
 
-Worked example (invented, labelled): `references/example.md`.
+Worked example (invented, labeled): `references/example.md`.
 
 ## Learning your patterns
-- Before a run, read the person's role context (`people/<name>/README.md`) and any approved pattern notes.
-- After a run, if the person changed the draft or corrected a choice, offer at most one short pattern note for their personal folder, and a short note for whoever looks after the skills when the skill itself was wrong. Nothing is saved without a yes.
-- Approved patterns help the assistant predict the person's usual choices; it still shows every draft. Guide: `kit/guides/learning-loop.md` in this skill's folder.
+- If the person changed the draft or corrected a choice, draft one short note for them. If a company or department file was wrong, draft the note for that file's owner instead.
+- Never save to the Company or Department folders. The person decides what happens to the note.
+- The person still checks every draft.
 
 ## Don't
 - Don't send a follow-up.
@@ -58,4 +58,9 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/<your department>/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

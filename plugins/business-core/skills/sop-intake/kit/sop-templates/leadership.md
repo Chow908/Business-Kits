@@ -25,7 +25,7 @@ Status meanings: **missing** (not provided), **received** (file arrived, not yet
 
 Id: `triage`. Status: missing.
 
-What to provide: How messages are labelled, what is urgent, and target response times.
+What to provide: How messages are labeled, what is urgent, and target response times.
 
 Write the rules here:
 

@@ -7,13 +7,6 @@ description: "Compile the weekly operations status across projects or department
 
 Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes.
 
-This skill also covers leadership briefs. These rules apply to that work:
-
-- Don't smooth bad news.
-- Don't add numbers not in the exports.
-- Don't distribute the brief.
-- Don't invent SOP rules that were not provided and approved.
-- Don't call a draft final while it still has a `[NEEDS: ...]` gap.
 
 Pattern: **collect, merge, summarize, approve**. Department: Operations.
 
@@ -23,7 +16,7 @@ Company rules this skill reads: see `references/sop-needed.md`.
 Compile the weekly status report from sources people already write. Use when someone chases updates every Friday.
 
 ## When not to use
-Not for: Chase people for updates. Not for: Rate the team's performance. Not for: Email the report to the client.
+Not for: Chase people for updates. Not for: Rate the team's performance. Not for: emailing the report to the client.
 
 ## Inputs
 - Company rules for: Status report format; Outage and delay escalation. Take them from the company files, an SOP pack, or text the person pastes in. If any are missing, carry on and mark the gap.
@@ -40,7 +33,7 @@ Not for: Chase people for updates. Not for: Rate the team's performance. Not for
 6. List anything with no update so the owner can be asked.
 
 ## Outputs
-- The draft, table, plan or pack described in the steps.
+- Compile the weekly operations status across projects or departments from sources people already write, as a draft for the person to check.
 - A list of the company rules used, and any that were missing.
 - Never a send, payment, deletion, access change or live connection.
 
@@ -60,7 +53,7 @@ The report owner approves the report before it is shared.
 - Every missing company rule is marked `[NEEDS: ...]` and listed at the top.
 - Every draft names the company rule it followed, where there was one.
 
-Worked example (invented, labelled): `references/example.md`.
+Worked example (invented, labeled): `references/example.md`.
 
 ## Don't
 - Don't invent progress; say 'no update'.
@@ -71,4 +64,9 @@ Worked example (invented, labelled): `references/example.md`.
 
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/operations/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

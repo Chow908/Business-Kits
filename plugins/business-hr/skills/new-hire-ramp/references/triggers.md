@@ -8,6 +8,6 @@ Re-check after every edit to the description.
 - Get this starter caught up faster without dumping a folder on them.
 
 ## Should not trigger
-- Create their email and catalogue access.
+- Create their email and catalog access.
 - Tell me how long until they are fully productive as a guarantee.
 - Send the welcome email to them.

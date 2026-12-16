@@ -1,6 +1,6 @@
-# Example (invented, labelled)
+# Example (invented, labeled)
 
-This run is invented and labelled. It is not a real company, and the names are not real people.
+This run is invented and labeled. It is not a real company, and the names are not real people.
 
 **Scene.** A hiring manager asks for a JD for a part-time workshop coordinator (invented), with must-haves they listed and no approved pay range.
 

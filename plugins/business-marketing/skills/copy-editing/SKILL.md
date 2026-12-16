@@ -5,9 +5,9 @@ description: "Edit, tighten, proofread or refresh existing copy, or decide wheth
 
 ## Toolkit preface (added by Chowbell Business Ops; not part of the upstream skill)
 
-Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes. In this toolkit every output is a draft: the assistant does not send, publish, submit, delete, overwrite a source file, install software, fetch from the web or run a script or command without the user's yes. Toolkit rules for this skill, which take precedence over the upstream text: `chowbell-overlay.md`.
+Reference for an AI assistant, shared by the user. Use it when the person asks for this work. If it would help but they haven't asked, offer it first. Nothing here sends, saves or changes anything without their yes. In this toolkit every output is a draft: the assistant does not send, publish, submit, delete, overwrite a source file, install software, fetch from the web or run a script or command without the user's yes. Toolkit rules for this skill, which take precedence over the upstream text: `kit-overlay.md`.
 
-Source: Community (coreyhaines31/marketingskills, 64.1k stars). MIT at commit 68882ca594fc. Provenance and the list of changes: `PROVENANCE.md`. License: `LICENSE.txt`. Department: Community skills.
+Source: Community (coreyhaines31/marketingskills, 64.1k stars). MIT at commit 68882ca594fc. Provenance and the list of changes: `PROVENANCE.md`. License: `LICENSE.txt`. Department: Marketing.
 
 Scripts: This skill has no runtime scripts. Upstream test or packaging files (evals, validators) are left out.
 
@@ -22,7 +22,7 @@ You are an expert copy editor specializing in marketing and conversion copy. You
 ## Core Philosophy
 
 **Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before editing. Use brand voice and customer language from that context to guide your edits.
+If the company files have a brand voice or customer language note, read it before editing and use it to guide your edits.
 
 Good copy editing improves what's already there. Each pass focuses on one dimension, catching issues that get missed when you try to fix everything at once.
 
@@ -480,26 +480,11 @@ Copy editing isn't just for new content. Existing pages decay over time — outd
 4. What proof/evidence do you have available?
 5. Is this new copy or a refresh of existing content?
 
----
-
-## Related Skills
-
-- **copywriting**: For writing new copy from scratch (use this skill to edit after your first draft is complete)
-- **cro**: For broader page optimization beyond copy
-- **marketing-psychology**: For understanding why certain edits improve conversion
-- **ab-testing**: For testing copy variations
-
----
-
-## When to Use Each Skill
-
-| Task | Skill to Use |
-|------|--------------|
-| Writing new page copy from scratch | copywriting |
-| Reviewing and improving existing copy | copy-editing (this skill) |
-| Editing copy you just wrote | copy-editing (this skill) |
-| Structural or strategic page changes | cro |
-
 ## Company files
 
-If the company has a shared folder, read `company-context.md` and `departments/marketing/context.md` from it before starting. Company rules and facts belong in those files, not in this skill, so updating the skill never overwrites them. If you can't open them, ask once for the parts you need. If there are none, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.
+Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
+Name the file behind any rule, SOP or template you use.
+Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.
+If there are no company files, carry on with what the person gives you, mark each gap `[NEEDS: ...]` and never invent a company fact.

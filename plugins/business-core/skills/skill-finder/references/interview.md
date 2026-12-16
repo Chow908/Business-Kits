@@ -3,7 +3,7 @@
 Follow these steps. Where SKILL.md is stricter, SKILL.md wins.
 
 Step 1. Look before you ask.
-If you can see my mail, calendar, chat or files, ask my OK first, then look at the last few weeks to see what I actually do. Tell me in a few lines what you found. If my company has shared context folders (a company folder and a department folder), read them now.
+If you can see my mail, calendar, chat or files, ask my OK first, then look at the last two weeks to see what I actually do. Tell me in a few lines what you found. If my company has shared context folders (a company folder and a department folder), read them now.
 
 Step 2. Interview me.
 Ask one question at a time and wait for my answer. Under each question, give two or three likely answers based on what you already know, plus Something else. Ask a follow-up when an answer is vague or names a task without saying how often it happens. Skip any question you can already answer, and tell me what you assumed.
@@ -23,13 +23,16 @@ Step 4. Recommend in three groups.
 - Start this week: the three skills that save me the most time soonest.
 - Add next: three to six more that cover the rest of my repeated work.
 - Good to have: any other skill that matches something I said.
-Most people end up with 8 to 15 skills, including the shared skills every department gets. Don't leave a skill out only to keep the list short; leave it out only if it doesn't match my work. For each skill, one line on which of my tasks it helps with.
+Aim for 8 to 15 skills, including the shared skills every department gets. Don't leave a skill out only to keep the list short; leave it out only if it doesn't match my work. For each skill, one line on which of my tasks it helps with.
 Loading many skills can slow some AI tools down. If yours struggles, install the Start this week group first and add the rest later.
 
 Step 5. Draft my context.
 Draft a short note about me (role, work, tools, approvers, what is off limits) for me to check. If there are no company or department context folders yet, also draft a starter company note and department note, and tell me who should own them.
 
-Step 6. First step.
+Step 6. Shared context.
+If my company has shared context folders, give me the agent instruction text for my department from _setup/instructions/ and tell me where to paste it in this AI tool.
+
+Step 7. First step.
 Tell me which skill to try first and give me the exact words to start it.
 
 Rules: don't connect to, send or change anything unless I say so. Everything you make is a draft for a person to check. Don't invent facts about my company or team; if you don't know, ask.

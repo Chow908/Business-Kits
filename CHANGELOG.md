@@ -1,5 +1,13 @@
 # Chowbell Business kit packs: changes
 
+## 1.5.0 (Dec 2026)
+
+- Changed: every skill now ends with the same Company files block: read the Company and Department folders, the rule order, the freshness check, name the file behind a rule, and never edit the shared folders.
+- Changed: the person's request no longer overrides company policies or approval steps. It wins only over their own notes and department preferences.
+- Changed: no skill writes into the shared folders any more. The "Learning your patterns" block, writing-style, decision-log, sop-intake and offboarding-handover now draft a note for the person or the file's owner.
+- Changed: the shared-context skill is rewritten for the SharePoint model. verification-before-completion checks a draft against its sources. triage-nda stops without a playbook and never says no review is needed. call-prep and copy-editing lose their Claude-only parts.
+- Changed: the interview adds a step that hands over the department's agent instruction text, and looks back two weeks.
+- Changed: leaders skills ask before reading mail, and have Inputs, Outputs and Checks. Department names, Outputs lines, Not for lines and spelling were made consistent.
 ## 1.4.0 (Dec 2026)
 
 - Changed: one interview everywhere. The home page prompt, the department packs page, "Build your own kit", the skills list (start.txt) and the skill-finder skill now use the same eight questions. It looks before it asks (with your OK), asks one question at a time, maps every repeated task to a skill, and recommends in three groups: Start this week, Add next and Good to have. Most people end up with 8 to 15 skills. The cap of three to five and the warning past eight are gone.
