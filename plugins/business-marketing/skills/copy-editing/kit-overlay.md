@@ -24,7 +24,7 @@ Primary for proofreading and tightening copy. It also covers proofreading and br
 
 ## Your writing style
 
-Before drafting, read the person's style profile at their own notes (me.md) (made by the `writing-style` skill) if it exists, and match its tone, length, greetings, sign-offs and formatting. Company brand rules and this skill's rules win over the profile. If the person edits the draft, offer one short update to the profile through `writing-style`; nothing is saved without a yes.
+Before drafting, read the person's style profile at their own notes (me.md) (made by the `How I write in me.md` skill) if it exists, and match its tone, length, greetings, sign-offs and formatting. Company brand rules and this skill's rules win over the profile. If the person edits the draft, offer one short update to the profile through `How I write in me.md`; nothing is saved without a yes.
 
 ## Read order
 

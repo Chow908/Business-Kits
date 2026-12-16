@@ -107,7 +107,7 @@ Write the rules here:
 
 - `license-asset-reconciler` reads: Approved software list; Asset tagging and inventory rules; Access request and role matrix.
 
-- `helpdesk-howto-deflector` reads: How-to article format; Password, MFA and device rules; Approved software list.
+- `ask-the-company` reads: How-to article format; Password, MFA and device rules; Approved software list.
 
 
 After filling this in, run `sop-intake` so the status table can be marked received, then have the owner mark approved.

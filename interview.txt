@@ -4,7 +4,7 @@ I want to set up the Business kit for my work. First read the skills list, start
 Use the GitHub copy; if it doesn't open, use the website copy. Tell me which copy and version you used. If I attached the file, use my copy when the links don't open. If you have no copy at all, say so in one line, ask me to attach it, and start the interview anyway.
 
 Step 1. Look before you ask.
-If you can see my mail, calendar, chat or files, ask my OK first, then look at the last two weeks to see what I actually do. Tell me in a few lines what you found. If my company has shared context folders (a company folder and a department folder), read them now.
+Use the access I granted for this skill. If needed, ask once before reading mail, calendar, chat or files. Review the last two weeks within that scope or use what I paste. Tell me in a few lines what you found. If my company has shared context folders (a company folder and a department folder), read only the approved files I have authorized.
 
 Step 2. Interview me.
 Ask one question at a time and wait for my answer. Under each question, give two or three likely answers based on what you already know, plus Something else. Ask a follow-up when an answer is vague or names a task without saying how often it happens. Skip any question you can already answer, and tell me what you assumed.
@@ -24,7 +24,7 @@ Step 4. Recommend in three groups.
 - Start this week: the three skills that save me the most time soonest.
 - Add next: three to six more that cover the rest of my repeated work.
 - Good to have: any other skill that matches something I said.
-Aim for 8 to 15 skills, including the shared skills every department gets. Don't leave a skill out only to keep the list short; leave it out only if it doesn't match my work. For each skill, one line on which of my tasks it helps with.
+Aim for 8 to 15 active skills when that many fit. Choose from the shared pack and department packs based on your work. Don't leave a skill out only to keep the list short; leave it out only if it doesn't match my work. For each skill, one line on which of my tasks it helps with.
 Loading many skills can slow some AI tools down. If yours struggles, install the Start this week group first and add the rest later.
 
 Step 5. Draft my context.
@@ -36,4 +36,4 @@ If my company has shared context folders, open agent-instructions.txt in my depa
 Step 7. First step.
 Tell me which skill to try first and give me the exact words to start it.
 
-Ask before connecting to a tool. The AI drafts. It sends, posts or changes nothing unless you say so for that item. Don't invent facts about my company or team. If you don't know, ask.
+Ask before a new connection or wider access. The AI drafts. It sends, posts or changes nothing unless you say so for that item. Don't invent facts about my company or team. If you don't know, ask.

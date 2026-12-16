@@ -96,7 +96,7 @@ Write the rules here:
 
 - `vendor-renewal-tracker` reads: Vendor contract and renewal rules; Change control for live processes.
 
-- `weekly-status-rollup` reads: Status report format; Outage and delay escalation.
+- `status-update` reads: Status report format; Outage and delay escalation.
 
 
 After filling this in, run `sop-intake` so the status table can be marked received, then have the owner mark approved.
