@@ -44,13 +44,13 @@ The file's owner approves every change. The AI never edits the shared folders, n
 
 ## Don't
 - Don't put passwords, keys, personal data, client data, HR cases or anything under legal hold into a note.
-- Don't read other departments' folders, or guess what is in one you can't open.
+- Read only the files needed for this task. Leaders may use another department's files only with explicit access and a work reason. Never guess what is in a restricted file.
 - Don't send company data anywhere outside the company's own tools.
 
 ## Company files
 
 Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
-Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, a company policy or an approval step; if it conflicts, say so and ask.
 If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
 Name the file behind any rule, SOP or template you use.
 Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.

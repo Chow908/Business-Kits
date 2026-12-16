@@ -1,6 +1,6 @@
 # Every skill in the kit
 
-Generated with the packs, version 1.5.0. Use the exact names. A skill marked "stops" asks for that company rule before it drafts.
+Generated with the packs, version 1.5.1. Use the exact names. A skill marked "stops" asks for that company rule before it drafts.
 
 ## Shared skills, in every pack
 
@@ -13,9 +13,9 @@ Add it: https://businessops.chowbellgames.com/#s-dept
 - `follow-up-tracker`: Keep one running list of promises and waiting items from mail, meetings and tasks, with owners and dates. Use for "what did we promise", "update the follow-up list" or when owed work slips.
 - `shared-context`: Help a person use the company's shared context folders: find the right file, check it is current, and draft a note for its owner when something is missing or wrong. Use for "what is our rule for this", "is this current" or "tell the owner this is out of date".
 - `writing-style`: Learn how a person writes from a few samples they choose to share, and keep a short style profile that the writing skills read. Asks first; saves only with a yes.
-- `email-writer`: Draft an email in the person's tone, using brand and role context: a reply, follow-up, decline or ask. Drafts only, and never sends.
+- `email-writer`: Draft an email in the person's tone, using brand and role context: a reply, follow-up, decline or ask. Each send requires explicit approval.
 - `doc-summarizer`: Summarize a document into key points, decisions and asks, and when to open the original. Use when a long file must be caught up on. Does not copy the file into the shared folders.
-- `doc-and-proposal-writer`: Draft a business document or proposal from a brief, a template if one exists, and approved facts. Use when a letter, memo or proposal needs a first draft. Never sends.
+- `doc-and-proposal-writer`: Draft a business document or proposal from a brief, a template if one exists, and approved facts. Use when a letter, memo or proposal needs a first draft. Each send requires explicit approval.
 - `task-and-project-tracker`: Track open tasks and a small project: owners, dates, status, blockers, and a draft update. Use when work lives in notes and chat instead of a current list. Drafts only.
 - `research-brief`: Draft a research brief or a competitive comparison from sources the person names or approves. Use when a question needs a cited short brief, not a guess. Does not invent facts.
 - `verification-before-completion`: Check a draft against its source before anyone calls it done. Use before a report, summary, reply or figure is sent, filed or shared.
@@ -36,7 +36,7 @@ Add it: https://businessops.chowbellgames.com/#s-dept/leaders
 
 Add it: https://businessops.chowbellgames.com/#s-dept/operations
 
-- `offboarding-handover`: When someone leaves, collect their work, decisions and context into a handover pack and the shared knowledge base so the company keeps it. Use whenever a departure would take context with them. (stops and hands over to a person)
+- `offboarding-handover`: When someone leaves, collect their work, decisions and context into a handover pack and the shared knowledge base so the company keeps it. Use whenever a departure would take context with them. (stops if a company rule is missing)
 - `vendor-renewal-tracker`: Track contract and subscription renewals and prepare a review before each deadline. Use when renewals auto-renew unnoticed.
 - `weekly-status-rollup`: Compile the weekly operations status across projects or departments from sources people already write. Use when someone chases updates every Friday.
 
@@ -60,7 +60,7 @@ Add it: https://businessops.chowbellgames.com/#s-dept/marketing
 - `campaign-report-builder`: Build the weekly or monthly marketing report from exported numbers, with plain-language notes. Use when reporting means copying numbers between tools.
 - `content-repurposer`: Turn one approved piece of content into drafts for each channel. Use when one article or call becomes hours of rewriting for posts, emails and summaries.
 - `copy-editing`: Edit, tighten, proofread or refresh existing copy, or decide whether to keep, cut or change a line. Use when a draft already exists and needs to be better without a rewrite.
-- `newsletter-drafter`: Draft a newsletter from approved stories, links and brand notes. Use when a recurring email update is assembled by hand. Never sends.
+- `newsletter-drafter`: Draft a newsletter from approved stories, links and brand notes. Use when a recurring email update is assembled by hand. Each send requires explicit approval.
 
 ## Customer support pack
 
@@ -83,7 +83,7 @@ Add it: https://businessops.chowbellgames.com/#s-dept/finance
 
 Add it: https://businessops.chowbellgames.com/#s-dept/hr
 
-- `hr-letter-drafter`: Draft offer letters and other HR letters from approved facts and a template. Use when a standard letter is written by hand. Never sends, and never invents pay or terms. (stops if a company rule is missing)
+- `hr-letter-drafter`: Draft offer letters and other HR letters from approved facts and a template. Use when a standard letter is written by hand. Never invents pay or terms. (stops if a company rule is missing)
 - `interview-question-writer`: Draft job-related interview questions and a simple score guide from the job description. Use when a hiring manager needs a first question set. Avoids unlawful questions.
 - `job-description-writer`: Draft a job description from the role, must-haves and pay range the person supplies. Use when a new or updated posting is written from scratch. Does not post the job.
 - `new-hire-ramp`: Build a guided first week from approved SOPs, decision logs and role context so a new hire reaches useful work faster. Use when starting takes too long to get caught up.
@@ -104,7 +104,7 @@ Add it: https://businessops.chowbellgames.com/#s-dept/legal
 - `compliance-evidence-collector`: Gather and organize the evidence an audit or customer security review asks for. Use when audits trigger a scramble through folders and inboxes. (stops if a company rule is missing)
 - `contract-review-checklist`: First-pass review of a contract against your checklist, a short summary that is not legal advice, and flags for a lawyer. Use when every contract starts with the same manual read. (stops if a company rule is missing)
 - `policy-attestation-tracker`: Track who has read and signed required policies and draft reminders for the rest. Use when chasing sign-offs and training is manual. (stops if a company rule is missing)
-- `triage-nda`: Sort an incoming NDA into green (standard approval), yellow (counsel review) or red (full legal review), with the reasons. Use when a new NDA arrives and someone needs to know who must look at it. (stops and hands over to a person)
+- `triage-nda`: Sort an incoming NDA into green (likely standard), yellow (counsel review) or red (full legal review), with the reasons. Use when a new NDA arrives and someone needs to know who must look at it. (stops if a company rule is missing)
 
 ## Product and projects pack
 

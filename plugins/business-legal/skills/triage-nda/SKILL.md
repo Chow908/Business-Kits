@@ -1,6 +1,6 @@
 ---
 name: triage-nda
-description: "Sort an incoming NDA into green (standard approval), yellow (counsel review) or red (full legal review), with the reasons. Use when a new NDA arrives and someone needs to know who must look at it. Not legal advice, and not for other kinds of contract."
+description: "Sort an incoming NDA into green (likely standard), yellow (counsel review) or red (full legal review), with the reasons. Use when a new NDA arrives and someone needs to know who must look at it. Not legal advice, and not for other kinds of contract."
 ---
 
 ## Toolkit preface (added by Chowbell Business Ops; not part of the upstream skill)
@@ -17,7 +17,7 @@ The upstream skill text follows. `PROVENANCE.md` lists any changes.
 
 # NDA pre-screening
 
-Rapidly triage incoming NDAs against standard screening criteria. Classify the NDA for routing: standard approval, counsel review, or full legal review.
+Rapidly triage incoming NDAs against the approved company playbook. Classify the NDA for routing: likely standard, counsel review, or full legal review.
 
 **Important**: You assist with legal workflows but do not provide legal advice. All analysis should be reviewed by qualified legal professionals before being relied upon.
 
@@ -129,7 +129,7 @@ Based on the screening results, assign a classification:
 - Definition of confidential information is reasonably scoped
 
 **Routing**: Likely standard. Route to the person with signing authority.
-- **Action**: Proceed to signature with standard delegation of authority
+- **Action**: Route to the person with signing authority under your NDA rule. Nothing is signed here.
 
 #### YELLOW -- Counsel Review Needed
 
@@ -178,7 +178,7 @@ Output a structured report:
 **Type**: [Mutual / Unilateral (disclosing) / Unilateral (receiving)]
 **Term**: [duration]
 **Governing Law**: [jurisdiction]
-**Review Basis**: [Playbook / Default Standards]
+**Review Basis**: [Approved NDA playbook name and version]
 
 ## Screening Results
 
@@ -256,7 +256,7 @@ For YELLOW and RED classifications:
 ## Company files
 
 Company files: read company-context.md and hard-rules.md from the Company folder, and context.md from your Department folder. Read the person's own notes (OneDrive/AI Context/me.md) if present.
-Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, company policies or approval steps; if it conflicts, say so and ask.
+Which wins: hard-rules.md, then company context, then department context, then the person's notes. The person's request wins over their own notes and over department preferences. It never overrides hard-rules.md, a company policy or an approval step; if it conflicts, say so and ask.
 If a file is past its Last reviewed date plus its Review every period, say so in one line, naming the file and its owner, and carry on.
 Name the file behind any rule, SOP or template you use.
 Never edit or upload to the Company or Department folders. Draft a note for the file's owner instead.

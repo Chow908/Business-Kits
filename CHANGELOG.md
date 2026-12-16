@@ -1,4 +1,9 @@
-# Chowbell Business kit packs: changes
+# Business kit packs: changes
+
+## 1.5.1 (Dec 2026)
+
+- Aligned policy precedence, approval and interview instructions across all packs.
+- Clarified personal notes, department setup, NDA routing and candidate summaries.
 
 ## 1.5.0 (Dec 2026)
 
@@ -10,7 +15,7 @@
 - Changed: leaders skills ask before reading mail, and have Inputs, Outputs and Checks. Department names, Outputs lines, Not for lines and spelling were made consistent.
 ## 1.4.0 (Dec 2026)
 
-- Changed: one interview everywhere. The home page prompt, the department packs page, "Build your own kit", the skills list (start.txt) and the skill-finder skill now use the same eight questions. It looks before it asks (with your OK), asks one question at a time, maps every repeated task to a skill, and recommends in three groups: Start this week, Add next and Good to have. Most people end up with 8 to 15 skills. The cap of three to five and the warning past eight are gone.
+- Changed: one interview everywhere. The home page prompt, the department packs page, "Build your own kit", the skills list (start.txt) and the skill-finder skill now use the same eight questions. It looks before it asks (with your OK), asks one question at a time, maps every repeated task to a skill, and recommends in three groups: Start this week, Add next and Good to have. Aim for 8 to 15 skills. The cap of three to five and the warning past eight are gone.
 - Changed: skill-finder now follows that interview, one question at a time. It still asks before it reads anything, reads only two weeks, and opens at most ten messages.
 - Added: `interview.txt` next to `start.txt`, on GitHub and the website.
 - Added: the shared context rule order and the agent instruction text in `start.txt`.
