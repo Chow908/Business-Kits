@@ -1,6 +1,6 @@
 # Business kit: Sales
 
-Sales skills. Account research, calls, follow-ups, pipeline, forecasts and quotes. Every output is a draft for a person to approve.
+Sales skills. Account research, call prep, objections, follow-ups, forecasts, pipeline reviews and quotes. Every output is a draft for a person to approve.
 
 Install `business-core` as well. It holds the skills every department shares.
 

@@ -1,6 +1,6 @@
 # Every skill in the kit
 
-Generated with the packs, version 1.6.0. Use the exact names. A skill marked "stops" asks for that company rule before it drafts.
+Generated with the packs, version 1.7.0. Use the exact names. A skill marked "stops" asks for that company rule before it drafts.
 
 ## Shared skills, in every pack
 
@@ -21,6 +21,7 @@ Add it: https://businessops.chowbellgames.com/#s-dept
 - `ask-the-company`: Answer a policy, support or helpdesk question from approved sources. Cite the file or route an unanswered question.
 - `my-ai-settings`: Show, change, undo or forget learned preferences across skills and control how suggestions work.
 - `skill-feedback`: Share an approved one-line correction without message content or prepare an owner’s monthly summary.
+- `decision-log`: Capture a decision, or a list of them, in a dated log with owner and status. Use when decisions get lost in threads and meetings. Drafts a note, and never silently edits the log.
 
 ## Leaders and managers pack
 
@@ -64,6 +65,7 @@ Add it: https://businessops.chowbellgames.com/#s-dept/support
 
 - `knowledge-gap-finder`: Find questions customers keep asking that your help center does not answer, and draft the missing articles. Use when the same question returns weekly.
 - `support-ticket-router`: Sort incoming tickets by type, urgency and owner and propose routing. Use when tickets wait because someone must read each one first.
+- `escalation-summary`: Turn a ticket thread into a one-page handoff for tier 2 or an approved vendor.
 
 ## Finance and accounting pack
 
@@ -73,6 +75,8 @@ Add it: https://businessops.chowbellgames.com/#s-dept/finance
 - `business-case-builder`: Draft a business case for a spend or project: the decision, costs and benefits, options, ROI and payback, risks, and a recommendation. Figures come from the person.
 - `collections-reminder-drafter`: Draft polite payment reminders for overdue invoices by age. Use when chasing late payers is irregular and awkward. (stops if a company rule is missing)
 - `invoice-receipt-intake`: Read invoices and receipts into a clean table ready for entry. Use when someone retypes paperwork into the accounting system. (stops if a company rule is missing)
+- `month-end-close`: Track close tasks, reconcile balances and draft notes for controller review.
+- `vendor-renewal-tracker`: Track contract and subscription renewals and prepare a review before each deadline. Use when renewals auto-renew unnoticed.
 
 ## HR and people pack
 
@@ -82,6 +86,7 @@ Add it: https://businessops.chowbellgames.com/#s-dept/hr
 - `interview-question-writer`: Draft job-related interview questions and a simple score guide from the job description. Use when a hiring manager needs a first question set. Avoids unlawful questions.
 - `job-description-writer`: Draft a job description from the role, must-haves and pay range the person supplies. Use when a new or updated posting is written from scratch. Does not post the job.
 - `new-hire-ramp`: Build a guided first week from approved SOPs, decision logs and role context so a new hire reaches useful work faster. Use when starting takes too long to get caught up.
+- `policy-writer`: Draft a workplace policy or a revision from approved facts and current practice.
 
 ## IT pack
 
@@ -89,6 +94,8 @@ Add it: https://businessops.chowbellgames.com/#s-dept/it
 
 - `access-request-handler`: Check access requests against the role file and prepare the exact changes for approval. Use when joiner, mover and leaver requests are handled ad hoc.
 - `license-asset-reconciler`: Compare people, devices and licenses to find unused, missing and duplicate items. Use when nobody knows what is paid for or who has what.
+- `change-request`: Draft a change record with risks, tests, rollback and approvals.
+- `vendor-renewal-tracker`: Track contract and subscription renewals and prepare a review before each deadline. Use when renewals auto-renew unnoticed.
 
 ## Legal and compliance pack
 
@@ -98,11 +105,11 @@ Add it: https://businessops.chowbellgames.com/#s-dept/legal
 - `contract-review-checklist`: First-pass review of a contract against your checklist, a short summary that is not legal advice, and flags for a lawyer. Use when every contract starts with the same manual read. (stops if a company rule is missing)
 - `policy-attestation-tracker`: Track who has read and signed required policies and draft reminders for the rest. Use when chasing sign-offs and training is manual. (stops if a company rule is missing)
 - `triage-nda`: Sort an incoming NDA into green (likely standard), yellow (counsel review) or red (full legal review), with the reasons. Use when a new NDA arrives and someone needs to know who must look at it. (stops if a company rule is missing)
+- `contract-key-terms-register`: Extract key terms from signed contracts with clause quotes and renewal dates.
 
 ## Product and projects pack
 
 Add it: https://businessops.chowbellgames.com/#s-dept/product
 
-- `decision-log`: Capture a decision, or a list of them, in a dated log with owner and status. Use when decisions get lost in threads and meetings. Drafts a note, and never silently edits the log.
 - `feedback-themer`: Group customer feedback into themes with counts and example quotes. Use when feedback piles up in inboxes, surveys and calls without a clear picture.
 - `project-risk-register-updater`: Update the project risk and issue log from recent notes and status updates. Use when the risk register is out of date by the time it is needed.

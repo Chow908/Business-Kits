@@ -15,61 +15,61 @@
     {
       "name": "business-leaders",
       "source": "./plugins/business-leaders",
-      "description": "Leaders and managers skills. Briefings, decisions, one-on-ones and the team report.",
+      "description": "Leaders and managers skills. Decision briefs and one-on-one prep. Use shared Morning Brief and Status Update in team mode.",
       "category": "productivity"
     },
     {
       "name": "business-operations",
       "source": "./plugins/business-operations",
-      "description": "Operations skills. Renewals, weekly reporting and handovers.",
+      "description": "Operations skills. Vendor renewals and offboarding handovers.",
       "category": "productivity"
     },
     {
       "name": "business-sales",
       "source": "./plugins/business-sales",
-      "description": "Sales skills. Account research, calls, follow-ups, pipeline, forecasts and quotes.",
+      "description": "Sales skills. Account research, call prep, objections, follow-ups, forecasts, pipeline reviews and quotes.",
       "category": "productivity"
     },
     {
       "name": "business-marketing",
       "source": "./plugins/business-marketing",
-      "description": "Marketing skills. Reports, newsletters, editing and reuse of content.",
+      "description": "Marketing skills. Campaign reports, newsletters, editing and content reuse.",
       "category": "productivity"
     },
     {
       "name": "business-support",
       "source": "./plugins/business-support",
-      "description": "Customer support skills. Ticket sorting, reply drafts and help articles.",
+      "description": "Customer support skills. Ticket routing, knowledge gaps and escalation summaries.",
       "category": "productivity"
     },
     {
       "name": "business-finance",
       "source": "./plugins/business-finance",
-      "description": "Finance and accounting skills. Invoices, reminders, variance notes and business cases.",
+      "description": "Finance and accounting skills. Invoices, collections, variances, business cases, renewals and month-end close.",
       "category": "productivity"
     },
     {
       "name": "business-hr",
       "source": "./plugins/business-hr",
-      "description": "HR and people skills. Job descriptions, interviews, letters, policy answers and first weeks.",
+      "description": "HR and people skills. Job descriptions, interview questions, onboarding, HR letters and policy drafts.",
       "category": "productivity"
     },
     {
       "name": "business-it",
       "source": "./plugins/business-it",
-      "description": "IT skills. Access requests, helpdesk answers and licenses.",
+      "description": "IT skills. Access requests, licenses, renewals and change requests.",
       "category": "productivity"
     },
     {
       "name": "business-legal",
       "source": "./plugins/business-legal",
-      "description": "Legal and compliance skills. Contract and NDA first passes, evidence and sign-offs.",
+      "description": "Legal and compliance skills. Evidence, contract checks, key terms, attestations and NDA triage.",
       "category": "productivity"
     },
     {
       "name": "business-product",
       "source": "./plugins/business-product",
-      "description": "Product and projects skills. Decisions, feedback themes and the risk log.",
+      "description": "Product and projects skills. Feedback themes and project risk registers. Find Decision Log in the shared pack.",
       "category": "productivity"
     }
   ]

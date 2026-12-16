@@ -1,8 +1,8 @@
 {
   "name": "business-legal",
   "displayName": "Business kit: Legal and compliance",
-  "version": "1.6.0",
-  "description": "Legal and compliance skills. Contract and NDA first passes, evidence and sign-offs.",
+  "version": "1.7.0",
+  "description": "Legal and compliance skills. Evidence, contract checks, key terms, attestations and NDA triage.",
   "author": {
     "name": "Chowbell",
     "url": "https://businessops.chowbellgames.com"

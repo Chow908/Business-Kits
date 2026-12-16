@@ -1,6 +1,6 @@
 # Business kit: Operations
 
-Operations skills. Renewals, weekly reporting and handovers. Every output is a draft for a person to approve.
+Operations skills. Vendor renewals and offboarding handovers. Every output is a draft for a person to approve.
 
 Install `business-core` as well. It holds the skills every department shares.
 

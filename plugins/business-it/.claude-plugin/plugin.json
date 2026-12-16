@@ -1,8 +1,8 @@
 {
   "name": "business-it",
   "displayName": "Business kit: IT",
-  "version": "1.6.0",
-  "description": "IT skills. Access requests, helpdesk answers and licenses.",
+  "version": "1.7.0",
+  "description": "IT skills. Access requests, licenses, renewals and change requests.",
   "author": {
     "name": "Chowbell",
     "url": "https://businessops.chowbellgames.com"
