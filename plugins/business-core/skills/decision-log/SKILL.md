@@ -5,7 +5,7 @@ description: "Capture a decision, or a list of them, in a dated log with owner a
 
 # Decision log
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -19,7 +19,7 @@ description: "Capture a decision, or a list of them, in a dated log with owner a
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the notes, thread or decision text. Owner, date, the log and the note template are optional: mark `no owner`, `no date` or `[NEEDS: ...]`. With no template, write a plain note and say so.
 **Needs to send or approve:** the person's yes to read the named log (read-only), the person's confirmation of each decision, and the log owner's filing. Without the person's yes for a decision, it stays `proposed`; the log owner's filing is a separate step this skill never does.

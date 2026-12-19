@@ -5,7 +5,7 @@ description: "Show, change, undo or forget learned preferences across skills and
 
 # My AI settings
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -20,7 +20,7 @@ Learning stays off until the person opts in, per skill or for all. A setting nev
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the person's notes file or a redacted copy. If neither, say there is nothing to show and offer to start from defaults. Never guess a value.
 **Needs to send or approve:** the person's yes to each exact change. Access to read the notes file is its own yes.

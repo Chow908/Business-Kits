@@ -5,7 +5,7 @@ description: "Update the project risk and issue log from recent notes and status
 
 # Project risk register updater
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -19,7 +19,7 @@ description: "Update the project risk and issue log from recent notes and status
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** current register and recent updates. Scoring rules, "Who is informed" and "Definition of done" are optional to draft: without scoring rules mark each score `unscored [NEEDS: scoring rules]`; never invent a score.
 **Needs to send or approve:** the project owner's approval of each change before the register is updated. Without it the list is a draft.

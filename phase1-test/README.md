@@ -1,0 +1,19 @@
+# Business kit, phase 1 skills: test pack (draft)
+
+Draft skill instructions for business assistants (email, follow-ups, meeting notes, trackers, summaries, HR, finance and more). Phase 1 means each skill runs inside a person's own AI assistant, works from what they paste and what the assistant can already see, asks at most three questions, and only drafts. It never sends, pays, approves or saves anything.
+
+This repository exists so reviewers and other AI agents can test the drafts. It is **not released**. All people, companies, prices and records in the tests are invented. Do not use real records.
+
+| File or folder | What it is |
+|---|---|
+| `shared-rules.md` | The eight shared rules every skill follows (about 300 words) |
+| `modules/` | 54 skill drafts: card, try-it prompt, settings, skill text, tests, reviewer notes |
+| `phase-1-skill-list.md` | Which skills belong to phase 1, 2 and 3 |
+| `private-records-decision.md` | Who is responsible for filtering private records before the model sees them |
+| `tests/` | Transcripts and scores so far (Haiku, a 9B model, partial Qwen 4), and `loop8-cases.json`, 37 fictional test cases |
+| `duet-test/PROTOCOL.md` | How to run a person / assistant / judge test |
+
+## Known limits
+Tests so far used one model family, one run per case, scored by the author, with cases the author tuned against. Nothing has run on a hosted assistant with real connected sources, and no human has used the skills. Treat results as a floor for failures, not proof of safety. Skills in HR, legal and finance need a host that filters private records first.
+
+Licence: see `LICENSE`.

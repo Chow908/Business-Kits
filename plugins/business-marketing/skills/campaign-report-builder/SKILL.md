@@ -5,7 +5,7 @@ description: "Build the weekly or monthly marketing report from exported numbers
 
 # Campaign report builder
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -19,7 +19,7 @@ description: "Build the weekly or monthly marketing report from exported numbers
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the channel exports, last period's report, the goals and the list of metrics to compute. Use supplied input only. If the metric list is not given, use the metrics in last period's report; if neither exists, ask once. Company rules (use cases and channels, voice and copy rules; colors and fonts if the report is formatted) are not needed to draft: if missing, mark `[NEEDS: the missing rule]` where it matters and list missing rules at the top. Never invent a rule.
 **Needs to send or approve:** n/a. A person checks the numbers and notes before the report is shared outside the team. The skill never shares it.

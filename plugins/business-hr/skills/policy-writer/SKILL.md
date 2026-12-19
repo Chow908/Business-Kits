@@ -5,7 +5,7 @@ description: "Draft a workplace policy or a revision from approved facts and cur
 
 # HR policy writer
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -21,7 +21,7 @@ Style only. Requirements, dates, approver, review steps and legal flags are neve
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** intent, covered roles and locations, the current policy (for a revision), the approved changes and the policy owner. Missing items become `[NEEDS: ...]`.
 **Needs to send or approve:** n/a, nothing is issued. Treat a change as approved only when the person names who approved it and when; a bulk yes is not enough. Final approver, HR and legal review, effective date and review date must come from the person; never fill them in.

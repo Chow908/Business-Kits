@@ -5,7 +5,7 @@ description: "Extract key terms from signed contracts with clause quotes and ren
 
 # Contract key terms register
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -18,7 +18,7 @@ description: "Extract key terms from signed contracts with clause quotes and ren
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** at least one executed agreement. Amendments are needed for a complete row; without them, say the row may be out of date. With only unsigned drafts, stop and ask for the executed copy; list drafts apart and extract nothing from them.
 **Needs to send or approve:** legal review of each row and deadline before any handoff, and before the person adds a row to their register themselves. Nothing here is a legal conclusion.

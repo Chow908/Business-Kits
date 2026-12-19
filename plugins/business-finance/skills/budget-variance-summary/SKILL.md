@@ -5,7 +5,7 @@ description: "Draft a budget variance summary from the figures the person suppli
 
 # Budget variance summary
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -19,7 +19,7 @@ description: "Draft a budget variance summary from the figures the person suppli
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the period, the plan (or prior period), the actuals and the units, as a table or file. The threshold and notes on known causes are optional. Use supplied input only. No company rule is needed to draft. With no threshold, show the largest five movers and say "no threshold set".
 **Needs to send or approve:** n/a. The person (and any finance owner they name) approves the summary before it is filed or sent. The skill never changes the budget; any comment in the workbook is the person's own step.

@@ -5,7 +5,7 @@ description: "Compare people, devices and licenses to find unused, missing and d
 
 # License and asset reconciler
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -19,7 +19,7 @@ description: "Compare people, devices and licenses to find unused, missing and d
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** staff list with active or leaver status, device inventory with owner, license list with assigned user. Cost per license is needed only for the estimate: without it write `[NEEDS: license cost]` and skip the estimate.
 **Needs to send or approve:** a person's approval of any license removal, device recovery or purchase. Approved software list, asset tagging rules and role matrix are optional to draft; mark each missing one `[NEEDS: ...]`.

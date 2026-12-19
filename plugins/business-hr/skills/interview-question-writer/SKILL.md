@@ -5,7 +5,7 @@ description: "Draft job-related interview questions and a simple score guide fro
 
 # Interview question writer
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -20,7 +20,7 @@ Style only. Job-relatedness, the protected-trait refusal, approvals and house in
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the job description or must-haves, and the interview stage (screen, hiring-manager, panel). Question count and house interview rules if they exist. A thin job description: ask which must-haves matter most, once; do not pad with generic riddles.
 **Needs to send or approve:** the hiring manager approves the set before use. Saving the guide to an applicant system needs its own yes. This skill never sends, runs the interview or recommends a hire.

@@ -5,7 +5,7 @@ description: "Track contract and subscription renewals and prepare a review befo
 
 # Vendor renewal tracker
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -19,7 +19,7 @@ description: "Track contract and subscription renewals and prepare a review befo
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** vendor list with renewal date, notice period and cost. Owner, usage notes and budget guidance are optional; mark `no owner`, `no usage`.
 **Needs to send or approve:** the approved "Vendor contract and renewal rules" and "Change control for live processes" before any note is called as following them, and the owner's decision on each vendor. Without them, name the rule, mark `[NEEDS: ...]`, list it at the top, and draft anyway.

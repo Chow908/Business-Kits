@@ -5,7 +5,7 @@ description: "Draft a change record with risks, tests, rollback and approvals. N
 
 # IT change request
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -20,7 +20,7 @@ Style only. Risk ratings, the change process, approvals, rollback and testing re
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the proposed change, business reason, affected services, dependencies and owner. Window, time zone, expected interruption, risk matrix and change process are used when given; each missing one is `[NEEDS: ...]`.
 **Needs to send or approve:** the approved change process, which names the approvers and evidence. Without it, list who the person says must approve and mark `[NEEDS: approved change process]`. Never decide who may approve, and never infer an approver. If a rule table says "no" for a role, the role cannot approve; say a role exception is needed and that the exception rule is missing.

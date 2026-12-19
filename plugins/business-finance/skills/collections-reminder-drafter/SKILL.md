@@ -5,7 +5,7 @@ description: "Draft polite payment reminders for overdue invoices by age. Use wh
 
 # Collections reminder drafter
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -21,7 +21,7 @@ Style only. Tiers, age bands, tone per tier, required wording, amounts, dates an
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the aged receivables export (customer, invoice, amount, due date, any dispute, plan or hold note) and the reminder tiers with tone. If wording is missing, draft neutral text and mark each gap `[NEEDS: ...]`.
 **Needs to send or approve:** the rules Collections policy and wording; Invoice numbering, terms and layout; Payment and posting approval limits, each approved by its owner (received or person-confirmed only: "received, not approved"). If one is missing or unapproved, still show the draft, label it not approved, name the rule, and mark no send list for use. Never invent a rule.

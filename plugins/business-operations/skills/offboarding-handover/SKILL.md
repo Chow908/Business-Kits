@@ -5,7 +5,7 @@ description: "When someone leaves, collect their work, decisions and context int
 
 # Offboarding and knowledge retention
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -20,7 +20,7 @@ Style only. What is shareable, confidential or personal, who the new owner is, a
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** role, team, last day, manager, a list or export of what the leaver owns, and the access and role matrix (if missing, mark the checklist `[NEEDS: access and role matrix]`). Incoming owners are used when given; an item with none is flagged, never assigned.
 **Needs to send or approve:** the approved personal-data and confidential-versus-shareable rules decide what goes in the shared pack. If either is missing, stop that step: say in one line which rule is missing and that the manager can supply it, put no item in the shared pack, list every item that is not private in the inventory, show private items only as "N private items set aside", and show the checklist. The manager approves the pack and every knowledge-base change; a person (usually IT and the manager) carries out access changes.

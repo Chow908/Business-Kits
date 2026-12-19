@@ -5,7 +5,7 @@ description: "Group customer feedback into themes with counts and example quotes
 
 # Feedback themer
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -19,7 +19,7 @@ description: "Group customer feedback into themes with counts and example quotes
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the feedback (pasted or attached) and the period. The product areas or roadmap are needed only for roadmap tags. Use supplied input only. Company rules (feedback taxonomy and privacy; roadmap and request intake; who is informed) are not needed to draft: if missing, use plain theme names, mark `[NEEDS: feedback taxonomy]` where it matters, and list missing rules in the coverage line. Never invent a rule.
 **Needs to send or approve:** n/a. A product owner reviews the themes before they influence decisions or reach customers. The skill sends nothing.

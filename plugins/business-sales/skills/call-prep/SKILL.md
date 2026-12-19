@@ -5,7 +5,7 @@ description: "One-page brief for an upcoming customer call: who is in the room, 
 
 # Call prep
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -21,7 +21,7 @@ Style and window only. Sources are asked for, not set. Attendee roles, dates and
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the meeting (next calendar event with outside attendees, or account and time the person names) and at least one account source. With no calendar, ask once for account and time. If calendar access is refused, say so at the top and ask; never present an empty calendar as no meeting.
 **Needs to send or approve:** n/a, brief only.

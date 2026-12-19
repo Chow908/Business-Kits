@@ -5,7 +5,7 @@ description: "Check access requests against the role file and prepare the exact 
 
 # Access request handler
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -21,7 +21,7 @@ Presets (see Module format): Plain and linear.
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the request (who, what, why), the role's access list, and for movers and leavers the person's current access. If one is missing, draft with `[NEEDS: ...]`; never guess an access list.
 **Needs to send or approve:** the IT access matrix, password/MFA/device rules and data classification, each approved by its owner; the system owner's approval; for leavers, HR's confirmation. A rule section not marked approved is a gap, not permission. Until these exist the draft stays not approved and is never called ready.

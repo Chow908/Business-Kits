@@ -5,7 +5,7 @@ description: "Find questions customers keep asking that your help center does no
 
 # Knowledge gap finder
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -21,7 +21,7 @@ Style and window only. Anonymisation, expert approval, the rule against unsuppor
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** anonymised tickets for the window, the current help articles, and agent answers for the topics to draft. If a ticket still holds personal or account details, set it aside, count it only on its own line, and name no kind. For a cluster with no agent answer, list the gap and draft nothing for it. Missing rules (approved macros and signatures, known issues and prohibited commitments, customer tone of voice, article template): draft anyway, mark `[NEEDS: ...]`, label not approved.
 **Needs to send or approve:** a subject expert confirms and approves each article before it is published. This skill never publishes.

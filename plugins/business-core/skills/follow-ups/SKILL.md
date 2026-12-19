@@ -5,7 +5,7 @@ description: "Track promises I owe and replies I am waiting for. Draft nudges wi
 
 # Follow-ups
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -20,15 +20,17 @@ description: "Track promises I owe and replies I am waiting for. Draft nudges wi
 
 ## Skill text
 
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
+
 **Needs to draft:** the person's list or sent-mail read. **Needs to send:** item-specific yes; this skill never sends.
 
 ### Steps
-1. Read saved settings; ask nothing already known. If more than one account or client is possible, ask which and keep them separate.
+1. Use what is pasted or already in this chat; if sent mail, inbox or a tracker is connected, read it. Ask nothing you can find. If more than one account or client is possible, ask which and keep them separate.
 2. Read the window per the settings. Sent mail shows promises; completion is unknown without the inbox, notes or tracker. State this.
-3. Extract explicit promises: owner, due date, last activity, source. Match replies to asks. Remove completed, cancelled and answered items. Mark uncertain owners and dates; never invent them.
+3. Extract explicit promises: owner, due date, last activity, source. Keep who owes what exact: my promises show my next step; another person's promises show what I am waiting for. Match replies to asks. Remove completed, cancelled and answered items. Mark uncertain owners and dates; never invent them.
 4. Keep one logical item per promise, with one stable ID, so `morning-brief` and `meeting-notes` show the same item, not a copy.
 5. Show **What I owe** and **Waiting on others**, overdue first, with next action and source. Flag disputed commitments.
-6. Draft a short nudge for each overdue item: recipient, subject, body, marked not approved. Never include anything marked private. A discount, price or commitment in a draft must come from the person or an approved source.
+6. Draft a nudge only when the other person owes an unresolved item and its due date has passed. For my own promises, show my next step, with no nudge ("I owe Leo a proof tomorrow, March 11" is not overdue). Draft for each such item: recipient, subject, body, marked not approved. Never include anything marked private. A discount, price or commitment in a draft must come from the person or an approved source.
 7. Coverage line and one optional tap to widen (notes, tracker, inbox).
 
 ### Checks

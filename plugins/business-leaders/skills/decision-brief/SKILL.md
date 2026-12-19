@@ -5,7 +5,7 @@ description: "Turn a question that needs a decision into one page: options, cost
 
 # Decision brief
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -18,7 +18,7 @@ description: "Turn a question that needs a decision into one page: options, cost
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the decision question and what the person knows (options, figures, evidence), pasted or attached. Use supplied input only. Decision owner and deadline: take from the input; if not stated, write `[NEEDS: decision owner]` or `[NEEDS: deadline]` and ask only if the answer changes the brief. Any approval rule for this kind of decision is a company rule: if missing, draft anyway and write `[NEEDS: approval rule]`.
 **Needs to send or approve:** n/a. The brief is a draft for the person to use. The skill sends, posts, books, deletes and changes nothing.

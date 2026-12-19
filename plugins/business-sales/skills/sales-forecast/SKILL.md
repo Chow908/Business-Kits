@@ -5,7 +5,7 @@ description: "Build a sales forecast for a month or quarter from deals that are 
 
 # Sales forecast
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -20,7 +20,7 @@ Style only. Stage chances, categories, currencies, the snapshot date, what count
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the dated pipeline export (deal, owner, stage, amount, currency, close date, last activity), the period, and the stage definitions. Without the company's stage chances or categories, show plain totals for each group, assume none, mark `[NEEDS: forecast rules]`, and never supply a win rate.
 **Needs to send or approve:** the sales lead reviews the groups and assumptions before anyone uses the number. Never submit.

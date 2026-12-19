@@ -5,7 +5,7 @@ description: "Draft a timely, specific follow-up for each open lead, and short C
 
 # Lead follow-up drafter
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -21,7 +21,7 @@ Style only. Cadence, do-not-contact, claims, offers and approvals are never sett
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the open leads export (name, stage, last contact date, notes) and the latest exchange. Company rules: follow-up voice and signature; cadence and do-not-contact; claims and promises allowed. Missing rule: draft, write `[NEEDS: ...]` where it matters, list missing rules at the top, offer `sop-intake`. `kit/sop-templates/sales.md` has the questions.
 **Needs to send or approve:** a person approves each message text. Any offer or deadline must come from the inputs. This skill never sends.

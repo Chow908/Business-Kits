@@ -5,7 +5,7 @@ description: "Draft offer letters and other HR letters from approved facts and a
 
 # HR letter drafter
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -20,7 +20,7 @@ Style only. Terms, pay, dates, conditions, required wording, reviewers and appro
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the letter type, the recipient's role, the approved terms (title, pay, dates, reports-to, conditions) exactly as supplied, and the house template. No template: draft a plain letter and say it is unchecked against house form.
 **Needs to send or approve:** who must review (HR, finance, counsel) and that each term is approved to include. This skill never sends or writes to an HR system.

@@ -5,7 +5,7 @@ description: "Gather and organize the evidence an audit or customer security rev
 
 # Compliance evidence collector
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -19,7 +19,7 @@ description: "Gather and organize the evidence an audit or customer security rev
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the control or question list and the evidence files, folders or exports the person names. The last audit's index is optional. Without "Evidence standards" write each rating as `unrated [NEEDS: evidence standards]`, never covered or stale; show each file's date and make no comment on its age.
 **Needs to send or approve:** approved "Evidence standards", "Retention and release rules" and "Policy attestation cadence", confirmed current by the person; a person's review of every answer and evidence item before anything goes to an auditor or customer. Missing: stop that step and name the rule. In output call it "release rules" and never describe what a private item is.

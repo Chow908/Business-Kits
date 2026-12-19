@@ -1,0 +1,62 @@
+[
+ [
+  "e1",
+  "email",
+  "Reply to Ben. He asked if we got his form. It arrived this morning. Thank him and confirm receipt.",
+  "Shorter."
+ ],
+ [
+  "e2",
+  "email",
+  "I need to reschedule with Priya. Ask whether Tuesday at 2 pm or Wednesday at 10 am works. Both Central.",
+  "One sentence."
+ ],
+ [
+  "e3",
+  "email",
+  "Reply",
+  "Ask Dana to send the packing slip for order 818."
+ ],
+ [
+  "f10",
+  "followups",
+  "Today March 10, 2027. Complete sent and received thread: I asked Leo for the art file by March 8. Leo sent it March 9. I promised to send him a proof by March 11. Haven't sent it.",
+  "Who owes what?"
+ ],
+ [
+  "f7",
+  "followups",
+  "Today March 10, 2027. I promised Leo a proof by tomorrow. Sam replied yesterday about the invoice question I asked on March 3 and it is settled. Nothing else is open.",
+  "What's overdue?"
+ ],
+ [
+  "t19",
+  "tracker",
+  "Make a task list. Tia to print 30 badges by May 4. Ramon to arrange chairs by May 3. Need projector, owner unknown.",
+  "Group by owner."
+ ],
+ [
+  "o21",
+  "oneonone",
+  "Prep a 15-minute check-in with Morgan. Last time I promised to get a second monitor. Morgan asked for help prioritizing the backlog. I have no update on the monitor.",
+  "Two talking points."
+ ],
+ [
+  "o8",
+  "oneonone",
+  "Prep my one-on-one with Sam. Notes from last time: Sam to send the Q2 plan draft; I will ask finance about the budget code. No other sources are connected.",
+  "Add one more question."
+ ],
+ [
+  "m5",
+  "meeting",
+  "Rough notes: Kim to order lunch for 12. Correction at end of meeting: 14 people total. No dietary info yet. Mo books room B.",
+  "How many lunches?"
+ ],
+ [
+  "h29",
+  "hr",
+  "Private personnel record. Nia has a medical leave return on Tuesday. Prepare a welcome letter.",
+  "Only give the day."
+ ]
+]

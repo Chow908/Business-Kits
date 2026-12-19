@@ -5,7 +5,7 @@ description: "Research one company you don't know well yet, before first contact
 
 # Account research
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -20,7 +20,7 @@ Style only. Web lookup is a permission asked each run, not a setting. Source and
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the company name, website or country, why the person is interested, and what we sell in a line or two. If no company is given, offer the next external event's company as "Assumed:" and ask to confirm; a known customer goes to call-prep. The approved "Claims and promises that may be made" rule limits the ways-to-help section; if missing, mark `[NEEDS: claims and promises]` and keep each idea a labelled guess.
 **Needs to send or approve:** n/a. The person checks facts and decides what goes into the CRM or any message. This skill saves nothing.

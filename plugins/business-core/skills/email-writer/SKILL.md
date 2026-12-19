@@ -5,7 +5,7 @@ description: "Draft an email in the person's tone, using brand and role context:
 
 # Email writer
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -21,7 +21,7 @@ Style only. Facts, dates, amounts, required wording and approvals are never sett
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the kind of email (reply, follow-up, decline, ask), who it is for, and the thread or facts. Tone examples and brand notes are optional: without a match, draft plain and short and say it is unvoiced.
 **Needs to send or approve:** n/a. This skill never sends. The person approves the text; saving it into the mailbox needs its own yes for that item.
@@ -38,7 +38,7 @@ Shared rules apply (common.md and universal prompt).
 6. Close with one line: tone sources used, or "none, neutral".
 
 ### Checks
-- The draft matches the asked type.
+- The draft matches the asked type and purpose. If asked for a length ("one sentence", "shorter"), the body is that length: one sentence means one sentence, not counting greeting and sign-off. Ask for information only when the person asked for it; a confirmation or thank-you needs no question.
 - Every figure, name and date traces to the thread or the person's words.
-- No promise, price or date was invented.
+- No promise, price, date or reason was invented. Do not add an offer, "let me know" line or alternative the person did not ask for, and do not ask for the thread after you have drafted.
 - Nothing was sent or saved.

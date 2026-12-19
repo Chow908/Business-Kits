@@ -5,7 +5,7 @@ description: "Draft a research brief or a competitive comparison from sources th
 
 # Research brief
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -18,7 +18,7 @@ description: "Draft a research brief or a competitive comparison from sources th
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the research question and the sources (pasted, uploaded, named, or approved to open). Audience and length are asked only if they change the result. For a comparison, the competitor or product list and the attributes. Use approved sources only. No company rule is needed to draft.
 **Needs to send or approve:** n/a. The person approves the brief before it is saved to a shared folder, shared more widely or published; the skill does none of these.

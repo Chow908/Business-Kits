@@ -5,7 +5,7 @@ description: "Build a guided first week from approved SOPs, decision logs and ro
 
 # New hire ramp
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -20,7 +20,7 @@ Style only. Who needs to approve, which SOPs the role may see, access requests a
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** role, start date, manager and team. A missing start date is `[NEEDS: start date]`; never assume a Monday. SOPs, decision log and handover packs are used when present; with none, build from what exists and warn the manager.
 **Needs to send or approve:** the manager approves the plan and the welcome. A person approves every access request before it is raised. HR's personal-data rules decide what a role may see; without them, include only items already marked approved for the role and mark `[NEEDS: personal-data rules]`.

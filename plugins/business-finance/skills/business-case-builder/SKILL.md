@@ -5,7 +5,7 @@ description: "Draft a business case for a spend or project: the decision, costs 
 
 # Business case builder
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -21,7 +21,7 @@ Style only. Figures, sources, estimate labels, the options, risks and who approv
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the decision in one sentence and who decides; costs and benefits with sources; the options. Add "do nothing" yourself. If there are no figures at all, do not draft numbers: say in one line what is needed.
 **Needs to send or approve:** the decider's approval happens outside this skill. A company discount rate or payback rule is used if given. Without one, show payback and ROI only, with their formulas, and no NPV.

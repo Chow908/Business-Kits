@@ -5,7 +5,7 @@ description: "Turn a finished sales call into a short summary, CRM notes to past
 
 # Call summary
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -19,7 +19,7 @@ description: "Turn a finished sales call into a short summary, CRM notes to past
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the call notes or transcript, who was there, the company and the date. If notes are missing, ask. Use supplied inputs only. Company rules (CRM stages; promises allowed) are not needed to draft: if missing, mark `[NEEDS: ...]` and list them at the top. A rule counts only when its owner approved it; a rule only received is labelled "received, not approved", may inform the draft and never clears a flag. Never invent a rule.
 **Needs to send or approve:** n/a. This skill never updates the CRM, sends or books. The person checks the notes, then updates the CRM themselves.

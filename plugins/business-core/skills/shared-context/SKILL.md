@@ -5,7 +5,7 @@ description: "Help a person use the company's shared context folders: find the r
 
 # Company context
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -20,7 +20,7 @@ Style only. Which file wins, review dates, the approval of owners and the rules 
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the person's question, and the company and department context files or pasted text. If the folder cannot be opened, say what you could not check and ask for a paste of the part needed. Never invent a rule.
 **Needs to send or approve:** the file owner's approval of any change. The note you draft is for the person to give to the owner; you never send it or edit a shared file.

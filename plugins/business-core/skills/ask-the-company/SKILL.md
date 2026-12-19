@@ -5,7 +5,7 @@ description: "Answer a policy, support or helpdesk question from approved source
 
 # Ask the company
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -20,7 +20,7 @@ Style only. Approved sources, scope, owners, what counts as an answer and the no
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the question, and the approved sources named in the department's Approved answers section (`references/sources.md` lists examples for an owner to confirm, not proof a file exists). If none is approved, give no answer: say the gap and the owner.
 **Needs to send or approve:** the owner's approval of any exception or any new answer; a yes before a gap entry is logged. Never log or write to shared folders yourself.

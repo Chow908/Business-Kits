@@ -5,7 +5,7 @@ description: "Turn rough notes, a recording transcript or screenshots into a cle
 
 # SOP from notes
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -20,7 +20,7 @@ Style only. Steps, order, owners, done conditions, safety and quality gates and 
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the notes, transcript or screenshot list, and the process owner's name. Company rules for how processes are written and owned, change control and safety and quality gates are used when present; each missing one is `[NEEDS: ...]` and listed at the top. If there is no template, use: step, who, tool, done.
 **Needs to send or approve:** n/a, nothing is published. The process owner walks through the SOP and approves it before it is shared as official.

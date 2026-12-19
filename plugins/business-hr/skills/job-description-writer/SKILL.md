@@ -5,7 +5,7 @@ description: "Draft a job description from the role, must-haves and pay range th
 
 # Job description writer
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -20,7 +20,7 @@ Style only. Role facts, pay, benefits, must-haves, required wording and approval
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the role title, team, location or remote rule, employment type, the must-haves and nice-to-haves and responsibilities the hiring manager named, and a template or past posting if one exists. No pay supplied: `[NEEDS: pay range]`. If no responsibilities were named, write `[NEEDS: responsibilities]` or label a derived list "Assumed: from your must-haves".
 **Needs to send or approve:** the hiring manager, and any HR reviewer they name, approve before anything is posted. Pay and benefits appear only if approved to include. Pay supplied but not confirmed publishable: leave it out, write `[NEEDS: pay approval]`, and ask once; only a clear "yes" counts, and "fine" or "ok" is asked once more as yes or no, otherwise it stays out. Any company-required posting wording is copied exactly; none supplied: `[NEEDS: required posting wording]`. This skill never posts.

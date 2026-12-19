@@ -5,7 +5,7 @@ description: "Summarize a document into key points, decisions and asks, and when
 
 # Document summarizer
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -18,7 +18,7 @@ description: "Summarize a document into key points, decisions and asks, and when
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the document (pasted, attached, or opened with the person's yes) and why they need it. If the purpose is not said, assume catch-up and write "Assumed: catch-up". Use supplied input only; do not search connected accounts. No company rule is needed to draft.
 **Needs to send or approve:** n/a. The skill never sends. The person decides whether the summary is filed or shared.

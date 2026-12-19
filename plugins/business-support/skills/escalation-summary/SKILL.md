@@ -5,7 +5,7 @@ description: "Turn a ticket thread into a one-page handoff for tier 2 or an appr
 
 # Escalation summary
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -19,7 +19,7 @@ description: "Turn a ticket thread into a one-page handoff for tier 2 or an appr
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the ticket thread. The audience and escalation route are asked only if the thread does not show them; if the audience is unclear, draft internal only. Use supplied input only. The approved escalation path is a company rule: if missing, draft anyway and write `[NEEDS: escalation path]` where the owner or route goes.
 **Needs to send or approve:** n/a. The skill never sends or transfers. The person reviews every vendor draft before it is shared.

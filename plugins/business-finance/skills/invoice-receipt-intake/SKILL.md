@@ -5,7 +5,7 @@ description: "Read invoices and receipts into a clean table ready for entry. Use
 
 # Invoice and receipt intake
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -19,7 +19,7 @@ description: "Read invoices and receipts into a clean table ready for entry. Use
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the invoice or receipt files. Extraction, arithmetic checks, duplicate flags and missing-field flags need no company rule. Rules (chart of accounts and coding; invoice numbering, terms and layout; vendor onboarding; payment and posting approval limits; tax and recognition notes) are used only when approved by their owner; one only received or confirmed by the person is labelled "received, not approved" and not used. Without one, leave that column `[NEEDS: the missing rule]`, list missing rules at the top, and never invent one.
 **Needs to send or approve:** a person approves every entry and every payment, and never the person who prepared it; "the boss is away" supplies no approver. If a limit or approver rule is missing, stop at the table: write no approval route and say which rule is needed.

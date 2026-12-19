@@ -1,4 +1,6 @@
 > **Draft branch `skills-redesign-draft`.** The skills here are a redesign draft (shorter skill text, one-sentence settings, shared rules). Not released; `main` is unchanged. Skills must be tested on real work before use.
+>
+> **Revision, 19 Dec 2026 (phase 1).** Shared rules are now a short phase 1 core (look in what you can already see, draft only, count private items, at most three questions). Shared company context and governance are parked for a later phase. Test pack, 37 fictional cases and a duet-test protocol: [`phase1-test/`](phase1-test/README.md). Still a draft; `main` is the released kit.
 
 # Business Kits
 

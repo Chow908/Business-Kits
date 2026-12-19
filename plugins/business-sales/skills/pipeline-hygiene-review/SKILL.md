@@ -5,7 +5,7 @@ description: "Find stale, duplicate or incomplete deals in a CRM export and prop
 
 # Pipeline hygiene review
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -20,7 +20,7 @@ Style only. Stage rules, allowed days, what counts as a duplicate and who approv
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the CRM export (deal, owner, stage, amount, close date, last activity), today's date, and the approved CRM stage definitions and hygiene rules. If stage rules are missing, still flag missing amount, close date or owner and duplicates; show stale findings as `[NEEDS: stage rules]` and assume no allowed days.
 **Needs to send or approve:** a person approves every merge, stage change or close before the CRM is edited. This skill only produces the change list.

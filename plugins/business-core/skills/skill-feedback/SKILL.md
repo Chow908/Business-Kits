@@ -5,7 +5,7 @@ description: "Share an approved one-line correction without message content or p
 
 # Skill feedback
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -20,7 +20,7 @@ Style only. Sanitising, the per-send yes, minimum group sizes and who the owner 
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** one line about what went wrong, or for an owner summary the approved feedback entries for the requested month. Without a line, ask for one line only.
 **Needs to send or approve:** the company's named feedback route and owner, and a separate yes for each submission or delivery. Without a route, owner, permission or a working connection, return the line for the person to submit manually. Never report a receipt unless confirmed.

@@ -5,7 +5,7 @@ description: "Draft a standup or weekly update for me, my team or operations, wi
 
 # Status update
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -21,7 +21,7 @@ Style only. Scope, sources, owners, dates, figures and what counts as done are n
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the scope (Me, My team or Operations), the period, and at least one source: the last approved update, a named report, project records or pasted notes. Operations also needs approved targets; without them, show volumes and backlog and mark variance `[NEEDS: approved targets]`.
 **Needs to send or approve:** n/a, this skill never sends or posts. The person reviews the draft and chooses where it goes.

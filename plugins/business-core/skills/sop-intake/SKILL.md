@@ -5,7 +5,7 @@ description: "Request, inventory and approve a department's standard operating p
 
 # SOP intake
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -20,7 +20,7 @@ Style only. The checklist, statuses, the confirmation step and owner approval ar
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the department name, its checklist from `kit/sop-templates/`, and the person's files in any form. Headings may not match; that is not a reason to stop.
 **Needs to send or approve:** a person's confirmation of the section mapping; then the department owner's approval of each section. Mapping confirmed is not the same as approved. A section counts as a company rule only once approved.

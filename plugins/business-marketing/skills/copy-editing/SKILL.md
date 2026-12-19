@@ -5,7 +5,7 @@ description: "Edit, tighten, proofread or refresh existing copy, or decide wheth
 
 # Copy editing
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -21,7 +21,7 @@ Style only. Facts, prices, dates, quotes, qualifiers, disclaimers and approvals 
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the copy. A brand guide or voice notes are used when present; without them, edit for clarity and mark `[NEEDS: brand voice rules]` only on edits that change tone (such as removing an exclamation), not on spelling or grammar. Write the gap label and the "draft, not approved" label in the person's language, for example `[FALTA: guía de voz de marca]`.
 **Needs to send or approve:** n/a, this skill never sends or publishes. A person approves every edit. Work on a copy; never overwrite the source.

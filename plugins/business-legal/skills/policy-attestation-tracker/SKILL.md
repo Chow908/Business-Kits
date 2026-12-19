@@ -5,7 +5,7 @@ description: "Track who has read and signed required policies and draft reminder
 
 # Policy attestation tracker
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -19,7 +19,7 @@ description: "Track who has read and signed required policies and draft reminder
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** staff roster, required policies per role with due dates, sign-off records. Without approved legal language, draft reminders in neutral wording, mark `[NEEDS: approved legal language]`, label not approved.
 **Needs to send or approve:** the approved "Policy attestation cadence" and "Approved legal language", confirmed current by the person; a person's yes on reminder wording and on any escalation to managers or HR. Missing: stop that step, name the rule.

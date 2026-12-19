@@ -5,7 +5,7 @@ description: "First-pass review of a contract against your checklist, a short su
 
 # Contract review checklist
 
-> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first.
+> DRAFT redesign (branch skills-redesign-draft). Not released. Apply the **shared-rules** skill (business-core) first. Phase 1: works from what you paste and what your assistant can already see.
 
 ## Settings (change by saying one sentence)
 
@@ -21,7 +21,7 @@ Style and order only. The checklist, playbook, fallbacks, signing and counsel ru
 
 ## Skill text
 
-Shared rules apply (common.md and universal prompt).
+Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** the contract text; the person's clause checklist; the approved Contract playbook; deal value and term. Without the playbook or checklist, do not compare: give only the plain summary (parties, dates, money terms, term and renewal) and questions for a lawyer, labelled not legal advice and not approved, and offer `sop-intake`.
 **Needs to send or approve:** Who may sign, and at what value; Approved legal language; When to involve counsel. Each must be approved by its owner; a rule only received or person-confirmed is labelled "received, not approved" and used for none of these. Missing or unapproved: mark `[NEEDS: ...]`, offer no fallback wording, name no signer or counsel route. A lawyer or authorized signer decides; this skill signs and sends nothing.
