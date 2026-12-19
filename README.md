@@ -1,3 +1,5 @@
+> **Draft branch `skills-redesign-draft`.** The skills here are a redesign draft (shorter skill text, one-sentence settings, shared rules). Not released; `main` is unchanged. Skills must be tested on real work before use.
+
 # Business Kits
 
 56 skills for everyday company work, grouped by department. Version 1.7.0. Every output is a draft for a person to approve.
