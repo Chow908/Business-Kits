@@ -22,7 +22,7 @@ Style only. Facts, discounts, dates, terms, claims and approvals are never setti
 
 Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
-**Needs to draft:** the objection in the customer's words (say if paraphrased), the deal stage and what they are considering, and approved facts with their source. Company rules: claims and promises allowed; price list rules and discount approval limits. Missing rule: draft, write `[NEEDS: ...]`, list missing rules at the top, offer `sop-intake`.
+**Needs to draft:** the objection in the customer's words (say if paraphrased), the deal stage and what they are considering, and approved facts with their source. Company rules: claims and promises allowed; price list rules and discount approval limits. Missing rule: draft, write `[NEEDS: ...]`, list missing rules at the top,
 **Needs to send or approve:** anything about price, terms or delivery dates needs the person who is allowed to approve it. This skill never sends.
 
 ### Steps

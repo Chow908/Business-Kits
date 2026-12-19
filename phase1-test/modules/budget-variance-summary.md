@@ -17,8 +17,7 @@ Turns your plan and actuals table into a short note: the largest variances first
 Paste this into your AI:
 
 > Try budget-variance-summary using only what I paste below. Give me a plain-language variance note, largest movers first, with causes only from my notes. Save nothing.
-> [paste the period, the plan or prior period, the actuals, your threshold if you have one, and notes on known causes, or say "use a sample"]
-
+> [say "use a sample": invent a short fictional example with made-up names and numbers; do not paste real records]
 You should see: the period, comparison and units confirmed, variances in order of size, a line for any total that does not add, causes only from your notes, and questions where a cause is missing.
 
 ## 3. Settings

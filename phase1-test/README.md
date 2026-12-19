@@ -7,7 +7,7 @@ This repository exists so reviewers and other AI agents can test the drafts. It 
 | File or folder | What it is |
 |---|---|
 | `shared-rules.md` | The eight shared rules every skill follows (about 300 words) |
-| `modules/` | 54 skill drafts: card, try-it prompt, settings, skill text, tests, reviewer notes |
+| `modules/` | 56 skill drafts (53 in phase 1, 3 deferred to later phases): card, try-it prompt, settings, skill text, tests, reviewer notes |
 | `phase-1-skill-list.md` | Which skills belong to phase 1, 2 and 3 |
 | `private-records-decision.md` | Who is responsible for filtering private records before the model sees them |
 | `tests/` | Transcripts and scores so far (Haiku, a 9B model, partial Qwen 4), and `loop8-cases.json`, 37 fictional test cases |

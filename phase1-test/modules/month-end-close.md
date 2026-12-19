@@ -16,8 +16,7 @@ Tracks each close task with owner, deadline, evidence, status and blocker. Shows
 Paste this into your AI:
 
 > Try the month-end close using only what I paste below. Show me the task list, one reconciliation, and one exception note. Post nothing and save nothing.
-> [paste the period, your close checklist and a ledger and statement balance, or say "use a sample"]
-
+> [say "use a sample": invent a short fictional example with made-up names and numbers; do not paste real records]
 You should see: tasks with owner, deadline, evidence, status and blocker, a reconciliation with its arithmetic, one exception note labelled not approved, and a coverage line.
 
 ## 3. Settings (change by saying one sentence)

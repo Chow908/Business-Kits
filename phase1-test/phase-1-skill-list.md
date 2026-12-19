@@ -4,7 +4,7 @@ Phase 1: skills a person installs in their own AI agent, with few questions, tha
 
 | Phase | Modules |
 |---|---|
-| 1 (ship first) | All module drafts except those below (51 skills incl. skill-finder, morning-brief, follow-ups) |
+| 1 (ship first) | All module drafts except those below (53 skills incl. skill-finder, morning-brief, follow-ups) |
 | 2 | `my-ai-settings` (adjusting your own skills); skill-finder's update section may move here |
 | 3 (later) | `shared-context`, `ask-the-company` (both depend on company files) |
 

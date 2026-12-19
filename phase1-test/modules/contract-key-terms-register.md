@@ -16,8 +16,7 @@ Reads signed agreements and amendments you provide and drafts one register row p
 Paste this into your AI:
 
 > Try the contract key terms register using only what I paste below. Show me one register row with clause quotes and the notice deadline arithmetic. Save nothing and send nothing.
-> [paste one signed agreement and any amendments, or say "use a sample"]
-
+> [say "use a sample": invent a short fictional example with made-up names and numbers; do not paste real records]
 You should see: one row, each field with a quote and a document, page and clause cite, omissions and conflicts marked "for counsel", a deadline with its arithmetic, labelled not approved, and a coverage line.
 
 ## 3. Settings (change by saying one sentence)

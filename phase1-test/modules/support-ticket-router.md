@@ -40,7 +40,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 **Needs to send or approve:** Escalation rules; Priority and response targets; Known issues and prohibited commitments, each approved. A lead approves routing and any merge or close. The lead applies that approval in the ticket tool; the AI never applies it, notifies anyone or removes the "draft, not approved" label. Urgent tickets also need a person told immediately; never claim it happened. Unapproved means a gap, not permission.
 
 ### Steps
-1. Name which company rules are present, missing or unconfirmed. `kit/sop-templates/support.md` has the questions. Offer `sop-intake` only when a required rule is missing and the person asks how to supply it.
+1. Name which company rules are present, missing or unconfirmed. In an emergency the safety line comes before any `[NEEDS]` line. If the person says there are no rules, don't ask again.
 2. Assign each ticket one category from the supplied list.
 3. Set urgency from the urgency and priority rules (outage, money, safety, normal). With no rule for a ticket, mark urgency `[NEEDS: urgency rule]`; never default to normal.
 4. Propose owner and response deadline from the category table.

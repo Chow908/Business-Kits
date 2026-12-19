@@ -25,8 +25,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 **Needs to send or approve:** approved "Evidence standards", "Retention and release rules" and "Policy attestation cadence", confirmed current by the person; a person's review of every answer and evidence item before anything goes to an auditor or customer. Missing: stop that step and name the rule. In output call it "release rules" and never describe what a private item is.
 
 ### Steps
-1. Name which of the three rules are present, missing or unconfirmed. `kit/sop-templates/legal.md` has the questions.
-2. One row per control or question, one stable ID (the framework's number if given). Merge the same control listed twice.
+1. Name which of the three rules are present, missing or unconfirmed. 2. One row per control or question, one stable ID (the framework's number if given). Merge the same control listed twice.
 3. Look only in the sources the person named and granted. Note each candidate file's date and owner. A file that matches two controls appears once per control, same source named.
 4. Rate each control: covered (file and date cite), stale (older than the allowed age in the evidence standards) or missing. A file counts only for the control it answers.
 5. Items under the retention and release rules, or where those rules are missing, are counted as "N private items set aside" on their own line; do not describe them.

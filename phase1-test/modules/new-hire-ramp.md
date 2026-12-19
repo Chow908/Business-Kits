@@ -16,8 +16,7 @@ Builds a day-by-day first week for a new starter from your approved SOPs, decisi
 Paste this into your AI:
 
 > Try the new hire ramp using only what I paste below. Show me the week plan, reading list, welcome draft and access checklist, and mark every gap. Create no accounts, send nothing, save nothing.
-> [paste the role, start date, manager, team, and the SOPs and decisions that apply, or say "use a sample"]
-
+> [say "use a sample": invent a short fictional example with made-up names and numbers; do not paste real records]
 You should see: a day-by-day plan with owners, each reading item pointing at an approved SOP section or decision-log entry, a welcome draft, an access checklist for a person to raise, `[NEEDS: ...]` gaps, a "draft, not approved" label, and a coverage line.
 
 ## 3. Settings (change by saying one sentence)

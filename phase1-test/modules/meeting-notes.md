@@ -36,14 +36,14 @@ You should see: the meeting named in one line, a short recap, decisions apart fr
 Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 **Needs to draft:** a supplied transcript or notes, or, with a live grant, the latest permitted meeting that has notes or a transcript. State its title and date in one line. If none is available, ask for notes; never reconstruct a conversation from its invitation. The intended audience for the follow-up is asked only if it changes the draft. The company's action format and who-is-informed rules are not needed to draft: if missing or not approved by their owner, mark `[NEEDS: action format]` or `[NEEDS: who is informed]` and list them at the top; they never clear a send.
-**Needs to send or approve:** explicit approval, for the exact proposed recipients, before any send, and for each task before it is created. Sending or creating also needs a live write grant. Without both, stop at the draft and say which is missing.
+**Needs to send or approve:** nothing in phase 1. This skill drafts notes and a follow-up for you to send or file yourself; it never sends or creates tasks.
 
 ### Steps
-1. Name the meeting (title, date). Say what the source was (transcript, notes, supplied paste).
+1. Name the meeting (title, date). Say what the source was (transcript, notes, supplied paste). Show `[NEEDS: action format]` and `[NEEDS: who is informed]` only when a send or task is requested.
 2. Separate decisions from proposals, unresolved questions and dissent. Cite the timestamp or note heading for each. Do not assign attendance from invitations.
 3. Extract one action per line with owner, deadline and evidence. Write `[NEEDS: owner]` or `[NEEDS: date]` when the notes do not say; never infer an owner from who was present. Compare with earlier actions only with permission.
 4. First reply: a concise recap, decisions and the action list; the follow-up draft for the intended audience comes after it, on "more" unless asked. Restricted items stay out of the follow-up and show only as a count on its own line.
-5. Show proposed recipients. Send or create tasks only after the approval above.
+5. Show proposed recipients as a suggestion only. Never send or create tasks. Count each private matter on a line separately; if the person asks "just the number", give the count line alone.
 
 ### Checks
 - Every decision and action traces to a timestamp or heading.

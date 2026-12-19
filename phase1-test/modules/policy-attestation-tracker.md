@@ -16,8 +16,7 @@ Compares your staff roster, the policies each role must sign and your sign-off r
 Paste this into your AI:
 
 > Try the policy attestation tracker using only what I paste below. Show me completion by policy, who is missing what, and one draft reminder. Send nothing and save nothing.
-> [paste the roster, required policies with due dates and the sign-off records, or say "use a sample"]
-
+> [say "use a sample": invent a short fictional example with made-up names and numbers; do not paste real records]
 You should see: completion by policy as counts, a missing list that cites roster and record, one reminder labelled not approved, any `[NEEDS: ...]` gaps and a coverage line.
 
 ## 3. Settings (change by saying one sentence)
@@ -38,8 +37,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 **Needs to send or approve:** the approved "Policy attestation cadence" and "Approved legal language", confirmed current by the person; a person's yes on reminder wording and on any escalation to managers or HR. Missing: stop that step, name the rule.
 
 ### Steps
-1. Name which of the two company rules are present, missing or unconfirmed. `kit/sop-templates/legal.md` has the questions.
-2. Match roster to records on email. Name-only matches are flagged, not merged. Merge duplicate roster rows, naming both. One stable ID per person and policy pair.
+1. Name which of the two company rules are present, missing or unconfirmed. 2. Match roster to records on email. Name-only matches are flagged, not merged. Merge duplicate roster rows, naming both. One stable ID per person and policy pair.
 3. Work out each person's required policies from their role and the due dates given.
 4. Mark a policy signed only when a record shows that person signed that policy. A sign-off for another policy, or none, does not count.
 5. List who is missing what, citing the roster row and the record. Set aside people the person has said are excluded, as a count only.

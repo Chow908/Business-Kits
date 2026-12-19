@@ -16,8 +16,7 @@ When someone leaves, takes inventory of the work, decisions and context they hol
 Paste this into your AI:
 
 > Try the offboarding handover using only what I paste below. Show me the handover pack, the knowledge-base change list, how many items are manager-only, and the access checklist. Revoke nothing, move nothing, send nothing, save nothing.
-> [paste the leaver's role, last day, manager, what they own and who takes each area, or say "use a sample"]
-
+> [say "use a sample": invent a short fictional example with made-up names and numbers; do not paste real records]
 You should see: a pack with sources, a change list for the file's owner, "N confidential items" for the manager annex, a checklist for a person to carry out, items with no new owner flagged, `[NEEDS: ...]` gaps, a "draft, not approved" label, and a coverage line.
 
 ## 3. Settings (change by saying one sentence)

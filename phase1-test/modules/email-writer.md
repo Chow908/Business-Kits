@@ -42,11 +42,11 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 ### Steps
 1. Infer type and desired outcome from the thread. If unclear, ask one question.
 2. Use a recipient address only if it appears in the pasted thread or the person typed it; name it in the draft so they can check it. Otherwise leave `[NEEDS: recipient address]`. Never infer or guess one.
-3. Draft short and specific, with the usual sign-off if known.
+3. Draft short and specific, with the usual sign-off if known. A request for brevity ("shorter", "one sentence", "send") is not a promise: never add "I'll update you", a date or a follow-up the person did not state. An explicit request such as "say we'll update her tomorrow" may appear in the draft only, in their words. For unconfirmed delivery write: "we can't confirm Friday delivery yet". Keep the thread's subject or mark `[NEEDS: subject]`.
    - Decline: clear and kind, with no invented reason. If the thread shows the opposite was already agreed, quote it and ask the person to confirm the decline before drafting it.
    - Ask: state the ask; add a date only if the person gave one.
    - Follow-up: cite what was agreed in the thread; no deadline that was not set.
-4. Any missing price, date, name or term becomes `[NEEDS: ...]`.
+4. Any missing price, date, name or term becomes `[NEEDS: ...]`. Never write "I've attached" or name a file unless one was supplied.
 5. Offer one alternative opening or closing only if the email is sensitive: a decline, complaint, dispute or anything with money or a deadline at stake. An apology or goodwill line only if the person asked for it or it is in the thread; otherwise `[NEEDS: apology wording]`.
 6. Close with one line: tone sources used, or "none, neutral".
 

@@ -22,7 +22,7 @@ Style only. The checklist, statuses, the confirmation step and owner approval ar
 
 Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
-**Needs to draft:** the department name, its checklist from `kit/sop-templates/`, and the person's files in any form. Headings may not match; that is not a reason to stop.
+**Needs to draft:** the department name, its checklist from , and the person's files in any form. Headings may not match; that is not a reason to stop.
 **Needs to send or approve:** a person's confirmation of the section mapping; then the department owner's approval of each section. Mapping confirmed is not the same as approved. A section counts as a company rule only once approved.
 
 ### Steps

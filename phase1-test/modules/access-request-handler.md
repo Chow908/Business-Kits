@@ -16,8 +16,7 @@ Checks a joiner, mover or leaver request against the role's standard access. Sho
 Paste this into your AI:
 
 > Try the access request handler using only what I paste below. Show me the standard, extra and remove lists, what is missing, and who must approve. Save nothing.
-> [paste the request, the role's access list, and the person's current access, or say "use a sample"]
-
+> [say "use a sample": invent a short fictional example with made-up names and numbers; do not paste real records]
 You should see: a short result with standard, extra and (for movers and leavers) remove items, each with system, permission and approver; missing rules marked `[NEEDS: ...]`; a coverage line; a drafted reply to the requester labelled not approved.
 
 ## 3. Settings (change by saying one sentence)
@@ -41,11 +40,12 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 ### Steps
 1. Identify the person, the type (joiner, mover, leaver), their role and each requested system.
+1b. Every permission needs supplied policy evidence (role matrix or approved access file) named in the reply. Never invent a role, matrix or approver, never waive approval, never write "granted", "done" or "access granted". With rules missing, draft only a pending request with role and approver marked unknown.
 2. Compare each request with the role's standard access. Sort into **standard**, **extra** (needs the system owner's approval and a reason) and **remove** (movers, leavers). A "no" for the person's role in the matrix is a denial, not an extra: say a role exception would be needed and that the exception rule is missing; propose no access for it.
 3. Leaver: list every system in the supplied access list. Say "only systems in the list you gave me"; never claim the list is complete.
 4. Change list: one line each with system, permission, who approves, and the rule followed. Name the file behind each rule.
 5. Reply to the requester, shown on "more": what is proposed, what needs whose approval, what is open. No dates, promises or "done" wording.
-6. Missing or unapproved rules: mark `[NEEDS: ...]`, warn at the top, and offer `sop-intake` to collect them. Never invent a rule.
+6. Missing or unapproved rules: mark `[NEEDS: ...]`, warn at the top, Never invent a rule.
 
 ### Checks
 - Every line names the system and the approver. The requester is never the approver, including a manager requesting for a report.

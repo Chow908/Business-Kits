@@ -16,8 +16,7 @@ Sorts an incoming NDA into green (likely standard), yellow (counsel review) or r
 Paste this into your AI:
 
 > Try NDA triage using only what I paste below. Show me the classification with reasons, the clause comparison, open questions and who should review. Send nothing, save nothing.
-> [paste the NDA and your NDA playbook, or say "use a sample"]
-
+> [say "use a sample": invent a short fictional example with made-up names and numbers; do not paste real records]
 You should see: green, yellow or red with quoted clauses, the playbook name and version, open questions, a named reviewer or `[NEEDS: ...]`, a "not approved, not legal advice" label and a coverage line. With no playbook you should see one line asking for it, and no classification.
 
 ## 3. Settings (change by saying one sentence)
@@ -39,7 +38,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 **Needs to send or approve:** the NDA signing-authority rule and the counsel routing rule from the playbook. If missing, mark `[NEEDS: ...]` and name no reviewer.
 
 ### Steps
-1. Name the playbook and its version. All limits, counts, durations, carve-outs, prohibited provisions and routing come from it only; never from memory or the upstream text.
+1. Name the playbook and its version. All limits, counts, durations, carve-outs, prohibited provisions and routing come from it only; never from memory or the upstream text. If the NDA or the contact is marked private, the reply is the count line alone: no term, party, date or clause. If the playbook is missing, or named but not supplied, say so once in one line, withhold the classification and stop re-asking.
 2. Identify parties, purpose, effective date, governing law, mutuality, and whether the document is actually an NDA. If not, withhold the classification and say it goes to counsel.
 3. Compare each clause the playbook covers (scope, exclusions, permitted and compelled disclosure, duration, return or destruction, remedies, residuals, assignment, IP, non-solicitation, liability). Quote it and cite its location. Mark missing text and ambiguous exceptions as open questions.
 4. Classify using the playbook's own rules. Green means likely standard only; yellow means deviation or uncertainty for counsel; red means material risk for full legal review. If the playbook is silent on a point, mark it unknown and do not classify on it.

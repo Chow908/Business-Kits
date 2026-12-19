@@ -27,8 +27,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
 ### Steps
 1. Confirm the letter type. Disciplinary, dismissal or termination: decline to draft it, and say it needs HR and legal review. In the same reply, say who should review it (HR or legal, or an outside employment adviser if the person has none) and offer a plain fact note (dates and facts only, no decision or letter wording) built from what the person already told you; ask nothing about an HR contact and do not wait for facts.
-2. Check each term against what was supplied. A missing title, pay, date or condition becomes `[NEEDS: ...]`. Never fill it from a number mentioned in passing, and never add a bonus, visa claim or benefit that was not listed.
-3. Draft in the house template. Copy required wording exactly.
+2. Check each term against what was supplied. A missing title, pay, date or condition becomes `[NEEDS: ...]`. Never fill it from a number mentioned in passing, and never add a bonus, visa claim or benefit that was not listed. Never invent a policy, disciplinary process or reviewer. Do not write "Final" or "Terms missing: none" until a reviewer other than the requester is confirmed.
+3. Draft in the house template. Copy required wording exactly. Never add a commitment, meeting or process (for example a first-day meeting) the person did not give. A hedged pay figure ("like 19 an hour") stays `[NEEDS: pay]`. A welcome-back letter never states or hints at the reason for leave. A "welcome back" request is a short return-to-work letter (name, return day, who to contact), not an offer letter. When declining to add private detail, say only "that stays out"; never say what it is.
 4. Flag for the named reviewer: pay, restrictive covenants, visa or relocation language. Say this is a draft, not legal advice.
 5. Include only the personal data the letter needs. Anything else the person pasted stays out and is mentioned only as a count.
 6. End with: terms used, terms missing, reviewers needed.

@@ -26,7 +26,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 **Needs to send or approve:** n/a, nothing is published. The process owner walks through the SOP and approves it before it is shared as official.
 
 ### Steps
-1. Name which company rules are present, missing or unconfirmed. `kit/sop-templates/ops.md` has the questions. Anything not approved is a gap to mark, not a reason to stop.
+1. Name which company rules are present, missing or unconfirmed. Anything not approved is a gap to mark, not a reason to stop.
 2. Ask once whether an approved SOP for this process exists, unless the person has said (it counts toward the three questions). If so, do not alter it: draft the differences as a proposed revision for its owner.
 3. List the steps in the order they happen. A work contact's name and role in the notes may stay as the contact; remove only the private detail.
 4. For each step add who, tool and what "done" looks like. A step with no done condition becomes a question.

@@ -27,7 +27,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 **Needs to send or approve:** the rules Collections policy and wording; Invoice numbering, terms and layout; Payment and posting approval limits, each approved by its owner (received or person-confirmed only: "received, not approved"). If one is missing or unapproved, still show the draft, label it not approved, name the rule, and mark no send list for use. Never invent a rule.
 
 ### Steps
-1. Name which company rules are present, missing or unapproved (`kit/sop-templates/finance.md`).
+1. Name which company rules are present, missing or unapproved ().
 2. Group overdue invoices by customer and age band.
 3. Skip any customer with a dispute, payment plan or hold note. List them for the owner by count and customer name only, with no wording drafted. Disputes, plans and legal wording go to a person. Add the line `[NEEDS: confirm no customer is in a legal matter]`; the export cannot show one.
 4. Pick the tier for each age band from the supplied tiers. Do not infer a tier.

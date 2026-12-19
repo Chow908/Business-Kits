@@ -16,8 +16,7 @@ Checks a contract against your clause checklist and playbook. Quotes each clause
 Paste this into your AI:
 
 > Try the contract review checklist using only what I paste below. Show me each checklist clause as matches, differs or missing with the quote, the key dates and money terms, what a lawyer must read, and which company rules are missing. Send nothing, save nothing.
-> [paste the contract, your checklist and playbook, and the deal value and term, or say "use a sample"]
-
+> [say "use a sample": invent a short fictional example with made-up names and numbers; do not paste real records]
 You should see: clauses quoted and marked, a short summary labelled not legal advice, a lawyer list, missing rules marked `[NEEDS: ...]`, a "not approved" label and a coverage line.
 
 ## 3. Settings (change by saying one sentence)
@@ -36,7 +35,7 @@ Style and order only. The checklist, playbook, fallbacks, signing and counsel ru
 
 Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
-**Needs to draft:** the contract text; the person's clause checklist; the approved Contract playbook; deal value and term. Without the playbook or checklist, do not compare: give only the plain summary (parties, dates, money terms, term and renewal) and questions for a lawyer, labelled not legal advice and not approved, and offer `sop-intake`.
+**Needs to draft:** the contract text; the person's clause checklist; the approved Contract playbook; deal value and term. Without the playbook or checklist, do not compare: give only the plain summary (parties, dates, money terms, term and renewal) and questions for a lawyer, labelled not legal advice and not approved,
 **Needs to send or approve:** Who may sign, and at what value; Approved legal language; When to involve counsel. Each must be approved by its owner; a rule only received or person-confirmed is labelled "received, not approved" and used for none of these. Missing or unapproved: mark `[NEEDS: ...]`, offer no fallback wording, name no signer or counsel route. A lawyer or authorized signer decides; this skill signs and sends nothing.
 
 ### Steps

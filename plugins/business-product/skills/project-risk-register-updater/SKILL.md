@@ -25,8 +25,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 **Needs to send or approve:** the project owner's approval of each change before the register is updated. Without it the list is a draft.
 
 ### Steps
-1. Name which company rules are present, missing or unconfirmed. `kit/sop-templates/product.md` has the questions.
-2. Use each risk's own register ID. A new risk gets a temporary ID marked "new". Merge the same risk mentioned in several updates into one row, naming every source.
+1. Name which company rules are present, missing or unconfirmed. 2. Use each risk's own register ID. A new risk gets a temporary ID marked "new". Merge the same risk mentioned in several updates into one row, naming every source.
 3. List new risks and issues, quoting the update line. A risk whose only update is a private item stays unchanged in the list with no reason given; the private count goes on its own line.
 4. For each existing risk, check closed, worse, better, new owner. Close a risk only when an update says that risk is resolved, and meets the definition of done where given.
 5. Score with the rules. Never lower a score without evidence quoted from an update.

@@ -27,7 +27,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 **Needs to send or approve:** n/a, this skill never publishes or schedules. A person approves every draft. The source must be one the person says is approved; if that is not stated, ask once and label every draft "source not confirmed approved" (in the person's language). Once the person says the source is approved, remove that label; every draft still stays "draft, not approved".
 
 ### Steps
-1. Name which company rules are present, missing or unconfirmed (voice, use cases and channels, email formatting; colors, fonts and logos only if a draft needs them). `kit/sop-templates/marketing.md` has the questions. Anything not approved is a gap to mark, not a reason to stop.
+1. Name which company rules are present, missing or unconfirmed (voice, use cases and channels, email formatting; colors, fonts and logos only if a draft needs them). Anything not approved is a gap to mark, not a reason to stop.
 2. Extract the 3 to 5 claims the piece actually makes. Quote each source line.
 3. For each channel, draft one version that keeps the claim and fits the length rule. Count the words.
 4. Keep names, numbers and quotes exactly as in the source.

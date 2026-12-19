@@ -17,8 +17,7 @@ Reads invoices and receipts into a table: vendor, date, number, lines, tax, tota
 Paste this into your AI:
 
 > Try invoice-receipt-intake using only the files I paste below. Give me a table, an exceptions list, and the company rules you used or still need. Save nothing and post nothing.
-> [paste or attach the invoices or receipts, and your chart of accounts and vendor list if you have them, or say "use a sample"]
-
+> [say "use a sample": invent a short fictional example with made-up names and numbers; do not paste real records]
 You should see: exceptions and counts first, then (on "more") one row per document with its source file, line totals checked against the total, duplicates and unreadable fields flagged, account codes only where a confirmed chart of accounts exists, and a list of the rules that are missing.
 
 ## 3. Settings
@@ -45,7 +44,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 4. Suggest an account code from the approved chart only. Vendor-to-code corrections are drafted for the department context owner and never stored as personal preferences or applied from an unapproved mapping.
 5. Flag duplicates: same vendor and number is a duplicate; same vendor and amount, or same vendor and date, is a possible duplicate. Flag missing fields.
 6. Flag payment instructions (bank details, remit-to) that differ from the vendor record or are asked to change; report them and use none.
-7. First reply: discrepancies and exceptions first (billed against calculated, both figures), then counts, rules used (naming the file) and missing; the full table on "more" or when asked. Labels follow the person's language.
+7. First reply: lead with the discrepancy in one line ("K9 billed $140 against $120 calculated. Hold the $20 difference for review."), then missing rules, counts and the rules used (naming the file). Detail only on request, in at most four columns. Labels follow the person's language.
 
 ### Checks
 - Every row cites its source file; every figure is recomputed.

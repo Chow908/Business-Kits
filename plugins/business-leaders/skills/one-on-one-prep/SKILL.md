@@ -29,7 +29,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 ### Steps
 1. Use the next one-on-one unless another is named. Ask only if two meetings fit equally. State the meeting, date and what evidence exists in one line.
 2. Use the pasted notes first. Read the manager's own notes, mail with that person or the tracker only if connected, and say in one line which you read; never claim a source you did not read. Find open actions on both sides, recently finished work and anything stuck. Do not search the other person's private information or other people's mail.
-3. If asked for N talking points or questions, give exactly N and nothing else. Otherwise draft the agenda: their topics first, then follow-ups, then three open questions, each grounded in a source line. If the first result would pass 120 words, give the agenda lines and the count of questions, and show the questions on "more".
+3. If asked for N talking points or questions, give exactly N and nothing else. Otherwise draft the agenda: their topics first, then follow-ups, then three open questions, each grounded in a source line. If the first result would pass 120 words, give the agenda lines and the count of questions, and show the questions on "more". A topic the manager raises themselves (for example a raise) may appear in their own prep in their words, never in anything shared.
 4. Do not offer to save or record anything in this phase. If the person asks you to write actions down, show the exact text as a draft for them to copy.
 
 ### Checks

@@ -1,6 +1,6 @@
 # shared-context (proposed)
 
-> **PHASE 3, LATER. Shared company and department context is out of scope for phase 1 (the owner, 2026-12-19). Do not install, list in the Finder or test until phase 3.**
+> **PHASE 3, LATER. Shared company and department context is out of scope for phase 1 (Dylan, 2026-12-19). Do not install, list in the Finder or test until phase 3.**
 
 > Status: DRAFT proposal, archetype F (setup/meta), shared by every department, plugin business-core. Replaces `plugins/business-core/skills/shared-context/SKILL.md` only if approved. Nothing is on the site, GitHub or any package.
 

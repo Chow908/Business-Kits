@@ -25,8 +25,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 **Needs to send or approve:** the approved "Vendor contract and renewal rules" and "Change control for live processes" before any note is called as following them, and the owner's decision on each vendor. Without them, name the rule, mark `[NEEDS: ...]`, list it at the top, and draft anyway.
 
 ### Steps
-1. Name which of the two company rules are present, missing or unconfirmed. `kit/sop-templates/ops.md` has the questions.
-2. One row per contract, one stable ID. Merge the same vendor listed twice, naming both sources.
+1. Name which of the two company rules are present, missing or unconfirmed. 2. One row per contract, one stable ID. Merge the same vendor listed twice, naming both sources.
 3. Notice deadline = renewal date minus notice period. Show the arithmetic and calendar assumption. Unknown notice period: write "unknown", never assume one, list it separately.
 4. Apply the look-ahead to the notice deadline, not the renewal date. List deadlines inside the window, soonest first, and any already passed marked "passed: check whether it renewed". Give a count of vendors outside the window and of those with unknown notice, on separate lines.
 5. Per vendor: cost, usage, alternatives only if the owner named them. Flag no owner, no usage, price increase (needs old and new price from a source).

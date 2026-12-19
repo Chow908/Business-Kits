@@ -25,7 +25,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 **Needs to send or approve:** a person's approval of any license removal, device recovery or purchase. Approved software list, asset tagging rules and role matrix are optional to draft; mark each missing one `[NEEDS: ...]`.
 
 ### Steps
-1. Name which of the three company rules are present, missing or unconfirmed (`kit/sop-templates/it.md`).
+1. Name which of the three company rules are present, missing or unconfirmed ().
 2. Match on normalised email. A name match with a different email is flagged, never matched.
 3. One stable ID per license seat and per device. Merge duplicate rows for the same person, naming both.
 4. Flag licenses assigned to leavers, unassigned, or held twice by one person for the same product. Flag devices with no owner or an inactive owner.

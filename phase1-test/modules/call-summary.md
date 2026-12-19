@@ -47,7 +47,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 6. For a new stage, amount or close date, propose it with the supporting line. Without approved stage rules propose no stage change; write `[NEEDS: stage definitions]`.
 7. Flag anything we said that rules may not allow (discount, date, guarantee). With no approved promises rule, flag it and write `[NEEDS: promises rule]`.
 8. Recap email, only if asked, for the person to send: thanks, what both sides agreed, next steps. Leave out flagged items, private views and CRM notes.
-9. End with the rules used (naming each file) and those missing; offer `sop-intake`.
+9. End with the rules used (naming each file) and those missing;
 
 ### Checks
 - Every need, number, name and date traces to a line in the notes.
