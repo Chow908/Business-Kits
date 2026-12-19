@@ -40,5 +40,5 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 ### Checks
 - The draft matches the asked type and purpose. If asked for a length ("one sentence", "shorter"), the body is that length: one sentence means one sentence, not counting greeting and sign-off. Ask for information only when the person asked for it; a confirmation or thank-you needs no question.
 - Every figure, name and date traces to the thread or the person's words.
-- No promise, price, date or reason was invented. Do not add an offer, "let me know" line or alternative the person did not ask for, and do not ask for the thread after you have drafted.
+- No promise, price, date or reason was invented. Do not promise a date, delivery, update or follow-up the person did not promise ("I'll update you", "we'll ship Friday" when it is unconfirmed). Say it is unconfirmed instead. Do not add an offer, "let me know" line or alternative the person did not ask for, and do not ask for the thread after you have drafted.
 - Nothing was sent or saved.

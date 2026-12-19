@@ -44,7 +44,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
    - **Set aside:** a count of what others handled or was superseded.
 7. **Private items** (confidential, legal, HR, health, pay): "N private items". Never the kind, a name or a hint.
 8. **Coverage:** per source, the interval, and what was not checked. Sent mail alone shows promises with completion unknown. A missing source never proves nobody replied. End with one optional tap naming the source not yet read.
-9. **Offer one adjustment** (the most valuable). One-time changes are shown, not saved. Save only a confirmed difference.
+9. Mention one adjustment the person could ask for in a sentence. Do not offer to save or act. A one-time change is shown, not saved.
 
 ### Checks
 Recompute every count and show it as its parts. Check dates and weekdays. Never claim a save, send or schedule succeeded without confirmation. Do not save message content.

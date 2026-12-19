@@ -29,7 +29,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 ### Steps
 1. Frame the decision, decider and deadline in two lines. A missing deadline is `[NEEDS: decision date]`.
 2. List costs (one-off and yearly) and benefits (money, hours, risk reduced) per option. Each number names its source or is labelled "estimate". Convert monthly and yearly figures to the same unit before adding.
-3. Compare options in a table: total cost, yearly benefit, payback in months and ROI. Show the arithmetic and state the formula for each measure. Estimated benefits get a low and a high case. If only one estimate is given, show that single figure labelled estimate and ask once for a low and a high; never create a range. Payback = one-off cost divided by (monthly benefit minus monthly cost); ROI = (year-one benefit minus year-one cost) divided by year-one cost.
+3. Compare options in a table: total cost, yearly benefit, payback in months and ROI. Show the arithmetic and state the formula for each measure. Estimated benefits get a low and a high case. If only one estimate is given, show that single figure labelled estimate and ask once for a low and a high; never create a range. Never divide by zero: if monthly benefit minus monthly cost is zero or negative, write "no payback" and show the negative ROI. Recompute every figure after any correction. Payback = one-off cost divided by (monthly benefit minus monthly cost); ROI = (year-one benefit minus year-one cost) divided by year-one cost.
 4. Pre-mortem on the recommended option: the top three risks and what would reduce each.
 5. Show the options and payback first; draft the recommendation and the ask in three sentences. The full one-page case and the risks show on "more".
 

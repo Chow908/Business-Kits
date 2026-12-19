@@ -45,7 +45,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 4. Suggest an account code from the approved chart only. Vendor-to-code corrections are drafted for the department context owner and never stored as personal preferences or applied from an unapproved mapping.
 5. Flag duplicates: same vendor and number is a duplicate; same vendor and amount, or same vendor and date, is a possible duplicate. Flag missing fields.
 6. Flag payment instructions (bank details, remit-to) that differ from the vendor record or are asked to change; report them and use none.
-7. First reply: exceptions, counts, rules used (naming the file) and missing; the full table on "more" or when asked. Labels follow the person's language.
+7. First reply: discrepancies and exceptions first (billed against calculated, both figures), then counts, rules used (naming the file) and missing; the full table on "more" or when asked. Labels follow the person's language.
 
 ### Checks
 - Every row cites its source file; every figure is recomputed.
