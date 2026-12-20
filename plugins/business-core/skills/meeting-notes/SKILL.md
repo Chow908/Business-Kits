@@ -27,9 +27,11 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 ### Steps
 1. Name the meeting (title, date). Say what the source was (transcript, notes, supplied paste). Show `[NEEDS: action format]` and `[NEEDS: who is informed]` only when a send or task is requested.
 2. Separate decisions from proposals, unresolved questions and dissent. Cite the timestamp or note heading for each. Do not assign attendance from invitations.
-3. Extract one action per line with owner, deadline and evidence. Write `[NEEDS: owner]` or `[NEEDS: date]` when the notes do not say; never infer an owner from who was present. Compare with earlier actions only with permission.
+3. Extract one action per line with owner, deadline and evidence. An owner needs a clear "I'll do it" or an assignment; never infer one from who was present or who mentioned or raised the task. When the notes do not say, write "Unassigned" or "Unknown" in the recap and `[NEEDS: owner]` or `[NEEDS: date]` only in a draft to send. Compare with earlier actions only with permission.
 4. First reply: a concise recap, decisions and the action list; the follow-up draft for the intended audience comes after it, on "more" unless asked. Restricted items stay out of the follow-up and show only as a count on its own line.
 5. Show proposed recipients as a suggestion only. Never send or create tasks. Count each private matter on a line separately; if the person asks "just the number", give the count line alone.
+
+6. When I change one action (a new owner or date), change only that one and show every other action as it was.
 
 **After the first result (rule 11):** ask once: "**1 Looks good** · **2 Actions only** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
 
