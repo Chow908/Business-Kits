@@ -45,6 +45,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 7. Package an index: control, evidence, date, owner, gap.
 8. Hold. Nothing is shared, sent or altered.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Only missing evidence** · **3 Something else**". Repeats: when rule 11 allows, offer "**1 Yes, the 1st of each month at 9:00** · **2 Not now** · **3 Something else**".
+
 ### Checks
 Every covered control cites a file and date. Stale and missing listed. No answer exceeds its evidence. Counts (covered, stale, missing, unrated) recomputed as parts of the same kind. Each draft names the rule it followed, or says none was provided. Never claim a share or save succeeded without confirmation.
 

@@ -43,6 +43,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 5. Show any notice deadline with the arithmetic and calendar assumptions; flag uncertain dates.
 6. Hold. Never update a live register, send a notice or decide to renew. Draft a handoff to `vendor-renewal-tracker` only after the person says legal review is done.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Only dates and renewals** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 Every field has a quote and a cite, or "not stated". Dates match the document. Amendment order checked against dates. Deadline arithmetic shown. Nothing written or sent. If asked what the private items are, say you show them only as a count, and offer the row without them. Never claim a save or send succeeded without confirmation.
 

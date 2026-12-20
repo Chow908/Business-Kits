@@ -34,6 +34,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 6. If the objection is fair, say so and suggest what can honestly be offered, including walking away.
 7. Competitor claim with no source: leave it out and offer a question for the customer.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Shorter reply** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every fact has a source the person can open.
 - Any discount, date or term names the allowing rule.

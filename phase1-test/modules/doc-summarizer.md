@@ -44,6 +44,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 4. Contract, legal opinion, or any text where exact wording matters: high-level only, say "read the original before relying on or signing this", give no legal advice, and point to `contract-review-checklist` for a review.
 5. Large file and the company uses a shared folder: offer a short note that links to the original. Ask before filing. Never copy the original into the shared folders.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Shorter, five bullets** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every key point, figure, name and date traces to a page or section in the document.
 - Nothing the document does not contain is added; unclear points are marked `[NEEDS: ...]` or "not stated".

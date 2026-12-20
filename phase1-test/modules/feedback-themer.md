@@ -47,6 +47,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 6. Write one page: top themes, trend against the previous period only if supplied, and what is unclear.
 7. End with the company rules used (naming the file) and any missing.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Top three themes only** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Theme counts plus unthemed equal the items used. Private items are set aside on their own line, and the reply says how many were pasted, used and set aside.
 - Every quote appears in the feedback, edited only by `[removed]` marks.

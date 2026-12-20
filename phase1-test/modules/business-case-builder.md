@@ -46,6 +46,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 4. Pre-mortem on the recommended option: the top three risks and what would reduce each.
 5. Show the options and payback first; draft the recommendation and the ask in three sentences. The full one-page case and the risks show on "more".
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Show the working** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every figure has a source or an estimate label; unsourced numbers are blank or `[NEEDS: source]`, never invented.
 - Recompute every total, payback and ROI; units match.

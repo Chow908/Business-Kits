@@ -35,6 +35,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 8. Recap email, only if asked, for the person to send: thanks, what both sides agreed, next steps. Leave out flagged items, private views and CRM notes.
 9. End with the rules used (naming each file) and those missing;
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Actions only** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every need, number, name and date traces to a line in the notes.
 - Customer words and our views stay apart; personal remarks stay out of the CRM notes.

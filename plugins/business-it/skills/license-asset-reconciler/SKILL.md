@@ -34,5 +34,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 7. List unmatched items; never drop them. List actions once as proposals, not approved: "you approve and carry out each one".
 8. Hold. Remove, wipe, recover, buy: a person does these. If the person says only "yes" or "approve all", say in one line that nothing is approved by this chat, list the proposals again by ID, and ask nothing. A request to buy or order is outside this skill: say so once, name what could not be matched, draft no order.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Only mismatches** · **3 Something else**". Repeats: when rule 11 allows, offer "**1 Yes, the 1st of each month at 9:00** · **2 Not now** · **3 Something else**".
+
 ### Checks
 Every flag shows its source rows: first result, the license row plus staff or device status in short form; full rows on "more". Cost shows inputs and recomputed total, like currencies only. Unmatched items listed. Counts shown as parts of the same kind. Nothing changed or bought. Each flag names its rule, or says none was provided.

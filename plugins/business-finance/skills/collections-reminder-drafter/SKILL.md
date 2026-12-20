@@ -35,6 +35,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 6. First reply: counts, draft total, rules missing, first draft; other drafts on "more". Send list: customer, invoices, total, tier, status (draft, held, needs rule).
 7. Recompute every total: a customer's total adds that customer's listed invoices; the draft total covers drafted invoices only, held ones counted apart.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Friendlier tone** · **3 Something else**". Repeats: when rule 11 allows, offer "**1 Yes, Mondays at 10:00** · **2 Not now** · **3 Something else**".
+
 ### Checks
 - Amounts, dates and numbers match the export.
 - Held, disputed and plan customers are excluded and listed.

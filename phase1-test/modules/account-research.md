@@ -48,6 +48,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 7. Write up to three ways we might help, each tied to a fact above and labelled a guess.
 8. End with three questions and what could not be found. When sources disagree, show both with dates. A question may rest on a "not found" item if marked as such.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Shorter, five lines** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every fact has a source and a date; guesses are kept apart from facts.
 - People appear by work role only. Personal details found in a source (home, family, health, finances) appear only as "N private items set aside" on their own line; the person they concern is listed only if a separate work source names them.

@@ -46,6 +46,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 7. Show the top risks and risks with no owner. If no scoring rules were given, say the top risks cannot be ranked and list only the unowned risks. If "Who is informed" is given, name who a change touches, as information for the owner only.
 8. Hold. The register is never written. Notifying anyone is out of scope. When the owner names the approved changes, show them as entry lines for the owner to enter, labelled draft; a bare yes covers only the one change just shown.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Only high risks** · **3 Something else**". Repeats: when rule 11 allows, offer "**1 Yes, Fridays at 14:00** · **2 Not now** · **3 Something else**".
+
 ### Checks
 Every change cites an update line. Top risks show owners. Unowned risks listed. Counts (new, closed, worse, better, unowned) recomputed as parts. Missing rules listed at the top. Never claim the register was updated.
 

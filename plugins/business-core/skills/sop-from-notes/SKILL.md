@@ -34,6 +34,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 6. Add exceptions and who to ask. If a safety or quality gate rule exists and the notes skip it, say so.
 7. Output the SOP, the owner's questions, and the rules used or missing. State owner and "Draft" for version unless the company's numbering rule gives one. Show the removed-private count on its own line; if asked to add one back, decline in one line. If the SOP will not fit the word limit, show each step on one line and say "more" shows the rest.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Fewer steps** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every step has a done condition or is listed as a question.
 - No step, tool, name or time that is not in the notes.

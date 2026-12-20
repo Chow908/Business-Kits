@@ -35,6 +35,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 7. Add a one-line CRM note: why now and what was drafted. Write nothing to the CRM.
 8. Show lead, why now, draft, and the rule each draft followed. Name the rest as a count; "more" shows them. A text counts as approved only after that text has been shown in full in this chat, and only when the person names it; ask once per text or per named group of texts.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Shorter** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every draft quotes a detail that exists in the notes.
 - No price, discount or date outside the inputs.

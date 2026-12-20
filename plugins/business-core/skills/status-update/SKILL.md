@@ -33,6 +33,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 4. Me: completed work, next action, help needed. My team: outcomes by workstream, dependencies, blockers waiting for the manager, decisions needed. Operations: volumes, backlog, exceptions, and variance against approved targets, with units and dates.
 5. Open with one line saying what the period was about, then a short draft in plain sentences with a verb, with owner, due date and source link per item, each date shown once with any doubt on the item; never reduce an item to a bare count. Where there is no link or due date, state the source once for the whole draft (for example "source: pasted notes") and write "no due date given" only for items that need one. Mark each result as measured or estimated.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Shorter, for an executive** · **3 Something else**". Repeats: when rule 11 allows, offer "**1 Yes, Fridays at 14:00** · **2 Not now** · **3 Something else**".
+
 ### Checks
 - Every figure, name and date matches its source. Say in one plain sentence what you did not check; do not use label lines such as "Mode:", "Counts:" or "Not checked:". A claim resting only on the person's word carries "(per you)".
 - Totals recomputed; different kinds of count stay on separate lines.

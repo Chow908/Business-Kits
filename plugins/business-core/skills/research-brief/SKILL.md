@@ -32,6 +32,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 6. Comparison: a table of the attributes asked for. Where a source is silent, write "not in sources" in the cell; never estimate.
 7. Hold the brief. The skill never saves, shares or sends it; if asked, say the person does that.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Key findings only** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every figure, quote, name and claim traces to a named source or is marked unchecked.
 - No market share, quote or feature was invented; no unapproved source used.

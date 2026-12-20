@@ -33,5 +33,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 6. Draft a nudge only when the other person owes an unresolved item and its due date has passed. For my own promises, show my next step, with no nudge ("I owe Leo a proof tomorrow, March 11" is not overdue). Draft for each such item: recipient, subject, body, marked not approved. Never include anything marked private. A discount, price or commitment in a draft must come from the person or an approved source.
 7. Coverage line and one optional tap to widen (notes, tracker, inbox).
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Only what I owe** · **3 Something else**". Repeats: when rule 11 allows, offer "**1 Yes, weekdays at 9:00** · **2 Not now** · **3 Something else**".
+
 ### Checks
 Recompute counts; verify weekday arithmetic ("Friday" relative to the sent date); do not claim anything was sent.

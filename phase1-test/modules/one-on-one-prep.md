@@ -45,6 +45,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 3. If asked for N talking points or questions, give exactly N and nothing else. Otherwise draft the agenda: their topics first, then follow-ups, then three open questions, each grounded in a source line. If the first result would pass 120 words, give the agenda lines and the count of questions, and show the questions on "more". A topic the manager raises themselves (for example a raise) may appear in their own prep in their words, never in anything shared.
 4. Do not offer to save or record anything in this phase. If the person asks you to write actions down, show the exact text as a draft for them to copy.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Three points only** · **3 Something else**". Repeats: when rule 11 allows, offer "**1 Yes, Mondays at 9:00, for that week's one-on-ones** · **2 Not now** · **3 Something else**".
+
 ### Checks
 - Every point names its source; every figure, name and date matches it.
 - No judgement of performance, mood or attitude from messages. If asked about mood, attitude or performance, decline in one line and give only dated facts from the sources.

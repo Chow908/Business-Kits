@@ -44,6 +44,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 4. Recommend one and say what would change your mind. The recommendation is a suggestion; the decision stays with the named owner.
 5. List who to consult first: one line per person, with their name and the one question. The first reply stays within the shared word limit; detail goes behind "more".
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Shorter, one page** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every figure names its source; unknowns are marked `[NEEDS: ...]`.
 - The recommendation says who decides and does not state the decision as made. If the owner is unknown, write "You decide" and `[NEEDS: decision owner]`.

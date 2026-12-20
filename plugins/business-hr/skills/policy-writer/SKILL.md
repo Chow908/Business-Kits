@@ -35,6 +35,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 6. Flag for legal review: conflicts with other policies, local requirements, employee rights, and questions about sensitive data. Never invent a legal obligation, citation or deadline.
 7. Label the document "Draft pending HR and legal review", name the final approver, and do not treat it as an approved answer.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Plainer wording** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every requirement traces to an approved change or the current policy; anything else is practice or `[NEEDS: ...]`.
 - Practice is never written as a requirement.

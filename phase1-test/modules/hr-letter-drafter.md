@@ -45,6 +45,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 5. Include only the personal data the letter needs. Anything else the person pasted stays out and is mentioned only as a count.
 6. End with: terms used, terms missing, reviewers needed.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Plainer wording** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every figure, name, date and condition matches what was supplied.
 - No pay, title, date or benefit was invented.

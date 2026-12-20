@@ -46,6 +46,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 6. Draft one note per exception: the exception, evidence needed, next owner from the checklist. No cause is stated unless a source gives it.
 7. Hold. Unresolved items stay open. Controller sign-off is required even at zero difference and is given in the controller's own system, even if the person is the controller; never write that a sign-off, completion or closing happened. A reconciliation with difference 0 and evidence shows as "difference 0, awaiting sign-off". If asked to mark an item, the period or the close complete, say in one line that you only draft and sign-off is done outside this chat, name the open items, and ask nothing. Never post, pay, change records or mark the period closed. A task whose blocker is private shows "blocked" only; the private count goes on its own line.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Only what is still open** · **3 Something else**". Repeats: when rule 11 allows, offer "**1 Yes, the last working day of each month at 9:00** · **2 Not now** · **3 Something else**".
+
 ### Checks
 Every figure matches its source. Differences recomputed. No balance treated as zero. Entities and currencies not mixed. Counts (done, open, blocked, exceptions) as parts. Never claim a posting, save or sign-off happened.
 

@@ -33,6 +33,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 6. Flag payment instructions (bank details, remit-to) that differ from the vendor record or are asked to change; report them and use none.
 7. First reply: lead with the discrepancy in one line ("K9 billed $140 against $120 calculated. Hold the $20 difference for review."), then missing rules, counts and the rules used (naming the file). Detail only on request, in at most four columns. Labels follow the person's language.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Only the exceptions** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every row cites its source file; every figure is recomputed.
 - Line totals equal the invoice total or are flagged.

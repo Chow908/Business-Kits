@@ -32,6 +32,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 4. Classify using the playbook's own rules. Green means likely standard only; yellow means deviation or uncertainty for counsel; red means material risk for full legal review. If the playbook is silent on a point, mark it unknown and do not classify on it.
 5. Report: playbook version, classification with reasons, clause comparison, open questions, reviewer. If evidence is missing, withhold the classification. Classification words and labels follow the person's language.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Only the issues** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every reason quotes a clause and a location.
 - No number or standard appears that is not in the playbook.

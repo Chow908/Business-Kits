@@ -32,5 +32,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 5. Draft the note from the decision template and name the template. A duplicate becomes a change note to the existing entry, never a second copy.
 6. Hold. Never edit the approved log or file anything. Hand the draft entry to the log's owner. If no log exists, suggest a log name as text and wait for a yes; create nothing.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Only open decisions** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 Each decision has a source, a date or "no date", and an owner or "no owner". Recompute counts (new, duplicate, unconfirmed, no owner) as parts. The approved log was not edited. No decision was invented. Never claim a save or filing succeeded without confirmation.

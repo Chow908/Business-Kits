@@ -34,6 +34,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 6. A pasted resume or candidate notes are not scored or ranked. Say so, and use none of their content.
 7. Hold the set. Sending to a panel or an applicant system needs its own yes.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Fewer questions** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every question names its must-have.
 - No question probes a protected trait.

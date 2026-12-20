@@ -46,6 +46,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 5. Vendor draft: strip internal comments and internal identifiers, and mark it "for review before sharing".
 6. First reply: the page in about 120 words above the coverage line; "detailed timeline" shows the rest.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Shorter, for a manager** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every time, figure, name and test result traces to a ticket line.
 - Reported and verified stay separate; no cause or severity is stated as fact.

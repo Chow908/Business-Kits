@@ -46,6 +46,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 5. Take voice from brand notes or examples for this audience; otherwise plain, labelled unvoiced.
 6. End with a short note: template used, facts used, gaps.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Shorter** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - The document type matches what was asked.
 - Every price, term, date and name traces to the brief.

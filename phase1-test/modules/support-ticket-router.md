@@ -49,6 +49,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 6b. For each urgent ticket, write "a person must be told now; I cannot notify anyone" once.
 7. Never learn routing personally. Draft ticket-to-team corrections for the department context owner.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Only urgent tickets** · **3 Something else**". Repeats: when rule 11 allows, offer "**1 Yes, weekdays at 9:00** · **2 Not now** · **3 Something else**".
+
 ### Checks
 - Every ticket has a category, urgency and owner, or a flag.
 - Category counts plus flagged tickets equal the tickets received.

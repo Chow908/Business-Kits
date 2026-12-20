@@ -48,6 +48,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 6. Propose one action per deal: update, merge, close-lost, or ask the owner.
 7. Reconcile: flagged deals plus clean deals equals the export's row count.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Only deals needing action** · **3 Something else**". Repeats: when rule 11 allows, offer "**1 Yes, Mondays at 9:00** · **2 Not now** · **3 Something else**".
+
 ### Checks
 - Every flagged deal names the rule it broke, and the rule file behind it.
 - Proposed merges show both records.

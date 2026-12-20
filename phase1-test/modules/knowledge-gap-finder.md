@@ -47,6 +47,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 5. Mark every fact an expert must confirm. Name the rule behind each draft.
 6. Recompute cluster counts; clusters plus private items set aside must equal the tickets read, with the private count shown only on its own line.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Top five gaps only** · **3 Something else**". Repeats: when rule 11 allows, offer "**1 Yes, the 1st of each month at 9:00** · **2 Not now** · **3 Something else**".
+
 ### Checks
 - Each gap shows its ticket count; counts recomputed; tickets that fit two clusters are counted once.
 - Drafts reuse approved agent answers; no new claim, no commitment known issues forbid.

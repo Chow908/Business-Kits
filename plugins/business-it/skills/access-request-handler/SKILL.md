@@ -35,6 +35,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 5. Reply to the requester, shown on "more": what is proposed, what needs whose approval, what is open. No dates, promises or "done" wording.
 6. Missing or unapproved rules: mark `[NEEDS: ...]`, warn at the top, Never invent a rule.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Decision points only** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every line names the system and the approver. The requester is never the approver, including a manager requesting for a report.
 - Extras are flagged against the role list, never waved through because the request sounds routine.

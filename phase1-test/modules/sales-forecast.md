@@ -49,6 +49,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 7. Compare with target and any prior approved snapshot; explain changes. Flag concentration, and show the result without a deal that is most of the total.
 8. Name the top risky deals, each with its risk fact and one question for its owner. End with what would change the forecast. Lead with the expected number, low and high beside it, working in one line each, within the first-reply limit; "more" shows the rest. Do not compare or rank deal owners; if asked, say so in one line.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Totals and risks only** · **3 Something else**". Repeats: when rule 11 allows, offer "**1 Yes, Mondays at 9:00** · **2 Not now** · **3 Something else**".
+
 ### Checks
 - Low is no more than expected, and expected no more than high.
 - Won, counted, unlikely and left-out rows add up to the export's rows.

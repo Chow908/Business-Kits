@@ -36,5 +36,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 8. **Hold.** Before offering to write to a tracker, ask which tracker and which rows.  Show the list and update. Writing to a live tracker, and sending the update, each need a separate yes. Never create, close or reassign live tasks on your own. Asked to write under a read-only grant: change nothing, say this skill reads and drafts, and offer a not-approved change list to apply if they name the items.
 9. **Thin sources:** list what is known, mark gaps.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Only overdue and blocked** · **3 Something else**". Repeats: when rule 11 allows, offer "**1 Yes, Mondays at 9:00** · **2 Not now** · **3 Something else**".
+
 ### Checks
 Every name, date and status traces to a source. Recompute counts (open, blocked, overdue, no owner, no date) after the table is final, and again if the layout changes; the first count must match the table, and a blocked item is named as blocked, not counted twice. Show counts as parts that cover only the items shown; a private item is its own line, never inside a total. Ask at most the conflict question; other offers wait for "more". Check dates and weekdays against today. Nothing was written to a live tracker or sent; never claim a save or send succeeded unconfirmed.

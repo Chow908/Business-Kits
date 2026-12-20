@@ -33,5 +33,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 7. Draft a reminder per person. Every per-person reminder batch ends with "[NEEDS: confirm this list is current before sending]", with no reason given. Escalations to managers or HR are listed separately and drafted only on request.
 8. Completion report by policy: signed over required, as counts.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Only who has not signed** · **3 Something else**". Repeats: when rule 11 allows, offer "**1 Yes, Mondays at 9:00** · **2 Not now** · **3 Something else**".
+
 ### Checks
 Each "missing" row cites roster and record. Percentages recomputed from counts. Escalations listed apart. No one is marked signed or sent a reminder. Each draft names the rule it followed, or says none was provided.

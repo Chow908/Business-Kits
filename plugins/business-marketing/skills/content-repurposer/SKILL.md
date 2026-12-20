@@ -34,6 +34,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 5. List anything in a draft that is not in the source (calls to action, hashtags, framing). Do not add claims, statistics or quotes.
 6. Return one table: channel, draft, claim numbers used. Name the rule files once, below the drafts, or "none provided".
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Fewer channels** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every claim in a draft maps to a source line.
 - Each draft meets its channel's length rule.

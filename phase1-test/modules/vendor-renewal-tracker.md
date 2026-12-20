@@ -45,6 +45,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 6. Show the deadline list first. Draft decision notes one at a time, starting with the soonest deadline, or all on "notes". Each note: options renew, renegotiate or cancel, status "awaiting owner". Write a recommendation only after the person confirms the decision for that vendor; otherwise `[NEEDS: your decision]`. A decision stated by someone other than the named owner is recorded as "stated by <person>; owner <name> to confirm" and the note stays `[NEEDS: owner's decision]`.
 7. Hold. Never cancel, renew, pay or contact a vendor.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Only renewals due soon** · **3 Something else**". Repeats: when rule 11 allows, offer "**1 Yes, the 1st of each month at 9:00** · **2 Not now** · **3 Something else**".
+
 ### Checks
 Every deadline shows its arithmetic. Sort order is by notice deadline. Costs recomputed; totals add only like currencies. Unknown notice periods flagged. Each note names its company rule, or says none was provided. Never claim an action happened.
 

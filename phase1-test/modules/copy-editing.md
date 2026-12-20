@@ -48,6 +48,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 6. Longer work: use `references/copy-editing-detail.md` for the sweeps.
 7. Translation: label it a machine draft that needs a fluent reviewer, in the person's language; show uncertainty, never call it certified or official.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Lighter edit** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Prices, dates, figures, names, quotes, qualifiers and disclaimers match the original exactly; list any that are present, unchanged.
 - Every change appears in the edit list; nothing is applied silently.

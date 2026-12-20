@@ -37,6 +37,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 5. Offer one alternative opening or closing only if the email is sensitive: a decline, complaint, dispute or anything with money or a deadline at stake. An apology or goodwill line only if the person asked for it or it is in the thread; otherwise `[NEEDS: apology wording]`.
 6. Close with one line: tone sources used, or "none, neutral".
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Shorter** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - The draft matches the asked type and purpose. If asked for a length ("one sentence", "shorter"), the body is that length: one sentence means one sentence, not counting greeting and sign-off. Ask for information only when the person asked for it; a confirmation or thank-you needs no question.
 - Every figure, name and date traces to the thread or the person's words.

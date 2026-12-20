@@ -47,6 +47,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 6. List every link for a person to check. The assistant does not verify them.
 7. Hold the draft. Loading it into a mail tool needs its own yes.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Shorter** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every item is approved or a placeholder.
 - No story, quote or result was invented.

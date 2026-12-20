@@ -31,6 +31,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 4. Write a short summary: largest movers first, what is over, what is under. Give a cause only if the person's notes give it, and cite that note. Otherwise ask for all missing causes in one combined question, never one per line.
 5. Draft a workbook comment only if asked, as text for the person to paste. A request to write into the workbook or approve spending is declined in one line, with an offer to draft the comment text.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Only the big differences** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every variance is cited to its source figures; amounts and percents are recomputed.
 - No cause, forecast or one-off claim appears that the notes do not contain.

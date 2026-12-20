@@ -32,6 +32,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 4. Specify the rollback trigger, decision deadline, responsible person, restore plan and recovery checks. List each missing rollback item as one `[NEEDS]` line group, "rollback owner, deadline, recovery checks", counted once.
 5. List approvals and evidence still needed. Missing rollback or testing is a blocker. Keep status Proposed. If asked to approve or schedule, say you only draft and the named approver does it.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Risks first** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Window has a date, time zone and expected interruption, or a `[NEEDS: ...]`.
 - Rollback and testing are present, or flagged as a blocker; never softened to a warning.

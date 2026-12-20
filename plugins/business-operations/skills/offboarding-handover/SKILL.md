@@ -33,6 +33,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 5. Draft the access and ownership checklist (accounts, owners, meeting organizers) for a person to carry out on the last day, using the access and role matrix for this only.
 6. Output pack, change list, annex, checklist. Nothing is moved, deleted or revoked.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 Only open items** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every owned item is in the pack, the annex or the personal-exclude list.
 - Pack items are shareable under the approved rule; no pay, health, discipline or legal content in the pack.

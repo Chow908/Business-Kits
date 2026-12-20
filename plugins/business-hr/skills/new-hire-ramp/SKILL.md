@@ -33,6 +33,8 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 5. List access and equipment as a checklist for a person to raise.
 6. The first result is the week plan with its reading; show the welcome and access checklist on "more" or when asked. A general "approve it all" is not approval: record only the items the person names. Only if the person supplied a baseline, show a before-and-after time to useful work, labelled as a planning assumption.
 
+**After the first result (rule 11):** ask once: "**1 Looks good** · **2 First week only** · **3 Something else**". This skill doesn't repeat: never offer a schedule.
+
 ### Checks
 - Every day has a read, a meeting or a piece of work, with an owner.
 - Every reading item cites an approved SOP section or decision-log entry; where none exist, the gap is shown and the manager warned.
