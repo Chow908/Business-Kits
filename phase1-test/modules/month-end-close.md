@@ -9,6 +9,7 @@ Tracks each close task with owner, deadline, evidence, status and blocker. Shows
 
 **Good for:** small finance teams closing each month from a checklist and spreadsheets.
 **Reads:** the period, your approved close checklist, balances and statements you paste or grant (read-only).
+**Where to get it:** QuickBooks Online: Reports > Profit and loss, Balance sheet and Trial balance > Export. Xero: Reporting > the same three reports > Export. Menu names can change by version; if yours differs, search the tool's help for "export".
 **Never:** posts an entry, pays, changes records, marks the period closed, or treats a missing balance as zero.
 **Not for:** posting journal entries, closing the books, or variance commentary (use `budget-variance-summary`).
 

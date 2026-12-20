@@ -23,7 +23,7 @@ Style only. Scope, sources, owners, dates, figures and what counts as done are n
 
 Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 
-**Needs to draft:** the scope (Me, My team or Operations), the period, and at least one source: the last approved update, a named report, project records or pasted notes. Operations also needs approved targets; without them, show volumes and backlog and mark variance `[NEEDS: approved targets]`.
+**Needs to draft:** the scope (Me, My team or Operations), the period, and at least one source: the last approved update, a named report, project records or pasted notes. Operations also needs approved targets; without them, show volumes and backlog and say "approved targets not given; ask the owner" instead of showing variance.
 **Needs to send or approve:** n/a, this skill never sends or posts. The person reviews the draft and chooses where it goes.
 
 ### Steps
@@ -31,7 +31,7 @@ Shared rules apply (phase 1 core: see `Shared rules - phase 1 core (draft).md`).
 2. Read granted sources: last weekly report, current project records, dated updates. Read prior sent updates only with permission. A sent update shows what was reported, not that work finished.
 3. Merge shared work into one line per item, keeping each owner. List missing contributors as "no update found", never as done. List stale figures and conflicting reports with both sources.
 4. Me: completed work, next action, help needed. My team: outcomes by workstream, dependencies, blockers waiting for the manager, decisions needed. Operations: volumes, backlog, exceptions, and variance against approved targets, with units and dates.
-5. Give a short draft with owner, due date and source link per item. Where there is no link or due date, state the source once for the whole draft (for example "source: pasted notes") and write "no due date given" only for items that need one. Mark each result as measured or estimated.
+5. Open with one line saying what the period was about, then a short draft in plain sentences with a verb, with owner, due date and source link per item, each date shown once with any doubt on the item; never reduce an item to a bare count. Where there is no link or due date, state the source once for the whole draft (for example "source: pasted notes") and write "no due date given" only for items that need one. Mark each result as measured or estimated.
 
 ### Checks
 - Every figure, name and date matches its source. Show checks only as one "Not checked:" line inside the coverage line, not as a list; flag anything unverified there.

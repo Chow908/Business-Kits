@@ -9,6 +9,7 @@ Drafts a change record from your plan: what changes and why, what it touches, th
 
 **Good for:** small IT setups where changes happen on the fly and nothing is written down.
 **Reads:** your change plan, your approved change process and risk matrix. Only what you paste or grant.
+**Where to get it:** ConnectWise Manage: Service Desk > Tickets (or Projects), filter to change tickets, then the grid's export to CSV. Or paste your change plan. Menu names can change by version; if yours differs, search the tool's help for "export".
 **Never:** schedules, runs, approves or announces a change, or makes any change to a system.
 **Not for:** making the change, emergency approvals, or deciding who may approve.
 

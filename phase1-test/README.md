@@ -17,3 +17,6 @@ This repository exists so reviewers and other AI agents can test the drafts. It 
 Tests so far used one model family, one run per case, scored by the author, with cases the author tuned against. Nothing has run on a hosted assistant with real connected sources, and no human has used the skills. Treat results as a floor for failures, not proof of safety. Skills in HR, legal and finance need a host that filters private records first.
 
 Licence: see `LICENSE`.
+
+## Latest review packet
+See `review-packet-2026-12-21.md` (what changed since the last review, evidence, open questions, prompts for ChatGPT and the Claude duet). Shared rules are now nine; rule 9 is "Write like a person".

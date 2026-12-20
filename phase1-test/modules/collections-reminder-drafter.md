@@ -9,6 +9,7 @@ Takes your overdue invoices, groups them by customer and age band, and drafts on
 
 **Good for:** small firms where chasing late payers is irregular and awkward.
 **Reads:** the aged receivables export, your reminder tiers and wording, payment terms and contact notes. Only what you paste or grant.
+**Where to get it:** QuickBooks Online: Reports > Accounts receivable aging detail > Export. Xero: Reporting > Aged receivables detail > Export. Menu names can change by version; if yours differs, search the tool's help for "export".
 **Never:** sends, adds fees, threatens, mentions collections agencies, writes off debt, or contacts a customer on hold.
 **Not for:** disputed or legal debts, payment plans, agency hand-off, write-offs or late fees. A person handles those.
 

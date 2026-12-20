@@ -9,6 +9,7 @@ Checks a joiner, mover or leaver request against the role's standard access. Sho
 
 **Good for:** IT leads and office managers who handle access requests ad hoc by email or chat.
 **Reads:** only what you paste or grant: the request, the role access list, the person's current access, and your IT rules (access matrix, password/MFA/device rules, data classification).
+**Where to get it:** Microsoft 365 admin center: Users > Active users > Export users (CSV, includes licences); group members: Teams & groups > Active teams & groups > open the group > Members. Entra admin center: Users > All users > Download users. Menu names can change by version; if yours differs, search the tool's help for "export".
 **Never:** grants, changes, disables or removes access; handles passwords or codes; sends anything. A person makes every change after the system owner approves.
 **Not for:** admin rights, password resets, or HR decisions about a person.
 

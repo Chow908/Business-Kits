@@ -9,6 +9,7 @@ Reads a CRM export and flags deals with no activity past their stage's allowed d
 
 **Good for:** sales leads before a forecast or a pipeline review.
 **Reads:** the CRM deals export, your stage definitions and hygiene rules, and today's date. Only what you paste or grant.
+**Where to get it:** Your CRM: Deals (or Opportunities) > filter to open deals > Export (HubSpot: CRM > Deals > Export; Salesforce: Reports > run a deals report > Export). Menu names can change by version; if yours differs, search the tool's help for "export".
 **Never:** edits the CRM, closes or merges a deal, hides a stale deal, or invents stages or rules.
 **Not for:** forecasting revenue (use sales-forecast) or closing old deals in bulk.
 

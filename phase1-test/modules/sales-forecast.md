@@ -9,6 +9,7 @@ Builds a forecast for a month or quarter from your pipeline export. Separates wo
 
 **Good for:** sales leads who need a number for the boss and want to see how it was reached.
 **Reads:** the dated pipeline export, the period and target, stage rules, and how your company weights stages, if given. Only what you paste or grant.
+**Where to get it:** Your CRM: Deals (or Opportunities) > Export the open pipeline with stage, amount, close date and owner (HubSpot: CRM > Deals > Export; Salesforce: Reports > Export). Menu names can change by version; if yours differs, search the tool's help for "export".
 **Never:** invents win rates, amounts or dates, mixes currencies without an approved rate, submits a forecast, changes the CRM or targets, or ranks the people who own deals.
 **Not for:** cleaning up the pipeline (use pipeline-hygiene-review), budgets or cash flow, setting targets.
 

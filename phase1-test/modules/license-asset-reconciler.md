@@ -9,6 +9,7 @@ Matches your staff list, device inventory and license list to find licenses assi
 
 **Good for:** small offices where nobody knows what is paid for or who has what.
 **Reads:** only the staff list, device inventory and license list you paste or grant (read-only).
+**Where to get it:** Staff and licences: Microsoft 365 admin center > Users > Active users > Export users. Devices: Intune admin center > Devices > All devices > Export. ConnectWise Manage: Companies > Configurations, then the grid's export to CSV; or your RMM's device report. Menu names can change by version; if yours differs, search the tool's help for "export".
 **Never:** removes a license, wipes or recovers a device, buys anything, or changes access.
 **Not for:** cancelling or ordering licenses, wiping devices, or access requests (use `access-request-handler`).
 
