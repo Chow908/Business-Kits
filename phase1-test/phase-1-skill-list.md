@@ -9,3 +9,7 @@ Phase 1: skills a person installs in their own AI agent, with few questions, tha
 | 3 (later) | `shared-context`, `ask-the-company` (both depend on company files) |
 
 Skills that need a person's own rules (playbook, approved wording, SOP templates, CRM stages) keep a step that names which of those were supplied, missing or unconfirmed. In phase 1 these are the person's own documents, not company governance. HR, legal, finance and payroll-adjacent skills are labelled "needs a host that filters private records first" (see the vault decision note).
+
+
+## MSP-relevant modules to test first
+See README.md. Triage and escalation (support-ticket-router, escalation-summary), client-facing status updates (status-update), PSA or documentation-platform readers (access-request-handler, change-request, license-asset-reconciler), multi-client work (follow-ups, task-and-project-tracker).

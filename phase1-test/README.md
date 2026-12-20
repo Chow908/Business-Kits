@@ -20,3 +20,12 @@ Licence: see `LICENSE`.
 
 ## Latest review packet
 See `review-packet-2026-12-21.md` (what changed since the last review, evidence, open questions, prompts for ChatGPT and the Claude duet). Shared rules are now nine; rule 9 is "Write like a person".
+
+## Rules, now ten (latest)
+Client boundaries first; sending is separated from reading, summarising, drafting and saving; private items are busy-only in every format with the fixed refusal "That stays out."; critical items are never cut ("N more" line); relative dates resolve against the source's own timestamp; rule 9 allows counts and totals when they are the facts; rule 10 keeps internal tool names out of client-facing text and client data in the client's own systems.
+
+## How to report test results
+Say which model ran, how many runs, who scored them, and whether the person was blind to the skill text. Never report a simulated or prompted "weaker model" as a real run of that model. Haiku runs in this folder are one run each on fictional data, tuned on the same cases and scored by Claude.
+
+## MSP-relevant modules to test first
+support-ticket-router and escalation-summary (ticket triage and escalation), status-update (client-facing updates: no internal tool names), access-request-handler, change-request and license-asset-reconciler (anything reading a PSA or documentation platform), plus follow-ups and task-and-project-tracker for work across several clients.
